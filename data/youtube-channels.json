@@ -1,0 +1,91 @@
+{
+  "checkedAt": "2026-12-08",
+  "coverage": "partial",
+  "channels": [
+    {
+      "personIds": [
+        "jean-luc-melenchon"
+      ],
+      "name": "Jean-Luc Mélenchon",
+      "url": "https://www.youtube.com/channel/UCk-_PEY3iC6DIGJKuoEe9bw",
+      "type": "personal",
+      "evidence": "Verified YouTube channel, links to melenchon.fr"
+    },
+    {
+      "personIds": [
+        "marine-le-pen",
+        "jordan-bardella"
+      ],
+      "name": "Rassemblement National",
+      "url": "https://www.youtube.com/channel/UCeWMp4Frgyv275gSnWNYoZQ",
+      "type": "party",
+      "evidence": "Verified YouTube channel, description names both persons"
+    },
+    {
+      "personIds": [
+        "david-lisnard"
+      ],
+      "name": "David Lisnard",
+      "url": "https://www.youtube.com/channel/UC2XZY-bjIEmyLZ9MPJQytZg",
+      "type": "personal",
+      "evidence": "YouTube description identifies official channel and links to unenouvelleenergie.fr"
+    },
+    {
+      "personIds": [
+        "david-lisnard"
+      ],
+      "name": "Nouvelle Énergie",
+      "url": "https://www.youtube.com/channel/UCtcYJQAVosqW1EvVa2g0o2g",
+      "type": "party",
+      "evidence": "YouTube description identifies movement founded by David Lisnard"
+    }
+  ],
+  "unresolvedPersonIds": [
+    "macron",
+    "lecornu",
+    "nunez",
+    "anasse-kazib",
+    "antoine-mikolajczak",
+    "augustin-billetdoux",
+    "benoit-mathieu",
+    "bernard-cazeneuve",
+    "bruno-retailleau",
+    "christian-collovati",
+    "clara-egger",
+    "delphine-batho",
+    "dominique-de-villepin",
+    "edouard-philippe",
+    "eric-zemmour",
+    "erwan-rohou",
+    "fabien-roussel",
+    "florian-philippot",
+    "francis-lalanne",
+    "francois-asselineau",
+    "francois-ruffin",
+    "gabriel-attal",
+    "gilles-platret",
+    "jean-lassalle",
+    "jean-francois-legendre",
+    "joel-cheve",
+    "juan-branco",
+    "karim-bouamrane",
+    "manolo-mlekuz",
+    "marine-tondelier",
+    "mira-markovic",
+    "natacha-polony",
+    "nathalie-arthaud",
+    "nicolas-dupont-aignan",
+    "olivier-becht",
+    "raphael-glucksmann",
+    "selma-labib",
+    "sylvain-durif",
+    "teddy-riner",
+    "xavier-bertrand",
+    "bruno-le-maire",
+    "christine-lagarde",
+    "elisabeth-borne",
+    "francois-hollande",
+    "matthieu-pigasse",
+    "thierry-breton"
+  ]
+}
