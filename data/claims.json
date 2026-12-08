@@ -1,6 +1,6 @@
 {
   "project": "Paroles & preuves",
-  "snapshotDate": "2026-11-22",
+  "snapshotDate": "2026-12-08",
   "status": "Analyses documentaires préliminaires, non validées par un comité de rédaction",
   "version": 4,
   "claims": [
@@ -1138,7 +1138,128 @@
           "action": "Nouvelle affirmation extraite d'une source primaire, attribuée au responsable. Recoupement documentaire préliminaire; validation éditoriale indépendante non effectuée."
         }
       ]
+    },
+    {
+      "id": "primary-20261202-macron-asml",
+      "personId": "macron",
+      "date": "2026-12-02",
+      "theme": "Technologie",
+      "claim": "Emmanuel Macron indique qu’ASML et Mistral AI ont engagé un rapprochement.",
+      "rawQuote": "",
+      "context": "Déclaration au séminaire franco-néerlandais du 2 décembre. Attribution documentaire : transcription officielle de l’Élysée, enregistrement audiovisuel non contrôlé.",
+      "source": "https://www.elysee.fr/emmanuel-macron/2026/12/02/seminaire-gouvernemental-franco-neerlandais",
+      "status": "confirme",
+      "explanation": "ASML a annoncé le 9 septembre 2025 un partenariat stratégique de long terme avec Mistral AI, portant notamment sur l’intégration de modèles d’intelligence artificielle dans ses produits et activités.",
+      "evidence": "https://www.asml.com/en/news/press-releases/2025/asml-mistral-ai-enter-strategic-partnership",
+      "evidenceLinks": [
+        "https://www.asml.com/en/news/press-releases/2025/asml-mistral-ai-enter-strategic-partnership"
+      ],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": "2026-12-08",
+      "createdAt": "2026-12-08",
+      "history": [
+        {
+          "at": "2026-12-08",
+          "action": "Ajout selon le protocole éditorial révisé."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "official_transcript",
+        "originalUrl": "https://www.elysee.fr/emmanuel-macron/2026/12/02/seminaire-gouvernemental-franco-neerlandais",
+        "sourceExcerpt": "Le rapprochement entre ASML et Mistral AI",
+        "sourceChecked": true,
+        "originalChecked": false,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Attribution documentaire : transcription officielle de l’Élysée, enregistrement audiovisuel non contrôlé.",
+        "checkedAt": "2026-12-08",
+        "conflictingSources": [],
+        "verificationMethod": "Transcription officielle identifiant explicitement Emmanuel Macron, date et contexte consultés ; paraphrase non litigieuse et recoupement par les documents de l’organisme concerné. Aucun contrôle audiovisuel revendiqué.",
+        "independentEvidenceVerified": true,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "primary-20261202-macron-quobly",
+      "personId": "macron",
+      "date": "2026-12-02",
+      "theme": "Technologie",
+      "claim": "Emmanuel Macron indique que Quobly et TNO collaborent pour industrialiser les technologies quantiques.",
+      "rawQuote": "",
+      "context": "Déclaration au séminaire franco-néerlandais du 2 décembre. Attribution documentaire : transcription officielle de l’Élysée, enregistrement audiovisuel non contrôlé.",
+      "source": "https://www.elysee.fr/emmanuel-macron/2026/12/02/seminaire-gouvernemental-franco-neerlandais",
+      "status": "confirme",
+      "explanation": "TNO a annoncé en janvier 2026 une collaboration de recherche avec Quobly visant l’industrialisation des qubits de spin sur silicium. Un accord stratégique annoncé en septembre poursuit cet objectif. Cela établit la collaboration, pas une production industrielle déjà réalisée.",
+      "evidence": "https://www.tno.nl/en/newsroom/2026/01/tno-quobly-silicon-quantum-technology",
+      "evidenceLinks": [
+        "https://www.tno.nl/en/newsroom/2026/01/tno-quobly-silicon-quantum-technology",
+        "https://www.tno.nl/en/newsroom/2026/09/strategic-mou-quantum-computing"
+      ],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": "2026-12-08",
+      "createdAt": "2026-12-08",
+      "history": [
+        {
+          "at": "2026-12-08",
+          "action": "Ajout selon le protocole éditorial révisé."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "official_transcript",
+        "originalUrl": "https://www.elysee.fr/emmanuel-macron/2026/12/02/seminaire-gouvernemental-franco-neerlandais",
+        "sourceExcerpt": "des équipes françaises et néerlandaises qui travaillent ensemble pour passer de la recherche à la production industrielle",
+        "sourceChecked": true,
+        "originalChecked": false,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Attribution documentaire : transcription officielle de l’Élysée, enregistrement audiovisuel non contrôlé.",
+        "checkedAt": "2026-12-08",
+        "conflictingSources": [],
+        "verificationMethod": "Transcription officielle identifiant explicitement Emmanuel Macron, date et contexte consultés ; paraphrase non litigieuse et recoupement par les documents de l’organisme concerné. Aucun contrôle audiovisuel revendiqué.",
+        "independentEvidenceVerified": true,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "primary-20261202-macron-visite",
+      "personId": "macron",
+      "date": "2026-12-02",
+      "theme": "Diplomatie",
+      "claim": "Emmanuel Macron rappelle avoir effectué une visite d’État aux Pays-Bas en avril 2023.",
+      "rawQuote": "",
+      "context": "Déclaration au séminaire franco-néerlandais du 2 décembre. Attribution documentaire : transcription officielle de l’Élysée, enregistrement audiovisuel non contrôlé.",
+      "source": "https://www.elysee.fr/emmanuel-macron/2026/12/02/seminaire-gouvernemental-franco-neerlandais",
+      "status": "confirme",
+      "explanation": "La maison royale néerlandaise documente la visite d’État du président français les 11 et 12 avril 2023, notamment avec une galerie des événements de cette visite.",
+      "evidence": "https://www.royal-house.nl/photos/state-visits-incoming/france-april-2023",
+      "evidenceLinks": [
+        "https://www.royal-house.nl/photos/state-visits-incoming/france-april-2023"
+      ],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": "2026-12-08",
+      "createdAt": "2026-12-08",
+      "history": [
+        {
+          "at": "2026-12-08",
+          "action": "Ajout selon le protocole éditorial révisé."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "official_transcript",
+        "originalUrl": "https://www.elysee.fr/emmanuel-macron/2026/12/02/seminaire-gouvernemental-franco-neerlandais",
+        "sourceExcerpt": "la visite d'Etat effectuée au Pays-Bas en avril 2023",
+        "sourceChecked": true,
+        "originalChecked": false,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Attribution documentaire : transcription officielle de l’Élysée, enregistrement audiovisuel non contrôlé.",
+        "checkedAt": "2026-12-08",
+        "conflictingSources": [],
+        "verificationMethod": "Transcription officielle identifiant explicitement Emmanuel Macron, date et contexte consultés ; paraphrase non litigieuse et recoupement par les documents de l’organisme concerné. Aucun contrôle audiovisuel revendiqué.",
+        "independentEvidenceVerified": true,
+        "editorialStatus": "preliminary"
+      }
     }
   ],
-  "lastUpdateDescription": "Correction éditoriale : retrait d’une affirmation mal attribuée au sujet des dates SMIG/SMIC. Le document de transcription comporte une erreur apparente, contredite par une publication publique du même orateur. Audit des sources en cours."
+  "lastUpdateDescription": "Trois affirmations documentées lors du séminaire franco-néerlandais du 2 décembre, selon le protocole révisé."
 }
