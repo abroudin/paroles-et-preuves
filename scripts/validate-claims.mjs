@@ -16,7 +16,7 @@ const https = u => {
 const hasText = (s, min=1) => typeof s === 'string' && s.trim().length >= min;
 const validDate = s => typeof s === 'string' && /^\d{4}(-\d{2}(-\d{2})?)?$/.test(s);
 const statuses = new Set(['attente','confirme','nuance','contredit','indetermine']);
-const sources = new Set(['original_video','original_audio','original_post','signed_text','signed_statement','direct_interview']);
+const sources = new Set(['original_video','original_audio','original_post','signed_text','signed_statement','direct_interview','official_transcript','corroborated_reporting','corroborated_transcript']);
 
 const seed = html.match(/const SEED=(\[[^\n]*\]);/);
 const peopleBlock = html.match(/const PEOPLE=(\[[^\n]*\]);/);
@@ -66,11 +66,27 @@ for (const c of bundle.claims) {
     error('nouvelle fiche ou verdict révisé sans sourceAudit');
     continue;
   }
-  if (!sources.has(a.sourceType)) error('source primaire non reconnue ou simple retranscription');
+  if (!sources.has(a.sourceType)) error('type de source non reconnu');
   if (!https(a.originalUrl) || a.originalUrl !== c.source)
     error('source originale absente ou incohérente');
-  if (a.originalChecked !== true || a.attributionVerified !== true)
+  const indirect = ['official_transcript','corroborated_reporting','corroborated_transcript'].includes(a.sourceType);
+  if (a.attributionVerified !== true || (indirect ? a.sourceChecked !== true : a.originalChecked !== true))
     error('consultation et attribution de la source non confirmées');
+  if (indirect) {
+    if (a.originalChecked !== false) error('source indirecte : ne pas prétendre avoir consulté le média original');
+    if (a.wordingDisputed !== false) error('source indirecte : formulation litigieuse ou non contrôlée');
+    if (!hasText(a.attributionDisclosure, 20)) error('limite d’attribution à expliciter');
+    if (!hasText(c.context, 20) || !c.context.includes(a.attributionDisclosure))
+      error('limite d’attribution absente du contexte public');
+    if (hasText(c.rawQuote)) error('source indirecte : utiliser une paraphrase, pas un verbatim attribué');
+    if (a.sourceType !== 'official_transcript') {
+      const links = Array.isArray(a.attributionSources) ? a.attributionSources : [];
+      if (new Set(links.filter(https)).size < 2 || !links.includes(c.source))
+        error('deux sources d’attribution distinctes et consultées nécessaires');
+      if (a.attributionIndependenceVerified !== true)
+        error('indépendance des sources d’attribution non consignée');
+    }
+  }
   if (!validDate(a.checkedAt)) error('date de vérification absente');
   if (!hasText(a.sourceExcerpt, 12)) error('extrait littéral absent');
   if (!hasText(a.verificationMethod, 55)) error('méthode de vérification trop vague');
