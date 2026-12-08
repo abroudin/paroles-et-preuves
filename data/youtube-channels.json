@@ -38,6 +38,60 @@
       "url": "https://www.youtube.com/channel/UCtcYJQAVosqW1EvVa2g0o2g",
       "type": "party",
       "evidence": "YouTube description identifies movement founded by David Lisnard"
+    },
+    {
+      "personIds": [
+        "francois-ruffin"
+      ],
+      "name": "François Ruffin",
+      "url": "https://www.youtube.com/channel/UCIQGSp79vVch0vO3Efqif_w",
+      "type": "personal",
+      "evidence": "https://linktr.ee/francoisruffin"
+    },
+    {
+      "personIds": [
+        "nicolas-dupont-aignan"
+      ],
+      "name": "Nicolas Dupont-Aignan",
+      "url": "https://www.youtube.com/channel/UCfA5DnCDX3Ixy5QOAMGtBlA",
+      "type": "personal",
+      "evidence": "https://www.youtube.com/channel/UCfA5DnCDX3Ixy5QOAMGtBlA"
+    },
+    {
+      "personIds": [
+        "eric-zemmour"
+      ],
+      "name": "Éric Zemmour",
+      "url": "https://www.youtube.com/channel/UCjTbZBXEw-gplUAnMXLYHpg",
+      "type": "personal",
+      "evidence": "https://www.ericzemmour.fr/"
+    },
+    {
+      "personIds": [
+        "marine-tondelier"
+      ],
+      "name": "Les Écologistes",
+      "url": "https://www.youtube.com/@LesEcologistesFR/featured",
+      "type": "party",
+      "evidence": "https://marinetondelier.fr/campagne"
+    },
+    {
+      "personIds": [
+        "gabriel-attal"
+      ],
+      "name": "Gabriel Attal",
+      "url": "https://www.youtube.com/channel/UCOcDPuYTuxoRBtfmTBXtqBA",
+      "type": "personal",
+      "evidence": "https://quiparlede.fr/emissions-video/gabriel-attal/"
+    },
+    {
+      "personIds": [
+        "fabien-roussel"
+      ],
+      "name": "PCF (vidéos éducation)",
+      "url": "https://www.youtube.com/channel/UCxzNOk-4u6HyqDLHhwAaELQ",
+      "type": "party",
+      "evidence": "https://www.pcf.fr/ressources_old"
     }
   ],
   "unresolvedPersonIds": [
@@ -55,14 +109,10 @@
     "delphine-batho",
     "dominique-de-villepin",
     "edouard-philippe",
-    "eric-zemmour",
     "erwan-rohou",
-    "fabien-roussel",
     "florian-philippot",
     "francis-lalanne",
     "francois-asselineau",
-    "francois-ruffin",
-    "gabriel-attal",
     "gilles-platret",
     "jean-lassalle",
     "jean-francois-legendre",
@@ -70,11 +120,9 @@
     "juan-branco",
     "karim-bouamrane",
     "manolo-mlekuz",
-    "marine-tondelier",
     "mira-markovic",
     "natacha-polony",
     "nathalie-arthaud",
-    "nicolas-dupont-aignan",
     "olivier-becht",
     "raphael-glucksmann",
     "selma-labib",
@@ -87,5 +135,8 @@
     "francois-hollande",
     "matthieu-pigasse",
     "thierry-breton"
+  ],
+  "discoverySources": [
+    "https://xn--avote-xra.fr/medias/youtube"
   ]
 }
