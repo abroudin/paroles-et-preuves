@@ -92,10 +92,69 @@
       "url": "https://www.youtube.com/channel/UCxzNOk-4u6HyqDLHhwAaELQ",
       "type": "party",
       "evidence": "https://www.pcf.fr/ressources_old"
+    },
+    {
+      "personIds": [
+        "nathalie-arthaud"
+      ],
+      "name": "Nathalie Arthaud",
+      "url": "https://www.youtube.com/channel/UCZsh-MrJftAOP_-ZgRgLScw",
+      "type": "personal",
+      "evidence": "https://www.youtube.com/channel/UCZsh-MrJftAOP_-ZgRgLScw",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "personIds": [
+        "bruno-retailleau"
+      ],
+      "name": "Bruno Retailleau",
+      "url": "https://www.youtube.com/channel/UCRkuLQabW1hsihpZuHJSbEA",
+      "type": "personal",
+      "evidence": "https://www.youtube.com/channel/UCRkuLQabW1hsihpZuHJSbEA",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "personIds": [
+        "florian-philippot"
+      ],
+      "name": "Les Patriotes",
+      "url": "https://www.youtube.com/channel/UCjb9thdXXl4wmeb8ArPna9g",
+      "type": "party",
+      "evidence": "https://www.youtube.com/channel/UCjb9thdXXl4wmeb8ArPna9g",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "personIds": [
+        "macron"
+      ],
+      "name": "Élysée",
+      "url": "https://www.youtube.com/channel/UCPaeEhnVIdn4T01gUphIltw",
+      "type": "institution",
+      "evidence": "https://www.youtube.com/channel/UCPaeEhnVIdn4T01gUphIltw",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "personIds": [
+        "francois-asselineau"
+      ],
+      "name": "UPR",
+      "url": "https://www.youtube.com/channel/UC7OMeUFuZMacpPk2fc9UlOA",
+      "type": "party",
+      "evidence": "https://www.youtube.com/channel/UC7OMeUFuZMacpPk2fc9UlOA",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "personIds": [
+        "raphael-glucksmann"
+      ],
+      "name": "Place publique",
+      "url": "https://www.youtube.com/channel/UCixe3VYdKvKavOyopBxsKCw",
+      "type": "party",
+      "evidence": "https://www.youtube.com/channel/UCixe3VYdKvKavOyopBxsKCw",
+      "checkedAt": "2026-12-08"
     }
   ],
   "unresolvedPersonIds": [
-    "macron",
     "lecornu",
     "nunez",
     "anasse-kazib",
@@ -103,16 +162,13 @@
     "augustin-billetdoux",
     "benoit-mathieu",
     "bernard-cazeneuve",
-    "bruno-retailleau",
     "christian-collovati",
     "clara-egger",
     "delphine-batho",
     "dominique-de-villepin",
     "edouard-philippe",
     "erwan-rohou",
-    "florian-philippot",
     "francis-lalanne",
-    "francois-asselineau",
     "gilles-platret",
     "jean-lassalle",
     "jean-francois-legendre",
@@ -122,9 +178,7 @@
     "manolo-mlekuz",
     "mira-markovic",
     "natacha-polony",
-    "nathalie-arthaud",
     "olivier-becht",
-    "raphael-glucksmann",
     "selma-labib",
     "sylvain-durif",
     "teddy-riner",
@@ -138,5 +192,42 @@
   ],
   "discoverySources": [
     "https://xn--avote-xra.fr/medias/youtube"
-  ]
+  ],
+  "directoryCandidates": {
+    "source": "https://xn--avote-xra.fr/medias/youtube",
+    "checkedAt": "2026-12-08",
+    "personalChannelReported": [
+      "florian-philippot",
+      "marine-le-pen",
+      "juan-branco",
+      "francois-asselineau",
+      "sylvain-durif",
+      "dominique-de-villepin",
+      "francis-lalanne",
+      "raphael-glucksmann",
+      "anasse-kazib",
+      "edouard-philippe"
+    ],
+    "noOfficialChannelReported": [
+      "antoine-mikolajczak",
+      "benoit-mathieu",
+      "bernard-cazeneuve",
+      "clara-egger",
+      "delphine-batho",
+      "fabien-roussel",
+      "gilles-platret",
+      "jean-lassalle",
+      "jean-francois-legendre",
+      "karim-bouamrane",
+      "manolo-mlekuz",
+      "marine-tondelier",
+      "mira-markovic",
+      "natacha-polony",
+      "olivier-becht",
+      "selma-labib",
+      "teddy-riner",
+      "xavier-bertrand"
+    ],
+    "note": "Third-party directory only; absence is not proof; personal channel links require confirmation."
+  }
 }
