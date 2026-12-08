@@ -1259,7 +1259,90 @@
         "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
+    },
+    {
+      "id": "primary-20261208-macron-electricite",
+      "personId": "macron",
+      "date": "2026-12-08",
+      "publicationDate": "2026-12-08",
+      "theme": "Énergie",
+      "claim": "Environ 95 % de l’électricité française est décarbonée.",
+      "rawQuote": "",
+      "context": "Prise de parole après le Conseil de politique nucléaire du 8 décembre 2026. Attribution documentaire : transcription officielle de l’Élysée, enregistrement audiovisuel non contrôlé.",
+      "source": "https://www.elysee.fr/front/pdf/elysee-module-27840-fr.pdf#page=1",
+      "status": "confirme",
+      "explanation": "Le bilan électrique 2025 de RTE établit une part de 95,2 % de production bas-carbone en France métropolitaine (521,1 TWh). Le chiffre est confirmé pour la production annuelle 2025, et non pour l’ensemble de la consommation énergétique ou un instant précis en 2026.",
+      "evidence": "https://assets.rte-france.com/prod/public/2026-03/Bilan-electrique-2025-rapport-complet.pdf#page=22",
+      "evidenceLinks": [
+        "https://assets.rte-france.com/prod/public/2026-03/Bilan-electrique-2025-rapport-complet.pdf#page=22"
+      ],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": "2026-12-08",
+      "createdAt": "2026-12-08",
+      "history": [
+        {
+          "at": "2026-12-08",
+          "action": "Ajout selon le protocole éditorial révisé."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "official_transcript",
+        "originalUrl": "https://www.elysee.fr/front/pdf/elysee-module-27840-fr.pdf#page=1",
+        "sourceExcerpt": "95% de notre électricité est décarbonée.",
+        "sourceChecked": true,
+        "originalChecked": false,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Attribution documentaire : transcription officielle de l’Élysée, enregistrement audiovisuel non contrôlé.",
+        "checkedAt": "2026-12-08",
+        "conflictingSources": [],
+        "verificationMethod": "Transcription officielle datée et attribuée consultée, sens non litigieux paraphrasé ; comparaison avec une publication indépendante datée et contrôle du périmètre. Aucun contrôle audiovisuel revendiqué.",
+        "independentEvidenceVerified": true,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "primary-20261208-macron-edf",
+      "personId": "macron",
+      "date": "2026-12-08",
+      "publicationDate": "2026-12-08",
+      "theme": "Énergie",
+      "claim": "L’État a repris la totalité du capital d’EDF.",
+      "rawQuote": "",
+      "context": "Prise de parole après le Conseil de politique nucléaire du 8 décembre 2026. Attribution documentaire : transcription officielle de l’Élysée, enregistrement audiovisuel non contrôlé.",
+      "source": "https://www.elysee.fr/front/pdf/elysee-module-27840-fr.pdf#page=1",
+      "status": "confirme",
+      "explanation": "La Cour des comptes, dans son rapport du 28 mai 2026, confirme que la prise de contrôle intégrale est devenue effective le 8 juin 2023. EDF confirme également le retrait obligatoire à cette date.",
+      "evidence": "https://www.ccomptes.fr/fr/publications/la-prise-de-controle-100-dedf-par-letat",
+      "evidenceLinks": [
+        "https://www.ccomptes.fr/fr/publications/la-prise-de-controle-100-dedf-par-letat",
+        "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/mise-en-oeuvre-du-retrait-obligatoire-des-titres-de-capital-dedf"
+      ],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": "2026-12-08",
+      "createdAt": "2026-12-08",
+      "history": [
+        {
+          "at": "2026-12-08",
+          "action": "Ajout selon le protocole éditorial révisé."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "official_transcript",
+        "originalUrl": "https://www.elysee.fr/front/pdf/elysee-module-27840-fr.pdf#page=1",
+        "sourceExcerpt": "Ces dernières années, on a repris 100% d'EDF.",
+        "sourceChecked": true,
+        "originalChecked": false,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Attribution documentaire : transcription officielle de l’Élysée, enregistrement audiovisuel non contrôlé.",
+        "checkedAt": "2026-12-08",
+        "conflictingSources": [],
+        "verificationMethod": "Transcription officielle datée et attribuée consultée, sens non litigieux paraphrasé ; comparaison avec une publication indépendante datée et contrôle du périmètre. Aucun contrôle audiovisuel revendiqué.",
+        "independentEvidenceVerified": true,
+        "editorialStatus": "preliminary"
+      }
     }
   ],
-  "lastUpdateDescription": "Trois affirmations documentées lors du séminaire franco-néerlandais du 2 décembre, selon le protocole révisé."
+  "lastUpdateDescription": "Deux vérifications documentaires sur l’électricité et EDF ajoutées le 8 décembre."
 }

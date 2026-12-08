@@ -117,15 +117,16 @@
       "reportedDate": "2026-12-03",
       "videoUrl": "https://www.youtube.com/watch?v=EeqSJE1c1ZM",
       "transcriptUrl": "https://dixipolis.com/video/EeqSJE1c1ZM",
-      "transcriptStatus": "third_party_located",
-      "analysisStatus": "not_reviewed",
+      "transcriptStatus": "automatic",
+      "analysisStatus": "complete",
       "personIds": [
         "david-lisnard"
       ],
       "candidates": [],
       "originalChecked": false,
       "publicationStatus": "blocked",
-      "reason": "Original audiovisual not checked; independent evidence and deduplication pending."
+      "reason": "Transcription automatique complète du reportage consultée; chiffres précis d’adhésions et de sondages prononcés par le journaliste, pas par Lisnard. Les autres propos factuels sur les adhésions et leur provenance ne sont pas corroborés.",
+      "lastChecked": "2026-12-08"
     },
     {
       "videoId": null,
@@ -142,6 +143,24 @@
       "originalChecked": false,
       "publicationStatus": "blocked",
       "reason": "Original audiovisual not checked; independent evidence and deduplication pending."
+    },
+    {
+      "videoId": "oWqrEvoeELw",
+      "title": "Entretien Public Sénat sur la régulation des plateformes",
+      "videoUrl": "https://www.youtube.com/watch?v=oWqrEvoeELw",
+      "transcriptUrl": "https://dixipolis.com/video/229015",
+      "publicationDate": "2026-12-07",
+      "declarationDate": null,
+      "channel": "Public Sénat",
+      "personIds": [
+        "dominique-de-villepin"
+      ],
+      "transcriptStatus": "automatic",
+      "analysisStatus": "complete",
+      "lastChecked": "2026-12-08",
+      "originalChecked": false,
+      "publicationStatus": "blocked",
+      "reason": "Transcription automatique non corroborée; propos sur réglementation et métriques à vérifier."
     }
   ]
 }
