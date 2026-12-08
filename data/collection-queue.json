@@ -3,5 +3,72 @@
   "version": 1,
   "createdAt": "2026-12-08",
   "description": "File documentaire de pistes publiques à authentifier ou vérifier. Ne constitue pas un registre d'affirmations attribuées ni de verdicts.",
-  "items": []
+  "items": [
+    {
+      "firstSeen": "2026-12-08",
+      "lastChecked": "2026-12-08",
+      "status": "a_authentifier",
+      "claimIds": [],
+      "personId": "macron",
+      "publicationDate": "2026-12-02",
+      "declarationDate": "2026-12-02",
+      "sourceType": "joint_statement",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/02/declaration-conjointe-government-consultations-france-netherlands",
+      "access": "texte consultable",
+      "reason": "Déclaration collective; attribution individuelle non établie.",
+      "findings": [
+        "Troisième cycle de consultations à Paris le 2 décembre",
+        "Neuvième sommet de la Communauté politique européenne à Dublin le 12 novembre",
+        "Mémorandum Bpifrance–Invest-NL signé le 15 octobre"
+      ],
+      "verificationStatus": "Recoupements indépendants à documenter avec liens directs avant publication."
+    },
+    {
+      "firstSeen": "2026-12-08",
+      "lastChecked": "2026-12-08",
+      "status": "a_authentifier",
+      "claimIds": [],
+      "personId": "macron",
+      "publicationDate": "2026-12-02",
+      "declarationDate": "2026-12-02",
+      "sourceType": "joint_statement",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/02/declaration-conjointe-sur-le-renforcement-de-la-cooperation-franco-neerlandaise-en-matiere-de-dissuasion-avancee",
+      "access": "texte consultable",
+      "reason": "Déclaration conjointe explicitement associée à Macron et Jetten; vérifier source indépendante et conformité au protocole.",
+      "findings": [
+        "Accord sur un cadre de coopération bilatérale en matière de dissuasion avancée"
+      ]
+    },
+    {
+      "firstSeen": "2026-12-08",
+      "lastChecked": "2026-12-08",
+      "status": "a_authentifier",
+      "claimIds": [],
+      "personId": "david-lisnard",
+      "publicationDate": "2026-12-07",
+      "declarationDate": null,
+      "sourceType": "party_publication",
+      "url": "https://www.unenouvelleenergie.fr/questions/combien-d-adherents-compte-nouvelle-energie/",
+      "access": "texte consultable",
+      "reason": "Chiffres annoncés par le parti; attribution personnelle et contrôle indépendant non établis.",
+      "findings": [
+        "177831 adhérents au 7 décembre 2026",
+        "5372 élus au 24 novembre 2026"
+      ]
+    },
+    {
+      "firstSeen": "2026-12-08",
+      "lastChecked": "2026-12-08",
+      "status": "a_authentifier",
+      "claimIds": [],
+      "personId": "jean-luc-melenchon",
+      "publicationDate": "2026-12-05",
+      "declarationDate": "2026-12-05",
+      "sourceType": "video",
+      "url": "https://melenchon.fr/2026/12/05/meeting-de-jean-luc-melenchon-au-havre/",
+      "access": "page officielle consultable, audio non contrôlé",
+      "reason": "Extraire et authentifier les affirmations avec horodatages avant publication."
+    }
+  ],
+  "updatedAt": "2026-12-08"
 }
