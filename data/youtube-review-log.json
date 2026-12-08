@@ -1,0 +1,147 @@
+{
+  "checkedAt": "2026-12-08",
+  "coverage": "partial",
+  "entries": [
+    {
+      "videoId": "G_SLHQgnbGk",
+      "title": "Meeting de Jean-Luc Mélenchon au Havre",
+      "reportedDate": "2026-12-05",
+      "videoUrl": "https://www.youtube.com/watch?v=G_SLHQgnbGk",
+      "transcriptUrl": "https://dixipolis.com/video/228845",
+      "transcriptStatus": "third_party_located",
+      "analysisStatus": "partial",
+      "personIds": [
+        "jean-luc-melenchon"
+      ],
+      "candidates": [
+        {
+          "claim": "Premier code du travail et première loi sur les retraites en 1910, âge de 65 ans",
+          "timestampRange": "00:00:00–01:08:52",
+          "note": "Passage repéré avant 1:08:52; début exact non établi."
+        }
+      ],
+      "originalChecked": false,
+      "publicationStatus": "blocked",
+      "reason": "Original audiovisual not checked; independent evidence and deduplication pending."
+    },
+    {
+      "videoId": "KvWqB0xieQ0",
+      "title": "Grand oral LCP",
+      "reportedDate": "2026-12-07",
+      "videoUrl": "https://www.youtube.com/watch?v=KvWqB0xieQ0",
+      "transcriptUrl": "https://dixipolis.com/video/KvWqB0xieQ0",
+      "transcriptStatus": "third_party_located",
+      "analysisStatus": "not_reviewed",
+      "personIds": [
+        "edouard-philippe",
+        "dominique-de-villepin",
+        "gabriel-attal",
+        "raphael-glucksmann",
+        "eric-zemmour",
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "bruno-retailleau"
+      ],
+      "candidates": [],
+      "originalChecked": false,
+      "publicationStatus": "blocked",
+      "reason": "Original audiovisual not checked; independent evidence and deduplication pending."
+    },
+    {
+      "videoId": null,
+      "title": "Grand oral Public Sénat",
+      "reportedDate": "2026-12-07",
+      "videoUrl": null,
+      "transcriptUrl": "https://dixipolis.com/video/229007",
+      "transcriptStatus": "third_party_located",
+      "analysisStatus": "not_reviewed",
+      "personIds": [],
+      "candidates": [],
+      "originalChecked": false,
+      "publicationStatus": "blocked",
+      "reason": "Original audiovisual not checked; independent evidence and deduplication pending."
+    },
+    {
+      "videoId": null,
+      "title": "Meeting Raphaël Glucksmann",
+      "reportedDate": "2026-12-06",
+      "videoUrl": null,
+      "transcriptUrl": "https://dixipolis.com/video/228921",
+      "transcriptStatus": "third_party_located",
+      "analysisStatus": "partial",
+      "personIds": [],
+      "candidates": [],
+      "originalChecked": false,
+      "publicationStatus": "blocked",
+      "reason": "Original audiovisual not checked; independent evidence and deduplication pending."
+    },
+    {
+      "videoId": null,
+      "title": "Débat présidentiel IA BFMTV",
+      "reportedDate": "2026-12-04",
+      "videoUrl": null,
+      "transcriptUrl": "https://dixipolis.com/video/228740",
+      "transcriptStatus": "third_party_located",
+      "analysisStatus": "partial",
+      "personIds": [
+        "gabriel-attal",
+        "bruno-retailleau",
+        "raphael-glucksmann",
+        "marine-le-pen",
+        "edouard-philippe"
+      ],
+      "candidates": [
+        {
+          "personId": "bruno-retailleau",
+          "claim": "Taux de chômage des jeunes de 22 %",
+          "timestampRange": "00:13:08–00:14:23"
+        },
+        {
+          "personId": "gabriel-attal",
+          "claim": "La Finlande aurait prévu de former toute sa population active à l'IA",
+          "timestampRange": "avant 00:11:34"
+        },
+        {
+          "personId": "bruno-retailleau",
+          "claim": "France moins robotisée que l'Allemagne et l'Italie",
+          "timestampRange": "00:11:49–00:13:00"
+        }
+      ],
+      "originalChecked": false,
+      "publicationStatus": "blocked",
+      "reason": "Original audiovisual not checked; independent evidence and deduplication pending."
+    },
+    {
+      "videoId": "EeqSJE1c1ZM",
+      "title": "Intervention David Lisnard AFP",
+      "reportedDate": "2026-12-03",
+      "videoUrl": "https://www.youtube.com/watch?v=EeqSJE1c1ZM",
+      "transcriptUrl": "https://dixipolis.com/video/EeqSJE1c1ZM",
+      "transcriptStatus": "third_party_located",
+      "analysisStatus": "not_reviewed",
+      "personIds": [
+        "david-lisnard"
+      ],
+      "candidates": [],
+      "originalChecked": false,
+      "publicationStatus": "blocked",
+      "reason": "Original audiovisual not checked; independent evidence and deduplication pending."
+    },
+    {
+      "videoId": null,
+      "title": "Glucksmann sur LCI",
+      "reportedDate": "2026-12-01",
+      "videoUrl": null,
+      "transcriptUrl": "https://dixipolis.com/video/228233",
+      "transcriptStatus": "third_party_located",
+      "analysisStatus": "not_reviewed",
+      "personIds": [
+        "raphael-glucksmann"
+      ],
+      "candidates": [],
+      "originalChecked": false,
+      "publicationStatus": "blocked",
+      "reason": "Original audiovisual not checked; independent evidence and deduplication pending."
+    }
+  ]
+}
