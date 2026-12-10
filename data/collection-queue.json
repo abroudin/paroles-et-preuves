@@ -97,7 +97,23 @@
       "access": "transcription automatique externe consultée, vidéo inaccessible",
       "status": "a_authentifier",
       "reason": "Affirmations sur la réglementation des plateformes et les indicateurs de campagne à recouper; ne pas transformer des soupçons en faits."
+    },
+    {
+      "firstSeen": "2026-12-10",
+      "lastChecked": "2026-12-10",
+      "status": "a_verifier",
+      "claimIds": [],
+      "personId": "macron",
+      "publicationDate": "2026-12-10",
+      "declarationDate": "2026-12-10",
+      "sourceType": "official_transcript",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
+      "access": "Extrait indexé du discours officiel consulté; texte intégral non contrôlé.",
+      "reason": "Discours sur la défense; vérifier notamment le périmètre et la période du doublement du budget militaire rapporté par Frandroid.",
+      "findings": [
+        "https://www.frandroid.com/produits-android/3360527_ia-drones-robots-macron-reclame-un-effort-existentiel-aux-armees-francaises"
+      ]
     }
   ],
-  "updatedAt": "2026-12-08"
+  "updatedAt": "2026-12-10"
 }
