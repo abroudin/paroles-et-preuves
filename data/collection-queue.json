@@ -113,7 +113,46 @@
       "findings": [
         "https://www.frandroid.com/produits-android/3360527_ia-drones-robots-macron-reclame-un-effort-existentiel-aux-armees-francaises"
       ]
+    },
+    {
+      "personId": "macron",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/16/reunion-de-la-coalition-antibalistique",
+      "publicationDate": "2026-12-16",
+      "declarationDate": "2026-12-16",
+      "sourceType": "institutional_report",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "status": "a_authentifier",
+      "access": "page officielle consultée",
+      "reason": "Compte rendu institutionnel; aucune transcription personnelle contrôlée.",
+      "claimIds": []
+    },
+    {
+      "personId": "macron",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/11/deplacement-en-martinique",
+      "publicationDate": "2026-12-11",
+      "declarationDate": "2026-12-11",
+      "sourceType": "official_transcript",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "status": "a_verifier",
+      "access": "page officielle consultée",
+      "reason": "Transcription officielle consultée partiellement; chiffres et périmètres à recouper.",
+      "claimIds": []
+    },
+    {
+      "personId": "jean-luc-melenchon",
+      "url": "https://melenchon.fr/2026/12/13/meeting-de-jean-luc-melenchon-au-robert-en-martinique/",
+      "publicationDate": "2026-12-13",
+      "declarationDate": "2026-12-13",
+      "sourceType": "video",
+      "firstSeen": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "status": "a_authentifier",
+      "access": "page officielle consultée",
+      "reason": "Page officielle consultée; transcription intégrale non obtenue.",
+      "claimIds": []
     }
   ],
-  "updatedAt": "2026-12-10"
+  "updatedAt": "2026-12-16"
 }
