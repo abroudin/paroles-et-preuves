@@ -34,7 +34,7 @@ def images(page,wiki):
         if not url.startswith('https://'): continue
         meta=(src+' '+str(tag.get('alt',''))+' '+str(tag.get('class',''))).lower()
         if wiki:
-            if urlsplit(url).hostname!='upload.wikimedia.org' or not re.search('logo|logotype|embl[eè]me',meta): continue
+            if urlsplit(url).hostname!='upload.wikimedia.org' or not re.search('logo|logotype|embl[eè]me|convention',meta): continue
             if '/thumb/' in url: url=url.replace('/thumb/','/').rsplit('/',1)[0]
             options.append((0,url,'wikipedia'))
         elif tag.name=='img' and ('logo' in meta or tag.find_parent(class_=re.compile('logo',re.I))):
@@ -53,7 +53,7 @@ def download(item):
         options=[(0,entry['source'],entry['type'],entry['page'])]
     else:
         options=[]
-        for page,wiki in [('https://fr.wikipedia.org/wiki/La_Convention',True),('https://sengager.la-convention.fr/',False)]:
+        for page,wiki in [('https://fr.wikipedia.org/wiki/La_Convention',True),('https://www.la-convention.fr/',False),('https://sengager.la-convention.fr/',False)]:
             try: options.extend((rank,url,kind,page) for rank,url,kind in images(page,wiki)[:4])
             except Exception: pass
     for _,url,kind,page in options:
@@ -63,7 +63,7 @@ def download(item):
                 if re.search(br'<!ENTITY|<!DOCTYPE[^>]*\[',body,re.I): continue
                 body=subprocess.run(['rsvg-convert','-w','360','-h','360','-a'],input=body,capture_output=True,check=True,timeout=6).stdout
             im=Image.open(io.BytesIO(body)).convert('RGBA')
-            if max(im.size)<32 or not im.getbbox():continue
+            if max(im.size)<24 or not im.getbbox():continue
             im.thumbnail((360,360),Image.Resampling.LANCZOS)
             im.save(target,'PNG')
             return key,{**(entry or {}),'source':url,'page':page,'type':kind,'width':im.width,'height':im.height}
