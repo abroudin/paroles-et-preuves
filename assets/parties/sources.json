@@ -1,10 +1,12 @@
 {
   "revolution-permanente": {
-    "source": "https://www.revolutionpermanente.fr/squelettes/assets/img/buscador.svg",
-    "page": "https://www.revolutionpermanente.fr/",
-    "type": "site",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/69/R%C3%A9volution_Permenente.png",
+    "page": "https://commons.wikimedia.org/wiki/File:R%C3%A9volution_Permenente.png",
+    "type": "commons",
+    "author": "Révolution permanente",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "width": 360,
-    "height": 360
+    "height": 101
   },
   "equinoxe": {
     "source": "https://parti-equinoxe.fr/wp-content/uploads/2023/07/LOGO_EQUINOXE_JAUNE-130x61.png",
@@ -43,11 +45,13 @@
     "height": 180
   },
   "la-france-humaniste": {
-    "source": "https://villepin.fr/apple-touch-icon.png",
-    "page": "https://villepin.fr/",
-    "type": "icone",
-    "width": 180,
-    "height": 180
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/56/La_France_Humaniste.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:La_France_Humaniste.jpg",
+    "type": "commons",
+    "author": "La France humaniste",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 360,
+    "height": 100
   },
   "horizons": {
     "source": "https://horizonsleparti.fr/wp-content/uploads/2021/10/logo-blanc.svg",
@@ -161,13 +165,21 @@
     "width": 48,
     "height": 48
   },
-  "rn": null,
+  "rn": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Logo_Rassemblement_National.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Logo_Rassemblement_National.svg",
+    "type": "commons",
+    "author": "Rassemblement national",
+    "width": 360,
+    "height": 105
+  },
   "eelv": {
-    "source": "https://www.lesecologistes.fr/res/european-greens.png",
-    "page": "https://lesecologistes.fr/",
-    "type": "site",
-    "width": 318,
-    "height": 166
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Logo_Les_%C3%89cologistes_(France).png",
+    "page": "https://commons.wikimedia.org/wiki/File:Logo_Les_%C3%89cologistes_(France).png",
+    "type": "commons",
+    "author": "AliFatehi",
+    "width": 360,
+    "height": 76
   },
   "parti-animaliste": {
     "source": "https://parti-animaliste.fr/wp-content/uploads/2026/04/logo.png",
@@ -190,7 +202,15 @@
     "width": 360,
     "height": 173
   },
-  "ensemble-pour-la-republique": null,
+  "ensemble-pour-la-republique": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/75/Groupe_EPR.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Groupe_EPR.png",
+    "type": "commons",
+    "author": "Ensemble pour la République",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 360,
+    "height": 318
+  },
   "place-publique": {
     "source": "https://console.mobilisation-place-publique.eu/serve/theme-asset/816028e7-20b4-45bf-a62d-56d3961dba01.svg",
     "page": "https://place-publique.eu/",
