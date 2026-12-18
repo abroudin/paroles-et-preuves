@@ -1,0 +1,43 @@
+{
+  "reviews": [
+    {
+      "id": "2026-groupe-socialistes-reserves",
+      "claim": "Le Conseil constitutionnel a assorti sa décision sur la présomption de légitime défense des forces de l’ordre de deux réserves d’interprétation.",
+      "source": "https://parti-socialiste.fr/vie-parlementaire/les-depute-es-socialistes-et-apparentes-deposent-une-loi-dabrogation-de-la-presomption-de-legitime-defense-des-forces-de-lordre/",
+      "status": "confirme",
+      "explanation": "La décision n° 2026-916 DC du Conseil constitutionnel du 17 décembre 2026 valide les dispositions contestées sous deux réserves d’interprétation. LCP, le 17 décembre 2026, décrit également deux réserves encadrant l’application du dispositif. Le nombre de réserves annoncé est donc confirmé.",
+      "evidenceLinks": [
+        "https://lcp.fr/actualites/la-presomption-d-usage-legal-des-armes-par-les-forces-de-l-ordre-validee-par-le-conseil"
+      ],
+      "method": "Contrôle du compte rendu indépendant de LCP daté du 17 décembre 2026, avec vérification du nombre de réserves et du périmètre de la décision.",
+      "checkedAt": "2026-12-18",
+      "independentEvidenceVerified": true
+    },
+    {
+      "id": "2026-collectif-pa-saumons",
+      "claim": "Le projet Pure Salmon au Verdon-sur-Mer prévoit une capacité de production allant jusqu’à 10 000 tonnes de saumons par an.",
+      "source": "https://parti-animaliste.fr/news/communique-de-presse/ferme-usine-pure-salmon-le-prefet-doit-dire-non",
+      "status": "confirme",
+      "explanation": "Dans son avis du 19 janvier 2026, le Conseil scientifique de l’estuaire de la Gironde, dont le secrétariat est assuré par la DREAL Nouvelle-Aquitaine, décrit un projet visant à produire et transformer annuellement 10 000 tonnes de saumons atlantiques au Verdon-sur-Mer. Il s’agit d’une capacité projetée, pas d’une production déjà réalisée.",
+      "evidenceLinks": [
+        "https://www.nouvelle-aquitaine.developpement-durable.gouv.fr/IMG/pdf/avis_cseg_pure_salmon.pdf#page=1"
+      ],
+      "method": "Lecture directe de l’avis officiel du Conseil scientifique daté du 19 janvier 2026 et contrôle du lieu, de l’unité, de la périodicité et du caractère projeté.",
+      "checkedAt": "2026-12-18",
+      "independentEvidenceVerified": true
+    },
+    {
+      "id": "2026-collectif-sd-article-20",
+      "claim": "L’article 20 de la Constitution rend le Gouvernement responsable devant le Parlement.",
+      "source": "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/",
+      "status": "confirme",
+      "explanation": "L’article 20 de la Constitution du 4 octobre 1958, dans sa version en vigueur au 18 décembre 2026 publiée par Légifrance, dispose que le Gouvernement est responsable devant le Parlement, selon les conditions des articles 49 et 50. La proposition reprend fidèlement cette règle constitutionnelle.",
+      "evidenceLinks": [
+        "https://www.legifrance.gouv.fr/codes/section_lc/JORFTEXT000000571356/LEGISCTA000006095823/"
+      ],
+      "method": "Lecture directe du texte constitutionnel consolidé sur Légifrance le 18 décembre 2026, avec contrôle de l’article, du sujet juridique et du renvoi aux articles 49 et 50.",
+      "checkedAt": "2026-12-18",
+      "independentEvidenceVerified": true
+    }
+  ]
+}
