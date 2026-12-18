@@ -1,7 +1,7 @@
 """Cache source logos as inert PNG files. Only run when the source registry changes."""
-import io, json, re, subprocess, time
+import io, json, re, subprocess
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit, quote
+from urllib.parse import urljoin, urlsplit
 from concurrent.futures import ThreadPoolExecutor
 import requests
 from bs4 import BeautifulSoup
@@ -11,7 +11,7 @@ out=Path('assets/parties')
 out.mkdir(parents=True,exist_ok=True)
 manifest=out/'sources.json'
 previous=json.loads(manifest.read_text()) if manifest.exists() else {}
-registry=json.loads(Path('data/party-sources.json').read_text())
+registry=json.loads(Path('data/party-logos.json').read_text())
 Image.MAX_IMAGE_PIXELS=25000000
 def get(url):
     if not url.startswith('https://'): raise ValueError()
@@ -46,17 +46,17 @@ def images(page,wiki):
 
 def download(item):
     key,entry=item
-    domain=entry[0]
     target=out/(key+'.png')
-    pages=[]
-    if domain: pages.append(('https://'+domain+'/',False))
-    if len(entry)>1: pages.append(('https://fr.wikipedia.org/wiki/'+quote(entry[1].replace(' ','_')),True))
-    options=[]
-    for page,wiki in pages:
-        try:
-            options.extend((rank,url,kind,page) for rank,url,kind in images(page,wiki)[:6])
-        except Exception: pass
-    for _,url,kind,page in sorted(options,key=lambda o:o[0]):
+    if entry:
+        if target.exists() and previous.get(key) and previous[key]['source']==entry['source']:
+            return key, previous[key]
+        options=[(0,entry['source'],entry['type'],entry['page'])]
+    else:
+        options=[]
+        for page,wiki in [('https://fr.wikipedia.org/wiki/La_Convention',True),('https://sengager.la-convention.fr/',False)]:
+            try: options.extend((rank,url,kind,page) for rank,url,kind in images(page,wiki)[:4])
+            except Exception: pass
+    for _,url,kind,page in options:
         try:
             final,body=get(url)
             if b'<svg' in body[:2000]:
@@ -66,9 +66,9 @@ def download(item):
             if max(im.size)<32 or not im.getbbox():continue
             im.thumbnail((360,360),Image.Resampling.LANCZOS)
             im.save(target,'PNG')
-            return key,dict(source=final,page=page,type=kind,width=im.width,height=im.height)
+            return key,{**(entry or {}),'source':url,'page':page,'type':kind,'width':im.width,'height':im.height}
         except Exception: continue
-    return key,previous.get(key)
+    return key,None
 with ThreadPoolExecutor(4) as pool:
     entries=dict(pool.map(download,registry.items()))
 manifest.write_text(json.dumps(entries,indent=2,ensure_ascii=False)+'\n')

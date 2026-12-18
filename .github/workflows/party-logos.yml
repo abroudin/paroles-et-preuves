@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['data/party-sources.json', 'scripts/party-logos.py', '.github/workflows/party-logos.yml']
+    paths: ['data/party-logos.json', 'scripts/party-logos.py', '.github/workflows/party-logos.yml']
 permissions:
   contents: write
 jobs:
