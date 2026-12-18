@@ -1,0 +1,36 @@
+name: Collecte de liens publics
+on:
+  schedule:
+    - cron: '21 4,16 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/collect-watch.py', '.github/workflows/veille.yml']
+concurrency:
+  group: collecte-liens
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 scripts/test-watch.py
+      - run: python3 scripts/collect-watch.py
+      - name: Conserver les liens et les erreurs même en cas de panne des sources
+        if: always() && hashFiles('data/watch-inbox.json') != ''
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/watch-inbox.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Actualiser les liens à examiner et les contrôles de disponibilité'
+          for attempt in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase origin main || exit 1
+          done
+          exit 1
