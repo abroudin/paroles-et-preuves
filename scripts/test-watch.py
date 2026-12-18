@@ -15,3 +15,11 @@ assert s['sources'][a]['lastSuccess']=='2' and 'lastSuccess' not in s['sources']
 assert m['collect'](s,[a,b],'4',lambda u:(links,None)) == 2
 assert s['sources'][b]['error'] is None
 print('OK')
+short = b'<feed xmlns:yt="urn:yt"><yt:channelId>test</yt:channelId><entry><yt:channelId>UCtest</yt:channelId><yt:videoId>abcdefghijk</yt:videoId></entry></feed>'
+assert len(m['parse'](feed,short)) == 1
+try:
+    m['parse'](feed,short.replace(b'UCtest',b'UCother'))
+except ValueError:
+    pass
+else:
+    raise AssertionError('foreign channel accepted')
