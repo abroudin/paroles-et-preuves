@@ -20,9 +20,20 @@ class Links(HTMLParser):
 def parse(url, body):
     if 'youtube.com/feeds/' in url:
         root = ET.fromstring(body)
-        if root.findtext('{*}channelId') != url.split('=')[-1]:
+        expected = url.split('=')[-1]
+        def matches(value):
+            return value.strip() in (expected, expected.removeprefix('UC'))
+        entries = root.findall('{*}entry')
+        root_id = root.findtext('{*}channelId') or ''
+        # Some feeds omit the UC prefix at feed level. Check each entry too.
+        if root_id and not matches(root_id):
             raise ValueError('unexpected channel')
-        ids = [e.findtext('{*}videoId') for e in root.findall('{*}entry')]
+        ids = []
+        for entry in entries:
+            cid = entry.findtext('{*}channelId') or root_id
+            if not matches(cid):
+                raise ValueError('unexpected video channel')
+            ids.append(entry.findtext('{*}videoId'))
         return ['https://www.youtube.com/watch?v='+v for v in ids if v and re.fullmatch(r'[\w-]{11}', v)]
     parser = Links()
     parser.feed(body.decode('utf8', errors='replace'))
