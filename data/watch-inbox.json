@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T03:07:11+00:00",
+  "checkedAt": "2026-12-18T03:08:04+00:00",
   "links": {
     "https://debout.fr/notre-mouvement/": {
       "firstSeen": "2026-12-18T03:07:11+00:00",
@@ -5832,277 +5832,1192 @@
     "https://www.unenouvelleenergie.fr/contacts-utiles/": {
       "firstSeen": "2026-12-18T03:07:11+00:00",
       "source": "https://www.unenouvelleenergie.fr/actualites/"
+    },
+    "https://www.youtube.com/watch?v=nLujI6HuH24": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg"
+    },
+    "https://www.youtube.com/watch?v=lxzkPzNSEsk": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg"
+    },
+    "https://www.youtube.com/watch?v=BGgsN6_ekmQ": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg"
+    },
+    "https://www.youtube.com/watch?v=i9od3t6Wu5g": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg"
+    },
+    "https://www.youtube.com/watch?v=wicA4aB9Jwo": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg"
+    },
+    "https://www.youtube.com/watch?v=catieS_Ugi8": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg"
+    },
+    "https://www.youtube.com/watch?v=b9Z6GhC9-uo": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg"
+    },
+    "https://www.youtube.com/watch?v=EYta4Elmrho": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg"
+    },
+    "https://www.youtube.com/watch?v=2PdbtUfjuHI": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg"
+    },
+    "https://www.youtube.com/watch?v=4CtTqtpXr3w": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg"
+    },
+    "https://www.youtube.com/watch?v=LhhpXpCDeI0": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg"
+    },
+    "https://www.youtube.com/watch?v=j3KKRgPQLno": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg"
+    },
+    "https://www.youtube.com/watch?v=XVzs-pCYG5o": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg"
+    },
+    "https://www.youtube.com/watch?v=hckzKANUJIc": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg"
+    },
+    "https://www.youtube.com/watch?v=AyUk1aeKjAg": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg"
+    },
+    "https://www.youtube.com/watch?v=pUM-F0ZoYrM": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7OMeUFuZMacpPk2fc9UlOA"
+    },
+    "https://www.youtube.com/watch?v=cMVeJ-CBkMs": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7OMeUFuZMacpPk2fc9UlOA"
+    },
+    "https://www.youtube.com/watch?v=uyEC4xrv-Fw": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7OMeUFuZMacpPk2fc9UlOA"
+    },
+    "https://www.youtube.com/watch?v=-WzRPg-zgyo": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7OMeUFuZMacpPk2fc9UlOA"
+    },
+    "https://www.youtube.com/watch?v=N1TlpR07k0E": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7OMeUFuZMacpPk2fc9UlOA"
+    },
+    "https://www.youtube.com/watch?v=vgJ2upU0zGU": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7OMeUFuZMacpPk2fc9UlOA"
+    },
+    "https://www.youtube.com/watch?v=VmlLfUpV_XA": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7OMeUFuZMacpPk2fc9UlOA"
+    },
+    "https://www.youtube.com/watch?v=gKDiiZrX7ec": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7OMeUFuZMacpPk2fc9UlOA"
+    },
+    "https://www.youtube.com/watch?v=D7zFFuXf0gY": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7OMeUFuZMacpPk2fc9UlOA"
+    },
+    "https://www.youtube.com/watch?v=vSb0kTYhUSc": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7OMeUFuZMacpPk2fc9UlOA"
+    },
+    "https://www.youtube.com/watch?v=DXFYTEN2_Wk": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7OMeUFuZMacpPk2fc9UlOA"
+    },
+    "https://www.youtube.com/watch?v=WnonKgWCr7w": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7OMeUFuZMacpPk2fc9UlOA"
+    },
+    "https://www.youtube.com/watch?v=u6a4vLAv-jQ": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7OMeUFuZMacpPk2fc9UlOA"
+    },
+    "https://www.youtube.com/watch?v=xdnKenOBu3s": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7OMeUFuZMacpPk2fc9UlOA"
+    },
+    "https://www.youtube.com/watch?v=LIkQbykub9w": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7OMeUFuZMacpPk2fc9UlOA"
+    },
+    "https://www.youtube.com/watch?v=SrYfR7SGjUs": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIQGSp79vVch0vO3Efqif_w"
+    },
+    "https://www.youtube.com/watch?v=I7yZcMRwLAQ": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIQGSp79vVch0vO3Efqif_w"
+    },
+    "https://www.youtube.com/watch?v=3eMaVbxcq40": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIQGSp79vVch0vO3Efqif_w"
+    },
+    "https://www.youtube.com/watch?v=4QNMtwY3LTU": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIQGSp79vVch0vO3Efqif_w"
+    },
+    "https://www.youtube.com/watch?v=_1yLr2gn9Uo": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIQGSp79vVch0vO3Efqif_w"
+    },
+    "https://www.youtube.com/watch?v=7vWTBpIPQ4g": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIQGSp79vVch0vO3Efqif_w"
+    },
+    "https://www.youtube.com/watch?v=QtA3IIhSC78": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIQGSp79vVch0vO3Efqif_w"
+    },
+    "https://www.youtube.com/watch?v=Z5C1NOwsGbI": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIQGSp79vVch0vO3Efqif_w"
+    },
+    "https://www.youtube.com/watch?v=aCTIE2XS55Y": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIQGSp79vVch0vO3Efqif_w"
+    },
+    "https://www.youtube.com/watch?v=0FADWJOcClA": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIQGSp79vVch0vO3Efqif_w"
+    },
+    "https://www.youtube.com/watch?v=M9pcnf2Dz3c": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIQGSp79vVch0vO3Efqif_w"
+    },
+    "https://www.youtube.com/watch?v=G7feTtQjUO4": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIQGSp79vVch0vO3Efqif_w"
+    },
+    "https://www.youtube.com/watch?v=OXb4EcY8KHo": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIQGSp79vVch0vO3Efqif_w"
+    },
+    "https://www.youtube.com/watch?v=nwcR-zt0e1o": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIQGSp79vVch0vO3Efqif_w"
+    },
+    "https://www.youtube.com/watch?v=-EUH1C4YoaQ": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIQGSp79vVch0vO3Efqif_w"
+    },
+    "https://www.youtube.com/watch?v=wvZnzbcp6Jg": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOcDPuYTuxoRBtfmTBXtqBA"
+    },
+    "https://www.youtube.com/watch?v=ASWaXFBvtq4": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOcDPuYTuxoRBtfmTBXtqBA"
+    },
+    "https://www.youtube.com/watch?v=OKb8YhPtgCA": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOcDPuYTuxoRBtfmTBXtqBA"
+    },
+    "https://www.youtube.com/watch?v=eA5TXPJlf7M": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOcDPuYTuxoRBtfmTBXtqBA"
+    },
+    "https://www.youtube.com/watch?v=lyKfBej8j4E": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOcDPuYTuxoRBtfmTBXtqBA"
+    },
+    "https://www.youtube.com/watch?v=tR5NQ60IPQE": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOcDPuYTuxoRBtfmTBXtqBA"
+    },
+    "https://www.youtube.com/watch?v=Us7wCMMqvP4": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOcDPuYTuxoRBtfmTBXtqBA"
+    },
+    "https://www.youtube.com/watch?v=Vbu57wVHZBw": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOcDPuYTuxoRBtfmTBXtqBA"
+    },
+    "https://www.youtube.com/watch?v=LPDkEZeVsFo": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOcDPuYTuxoRBtfmTBXtqBA"
+    },
+    "https://www.youtube.com/watch?v=qGaabFkthY8": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOcDPuYTuxoRBtfmTBXtqBA"
+    },
+    "https://www.youtube.com/watch?v=HuQ7vUhs-QA": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOcDPuYTuxoRBtfmTBXtqBA"
+    },
+    "https://www.youtube.com/watch?v=xD4O-K_3dl8": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOcDPuYTuxoRBtfmTBXtqBA"
+    },
+    "https://www.youtube.com/watch?v=cjB0Bcht8DQ": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOcDPuYTuxoRBtfmTBXtqBA"
+    },
+    "https://www.youtube.com/watch?v=fmKDhmF1D4o": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOcDPuYTuxoRBtfmTBXtqBA"
+    },
+    "https://www.youtube.com/watch?v=LDaARPG9CWY": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOcDPuYTuxoRBtfmTBXtqBA"
+    },
+    "https://www.youtube.com/watch?v=G-EtCHwkB_4": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPaeEhnVIdn4T01gUphIltw"
+    },
+    "https://www.youtube.com/watch?v=HNlOurCOzsA": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPaeEhnVIdn4T01gUphIltw"
+    },
+    "https://www.youtube.com/watch?v=LENvK_f9wYY": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPaeEhnVIdn4T01gUphIltw"
+    },
+    "https://www.youtube.com/watch?v=Tv71_a86uJw": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPaeEhnVIdn4T01gUphIltw"
+    },
+    "https://www.youtube.com/watch?v=Z5lo8skBltQ": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPaeEhnVIdn4T01gUphIltw"
+    },
+    "https://www.youtube.com/watch?v=885s68ZKtdM": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPaeEhnVIdn4T01gUphIltw"
+    },
+    "https://www.youtube.com/watch?v=cJRI8Y2Q9eI": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPaeEhnVIdn4T01gUphIltw"
+    },
+    "https://www.youtube.com/watch?v=lRkJaL4MAZI": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPaeEhnVIdn4T01gUphIltw"
+    },
+    "https://www.youtube.com/watch?v=rZI6feRGjc4": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPaeEhnVIdn4T01gUphIltw"
+    },
+    "https://www.youtube.com/watch?v=iIz0B1g59QM": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPaeEhnVIdn4T01gUphIltw"
+    },
+    "https://www.youtube.com/watch?v=uhgcMojL788": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPaeEhnVIdn4T01gUphIltw"
+    },
+    "https://www.youtube.com/watch?v=V_6uWA4HYmA": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPaeEhnVIdn4T01gUphIltw"
+    },
+    "https://www.youtube.com/watch?v=WUej45eprsA": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPaeEhnVIdn4T01gUphIltw"
+    },
+    "https://www.youtube.com/watch?v=xFsfJPiICuk": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPaeEhnVIdn4T01gUphIltw"
+    },
+    "https://www.youtube.com/watch?v=jL0yadNUn-4": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPaeEhnVIdn4T01gUphIltw"
+    },
+    "https://www.youtube.com/watch?v=HLfRRTImHFw": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRkuLQabW1hsihpZuHJSbEA"
+    },
+    "https://www.youtube.com/watch?v=e3ytDdNExe4": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRkuLQabW1hsihpZuHJSbEA"
+    },
+    "https://www.youtube.com/watch?v=I1IIrk0l_iY": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRkuLQabW1hsihpZuHJSbEA"
+    },
+    "https://www.youtube.com/watch?v=p929gMZUDxg": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRkuLQabW1hsihpZuHJSbEA"
+    },
+    "https://www.youtube.com/watch?v=20QBW8eRyzs": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRkuLQabW1hsihpZuHJSbEA"
+    },
+    "https://www.youtube.com/watch?v=NaOr1be9_tI": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRkuLQabW1hsihpZuHJSbEA"
+    },
+    "https://www.youtube.com/watch?v=84HDDOEYmMw": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRkuLQabW1hsihpZuHJSbEA"
+    },
+    "https://www.youtube.com/watch?v=GZgsGjrfWx8": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRkuLQabW1hsihpZuHJSbEA"
+    },
+    "https://www.youtube.com/watch?v=g86HpR_Nxgk": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRkuLQabW1hsihpZuHJSbEA"
+    },
+    "https://www.youtube.com/watch?v=5ucNlO-q3xM": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRkuLQabW1hsihpZuHJSbEA"
+    },
+    "https://www.youtube.com/watch?v=W9KyeHyiQjU": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRkuLQabW1hsihpZuHJSbEA"
+    },
+    "https://www.youtube.com/watch?v=5_K5l-naz08": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRkuLQabW1hsihpZuHJSbEA"
+    },
+    "https://www.youtube.com/watch?v=OTLShYcaX8o": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRkuLQabW1hsihpZuHJSbEA"
+    },
+    "https://www.youtube.com/watch?v=XG7_RYQQ7Ko": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRkuLQabW1hsihpZuHJSbEA"
+    },
+    "https://www.youtube.com/watch?v=oWgPS7YbpEQ": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRkuLQabW1hsihpZuHJSbEA"
+    },
+    "https://www.youtube.com/watch?v=cJ1D8uMpp9I": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZsh-MrJftAOP_-ZgRgLScw"
+    },
+    "https://www.youtube.com/watch?v=_Ynwa4gz-5E": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZsh-MrJftAOP_-ZgRgLScw"
+    },
+    "https://www.youtube.com/watch?v=T2e1OwOamfQ": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZsh-MrJftAOP_-ZgRgLScw"
+    },
+    "https://www.youtube.com/watch?v=j62cJwdDFns": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZsh-MrJftAOP_-ZgRgLScw"
+    },
+    "https://www.youtube.com/watch?v=Ob0FkKwFdkM": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZsh-MrJftAOP_-ZgRgLScw"
+    },
+    "https://www.youtube.com/watch?v=TYIonyczgEs": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZsh-MrJftAOP_-ZgRgLScw"
+    },
+    "https://www.youtube.com/watch?v=NkLVJX_S6cU": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZsh-MrJftAOP_-ZgRgLScw"
+    },
+    "https://www.youtube.com/watch?v=_oi_KAJ3Cbg": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZsh-MrJftAOP_-ZgRgLScw"
+    },
+    "https://www.youtube.com/watch?v=NoC03cD-NDc": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZsh-MrJftAOP_-ZgRgLScw"
+    },
+    "https://www.youtube.com/watch?v=Hn6hf6eCo9g": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZsh-MrJftAOP_-ZgRgLScw"
+    },
+    "https://www.youtube.com/watch?v=tkezFXHfaso": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZsh-MrJftAOP_-ZgRgLScw"
+    },
+    "https://www.youtube.com/watch?v=b58cl816ILw": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZsh-MrJftAOP_-ZgRgLScw"
+    },
+    "https://www.youtube.com/watch?v=nVQClWu_61k": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZsh-MrJftAOP_-ZgRgLScw"
+    },
+    "https://www.youtube.com/watch?v=mxTlFCCQC44": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZsh-MrJftAOP_-ZgRgLScw"
+    },
+    "https://www.youtube.com/watch?v=xRCh59c9buI": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZsh-MrJftAOP_-ZgRgLScw"
+    },
+    "https://www.youtube.com/watch?v=R0yTAxpw2lY": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeWMp4Frgyv275gSnWNYoZQ"
+    },
+    "https://www.youtube.com/watch?v=Idar5-MdZc8": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeWMp4Frgyv275gSnWNYoZQ"
+    },
+    "https://www.youtube.com/watch?v=lwrmeEupfUA": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeWMp4Frgyv275gSnWNYoZQ"
+    },
+    "https://www.youtube.com/watch?v=-SFUJbdswVI": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeWMp4Frgyv275gSnWNYoZQ"
+    },
+    "https://www.youtube.com/watch?v=XdVYp5-_gVw": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeWMp4Frgyv275gSnWNYoZQ"
+    },
+    "https://www.youtube.com/watch?v=AjcUKM7qoJ8": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeWMp4Frgyv275gSnWNYoZQ"
+    },
+    "https://www.youtube.com/watch?v=6m2IFOu5JvE": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeWMp4Frgyv275gSnWNYoZQ"
+    },
+    "https://www.youtube.com/watch?v=zUuFBOSsJMM": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeWMp4Frgyv275gSnWNYoZQ"
+    },
+    "https://www.youtube.com/watch?v=Qbj8hosqaT4": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeWMp4Frgyv275gSnWNYoZQ"
+    },
+    "https://www.youtube.com/watch?v=1JZ3DaUf63w": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeWMp4Frgyv275gSnWNYoZQ"
+    },
+    "https://www.youtube.com/watch?v=u8AaX3gu3Ls": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeWMp4Frgyv275gSnWNYoZQ"
+    },
+    "https://www.youtube.com/watch?v=HiqViBrQXpY": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeWMp4Frgyv275gSnWNYoZQ"
+    },
+    "https://www.youtube.com/watch?v=n52R79aSKJM": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeWMp4Frgyv275gSnWNYoZQ"
+    },
+    "https://www.youtube.com/watch?v=GyjkV5rHkl8": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeWMp4Frgyv275gSnWNYoZQ"
+    },
+    "https://www.youtube.com/watch?v=qy7DLErQCrc": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeWMp4Frgyv275gSnWNYoZQ"
+    },
+    "https://www.youtube.com/watch?v=kOVwaMMd1MI": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfA5DnCDX3Ixy5QOAMGtBlA"
+    },
+    "https://www.youtube.com/watch?v=f4tm9dn27TA": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfA5DnCDX3Ixy5QOAMGtBlA"
+    },
+    "https://www.youtube.com/watch?v=TqZF8-P13EU": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfA5DnCDX3Ixy5QOAMGtBlA"
+    },
+    "https://www.youtube.com/watch?v=3Z_G9IB0xjE": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfA5DnCDX3Ixy5QOAMGtBlA"
+    },
+    "https://www.youtube.com/watch?v=9Hjgim6ubnw": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfA5DnCDX3Ixy5QOAMGtBlA"
+    },
+    "https://www.youtube.com/watch?v=jRsa7yGPCDQ": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfA5DnCDX3Ixy5QOAMGtBlA"
+    },
+    "https://www.youtube.com/watch?v=TFIyWG0nNTo": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfA5DnCDX3Ixy5QOAMGtBlA"
+    },
+    "https://www.youtube.com/watch?v=IWWxHld0NII": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfA5DnCDX3Ixy5QOAMGtBlA"
+    },
+    "https://www.youtube.com/watch?v=pN1mQVWsjog": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfA5DnCDX3Ixy5QOAMGtBlA"
+    },
+    "https://www.youtube.com/watch?v=kHX-hv6gqrg": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfA5DnCDX3Ixy5QOAMGtBlA"
+    },
+    "https://www.youtube.com/watch?v=Q9HWqIKUb74": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfA5DnCDX3Ixy5QOAMGtBlA"
+    },
+    "https://www.youtube.com/watch?v=8d7RscNuo-A": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfA5DnCDX3Ixy5QOAMGtBlA"
+    },
+    "https://www.youtube.com/watch?v=4y809i6aLRg": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfA5DnCDX3Ixy5QOAMGtBlA"
+    },
+    "https://www.youtube.com/watch?v=tD2LYNGdrYQ": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfA5DnCDX3Ixy5QOAMGtBlA"
+    },
+    "https://www.youtube.com/watch?v=RiN7-0mUj1Y": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfA5DnCDX3Ixy5QOAMGtBlA"
+    },
+    "https://www.youtube.com/watch?v=LK8QWuCzG8M": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixe3VYdKvKavOyopBxsKCw"
+    },
+    "https://www.youtube.com/watch?v=7xkWFED74ys": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixe3VYdKvKavOyopBxsKCw"
+    },
+    "https://www.youtube.com/watch?v=6MMZrSy0xB0": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixe3VYdKvKavOyopBxsKCw"
+    },
+    "https://www.youtube.com/watch?v=NfTl52u2UGg": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixe3VYdKvKavOyopBxsKCw"
+    },
+    "https://www.youtube.com/watch?v=p0wAngMYqmQ": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixe3VYdKvKavOyopBxsKCw"
+    },
+    "https://www.youtube.com/watch?v=3S5mnFkkdfY": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixe3VYdKvKavOyopBxsKCw"
+    },
+    "https://www.youtube.com/watch?v=m3ikp_m-7JE": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixe3VYdKvKavOyopBxsKCw"
+    },
+    "https://www.youtube.com/watch?v=xuT9RCtuHf4": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixe3VYdKvKavOyopBxsKCw"
+    },
+    "https://www.youtube.com/watch?v=h-i5Fzn_UBk": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixe3VYdKvKavOyopBxsKCw"
+    },
+    "https://www.youtube.com/watch?v=zbKs8JzYOO4": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixe3VYdKvKavOyopBxsKCw"
+    },
+    "https://www.youtube.com/watch?v=oyoi89P3oMI": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixe3VYdKvKavOyopBxsKCw"
+    },
+    "https://www.youtube.com/watch?v=705UT7gFJS8": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixe3VYdKvKavOyopBxsKCw"
+    },
+    "https://www.youtube.com/watch?v=fnbhb-1l4pQ": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixe3VYdKvKavOyopBxsKCw"
+    },
+    "https://www.youtube.com/watch?v=jYh_-GXPnH0": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixe3VYdKvKavOyopBxsKCw"
+    },
+    "https://www.youtube.com/watch?v=eGBV2g3b2qA": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCixe3VYdKvKavOyopBxsKCw"
+    },
+    "https://www.youtube.com/watch?v=5rY2lb6O0pk": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjTbZBXEw-gplUAnMXLYHpg"
+    },
+    "https://www.youtube.com/watch?v=2AnDgd6Z2Po": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjTbZBXEw-gplUAnMXLYHpg"
+    },
+    "https://www.youtube.com/watch?v=AtseAu1Jc0o": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjTbZBXEw-gplUAnMXLYHpg"
+    },
+    "https://www.youtube.com/watch?v=Xh_Xkg8YJUM": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjTbZBXEw-gplUAnMXLYHpg"
+    },
+    "https://www.youtube.com/watch?v=sdFWllhe3jw": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjTbZBXEw-gplUAnMXLYHpg"
+    },
+    "https://www.youtube.com/watch?v=imuElUD1RiM": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjTbZBXEw-gplUAnMXLYHpg"
+    },
+    "https://www.youtube.com/watch?v=kGrMhRvXcwI": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjTbZBXEw-gplUAnMXLYHpg"
+    },
+    "https://www.youtube.com/watch?v=Hygi8Z7RgrQ": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjTbZBXEw-gplUAnMXLYHpg"
+    },
+    "https://www.youtube.com/watch?v=vMyJd0B4_Z0": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjTbZBXEw-gplUAnMXLYHpg"
+    },
+    "https://www.youtube.com/watch?v=TqQgjrN0bYQ": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjTbZBXEw-gplUAnMXLYHpg"
+    },
+    "https://www.youtube.com/watch?v=pWnSVuHdxpo": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjTbZBXEw-gplUAnMXLYHpg"
+    },
+    "https://www.youtube.com/watch?v=KZYxqoTTltU": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjTbZBXEw-gplUAnMXLYHpg"
+    },
+    "https://www.youtube.com/watch?v=_T3krOQ_gl0": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjTbZBXEw-gplUAnMXLYHpg"
+    },
+    "https://www.youtube.com/watch?v=S1td38GwcWQ": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjTbZBXEw-gplUAnMXLYHpg"
+    },
+    "https://www.youtube.com/watch?v=e7HBVqq_L0o": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjTbZBXEw-gplUAnMXLYHpg"
+    },
+    "https://www.youtube.com/watch?v=0tEpBDQcQ6M": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjb9thdXXl4wmeb8ArPna9g"
+    },
+    "https://www.youtube.com/watch?v=y2iFxMvjOCQ": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjb9thdXXl4wmeb8ArPna9g"
+    },
+    "https://www.youtube.com/watch?v=KDoCKKAwZME": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjb9thdXXl4wmeb8ArPna9g"
+    },
+    "https://www.youtube.com/watch?v=NmO_HVkaC-M": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjb9thdXXl4wmeb8ArPna9g"
+    },
+    "https://www.youtube.com/watch?v=zVFDzY1ct50": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjb9thdXXl4wmeb8ArPna9g"
+    },
+    "https://www.youtube.com/watch?v=wso5ifo3AY8": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjb9thdXXl4wmeb8ArPna9g"
+    },
+    "https://www.youtube.com/watch?v=ceHHUD66ork": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjb9thdXXl4wmeb8ArPna9g"
+    },
+    "https://www.youtube.com/watch?v=-O8SxQRi2hQ": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjb9thdXXl4wmeb8ArPna9g"
+    },
+    "https://www.youtube.com/watch?v=lCGbrYSYIfk": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjb9thdXXl4wmeb8ArPna9g"
+    },
+    "https://www.youtube.com/watch?v=IHFWF1YC8Js": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjb9thdXXl4wmeb8ArPna9g"
+    },
+    "https://www.youtube.com/watch?v=BEs-HQ0yl2I": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjb9thdXXl4wmeb8ArPna9g"
+    },
+    "https://www.youtube.com/watch?v=Pu26REYL61k": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjb9thdXXl4wmeb8ArPna9g"
+    },
+    "https://www.youtube.com/watch?v=KyLjZfE8iVQ": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjb9thdXXl4wmeb8ArPna9g"
+    },
+    "https://www.youtube.com/watch?v=cVpypAKTlu0": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjb9thdXXl4wmeb8ArPna9g"
+    },
+    "https://www.youtube.com/watch?v=KDGUdG2j6jA": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjb9thdXXl4wmeb8ArPna9g"
+    },
+    "https://www.youtube.com/watch?v=Ane69HdODto": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk-_PEY3iC6DIGJKuoEe9bw"
+    },
+    "https://www.youtube.com/watch?v=g1UU6IXtjoU": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk-_PEY3iC6DIGJKuoEe9bw"
+    },
+    "https://www.youtube.com/watch?v=EQWLfaRb_QA": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk-_PEY3iC6DIGJKuoEe9bw"
+    },
+    "https://www.youtube.com/watch?v=a9N2HHy1vBw": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk-_PEY3iC6DIGJKuoEe9bw"
+    },
+    "https://www.youtube.com/watch?v=0dAzDkysT0s": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk-_PEY3iC6DIGJKuoEe9bw"
+    },
+    "https://www.youtube.com/watch?v=8WxT6Ti2bdQ": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk-_PEY3iC6DIGJKuoEe9bw"
+    },
+    "https://www.youtube.com/watch?v=8kwqPsMtN5E": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk-_PEY3iC6DIGJKuoEe9bw"
+    },
+    "https://www.youtube.com/watch?v=Cfbkil2Hf6Q": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk-_PEY3iC6DIGJKuoEe9bw"
+    },
+    "https://www.youtube.com/watch?v=Tnf0teRuD5U": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk-_PEY3iC6DIGJKuoEe9bw"
+    },
+    "https://www.youtube.com/watch?v=RkO9d-lLo-A": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk-_PEY3iC6DIGJKuoEe9bw"
+    },
+    "https://www.youtube.com/watch?v=Sneh8kPza5Y": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk-_PEY3iC6DIGJKuoEe9bw"
+    },
+    "https://www.youtube.com/watch?v=H5Bo2uBVkk8": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk-_PEY3iC6DIGJKuoEe9bw"
+    },
+    "https://www.youtube.com/watch?v=PIihG-nsDvY": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk-_PEY3iC6DIGJKuoEe9bw"
+    },
+    "https://www.youtube.com/watch?v=XiuOX3sbl4w": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk-_PEY3iC6DIGJKuoEe9bw"
+    },
+    "https://www.youtube.com/watch?v=XdlqFzuKNSY": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk-_PEY3iC6DIGJKuoEe9bw"
+    },
+    "https://www.youtube.com/watch?v=8ZPjq5tVsBY": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtcYJQAVosqW1EvVa2g0o2g"
+    },
+    "https://www.youtube.com/watch?v=pRNF90CPz7Q": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtcYJQAVosqW1EvVa2g0o2g"
+    },
+    "https://www.youtube.com/watch?v=8XWQP2QLqig": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtcYJQAVosqW1EvVa2g0o2g"
+    },
+    "https://www.youtube.com/watch?v=RVazLtXmW7g": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtcYJQAVosqW1EvVa2g0o2g"
+    },
+    "https://www.youtube.com/watch?v=0Iwme9qHWeo": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtcYJQAVosqW1EvVa2g0o2g"
+    },
+    "https://www.youtube.com/watch?v=GHRRPHRWJbI": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtcYJQAVosqW1EvVa2g0o2g"
+    },
+    "https://www.youtube.com/watch?v=k_XbalkwHfo": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtcYJQAVosqW1EvVa2g0o2g"
+    },
+    "https://www.youtube.com/watch?v=pa1MXFt0sWw": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtcYJQAVosqW1EvVa2g0o2g"
+    },
+    "https://www.youtube.com/watch?v=Xhnr8LEFZds": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtcYJQAVosqW1EvVa2g0o2g"
+    },
+    "https://www.youtube.com/watch?v=gPQ8vu7mbn0": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtcYJQAVosqW1EvVa2g0o2g"
+    },
+    "https://www.youtube.com/watch?v=-EUoyNv3zGE": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtcYJQAVosqW1EvVa2g0o2g"
+    },
+    "https://www.youtube.com/watch?v=zwi43gGnCiU": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtcYJQAVosqW1EvVa2g0o2g"
+    },
+    "https://www.youtube.com/watch?v=FJAYLirkF0w": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtcYJQAVosqW1EvVa2g0o2g"
+    },
+    "https://www.youtube.com/watch?v=kZbO19U8ZwA": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtcYJQAVosqW1EvVa2g0o2g"
+    },
+    "https://www.youtube.com/watch?v=fZggvi0cI3Q": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtcYJQAVosqW1EvVa2g0o2g"
+    },
+    "https://www.youtube.com/watch?v=ucY0BkDRWLc": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxzNOk-4u6HyqDLHhwAaELQ"
+    },
+    "https://www.youtube.com/watch?v=fNbglf89kYw": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxzNOk-4u6HyqDLHhwAaELQ"
+    },
+    "https://www.youtube.com/watch?v=1kONKxlF5ks": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxzNOk-4u6HyqDLHhwAaELQ"
+    },
+    "https://www.youtube.com/watch?v=9lVjpurQY_g": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxzNOk-4u6HyqDLHhwAaELQ"
+    },
+    "https://www.youtube.com/watch?v=Q6tsxQW9k8k": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxzNOk-4u6HyqDLHhwAaELQ"
+    },
+    "https://www.youtube.com/watch?v=NRdmcK2DEto": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxzNOk-4u6HyqDLHhwAaELQ"
+    },
+    "https://www.youtube.com/watch?v=trL5lNUHFkY": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxzNOk-4u6HyqDLHhwAaELQ"
+    },
+    "https://www.youtube.com/watch?v=H-BulK1OZ4c": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxzNOk-4u6HyqDLHhwAaELQ"
+    },
+    "https://www.youtube.com/watch?v=RYMPWCa03cw": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxzNOk-4u6HyqDLHhwAaELQ"
+    },
+    "https://www.youtube.com/watch?v=B5Gh6rSVqcc": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxzNOk-4u6HyqDLHhwAaELQ"
+    },
+    "https://www.youtube.com/watch?v=Q5WJjL0UUQk": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxzNOk-4u6HyqDLHhwAaELQ"
+    },
+    "https://www.youtube.com/watch?v=4ndiPMypjOs": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxzNOk-4u6HyqDLHhwAaELQ"
+    },
+    "https://www.youtube.com/watch?v=vsFi0y94X5E": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxzNOk-4u6HyqDLHhwAaELQ"
+    },
+    "https://www.youtube.com/watch?v=JzCbacsjBbc": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxzNOk-4u6HyqDLHhwAaELQ"
+    },
+    "https://www.youtube.com/watch?v=F6t6Ph_yCHk": {
+      "firstSeen": "2026-12-18T03:08:04+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxzNOk-4u6HyqDLHhwAaELQ"
     }
   },
   "sources": {
     "https://debout.fr/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 8,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://horizonsleparti.fr/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 29,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://lafranceinsoumise.fr/actualites/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 36,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://les-patriotes.fr/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 21,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://lesecologistes.fr/posts": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 23,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://lesecologistes.fr/trombinoscope/RqKQhLKtZmERCT0kmqPoF/marine-tondelier": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 69,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://melenchon.fr/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 32,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://melenchon2027.fr/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 22,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://parti-animaliste.fr/mira-markovic-2027": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 13,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://parti-equinoxe.fr/actualites/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 51,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://parti-renaissance.fr/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 7,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://place-publique.eu/posts": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 26,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://rassemblementnational.fr/discours": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": "HTTPError307",
       "count": 0
     },
     "https://rassemblementnational.fr/membre/jordan-bardella": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": "HTTPError307",
       "count": 0
     },
     "https://rassemblementnational.fr/membre/marine-le-pen": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": "HTTPError307",
       "count": 0
     },
     "https://republicains.fr/actualites/m/bruno-retailleau/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 30,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://resistons-france.fr/actualites/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 3,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://upr.fr/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 25,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://upr.fr/upr-tv": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 21,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://villepin.fr/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": "no_links",
       "count": 0
     },
     "https://www.debout-la-france.fr/actualite/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 694,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.delphinebatho.fr/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 19,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.dupontaignan.fr/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 22,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.elysee.fr/emmanuel-macron": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 33,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.ericzemmour.fr/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 8,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.fabienroussel2027.fr/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 26,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.generationecologie.fr/sinformer/nos-positions/nos-actualites/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 41,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.info.gouv.fr/personnalite/sebastien-lecornu": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": "HTTPError403",
       "count": 0
     },
     "https://www.interieur.gouv.fr/ministres/laurent-nunez": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": "HTTPError403",
       "count": 0
     },
     "https://www.lutte-ouvriere.org/portail/rubrique/presidentielle-2027-la-campagne-de-nathalie-arthaud.html": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 80,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.parti-reconquete.fr/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 6,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.pcf.fr/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 42,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.unenouvelleenergie.fr/actualites/": {
-      "attempt": "2026-12-18T03:07:11+00:00",
+      "attempt": "2026-12-18T03:08:04+00:00",
       "error": null,
       "count": 101,
-      "lastSuccess": "2026-12-18T03:07:11+00:00"
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg": {
-      "attempt": "2026-12-18T03:07:11+00:00",
-      "error": "ValueError",
-      "count": 0
+      "attempt": "2026-12-18T03:08:04+00:00",
+      "error": null,
+      "count": 15,
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UC7OMeUFuZMacpPk2fc9UlOA": {
-      "attempt": "2026-12-18T03:07:11+00:00",
-      "error": "ValueError",
-      "count": 0
+      "attempt": "2026-12-18T03:08:04+00:00",
+      "error": null,
+      "count": 15,
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCIQGSp79vVch0vO3Efqif_w": {
-      "attempt": "2026-12-18T03:07:11+00:00",
-      "error": "ValueError",
-      "count": 0
+      "attempt": "2026-12-18T03:08:04+00:00",
+      "error": null,
+      "count": 15,
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCOcDPuYTuxoRBtfmTBXtqBA": {
-      "attempt": "2026-12-18T03:07:11+00:00",
-      "error": "ValueError",
-      "count": 0
+      "attempt": "2026-12-18T03:08:04+00:00",
+      "error": null,
+      "count": 15,
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCPaeEhnVIdn4T01gUphIltw": {
-      "attempt": "2026-12-18T03:07:11+00:00",
-      "error": "ValueError",
-      "count": 0
+      "attempt": "2026-12-18T03:08:04+00:00",
+      "error": null,
+      "count": 15,
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCRkuLQabW1hsihpZuHJSbEA": {
-      "attempt": "2026-12-18T03:07:11+00:00",
-      "error": "ValueError",
-      "count": 0
+      "attempt": "2026-12-18T03:08:04+00:00",
+      "error": null,
+      "count": 15,
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCZsh-MrJftAOP_-ZgRgLScw": {
-      "attempt": "2026-12-18T03:07:11+00:00",
-      "error": "ValueError",
-      "count": 0
+      "attempt": "2026-12-18T03:08:04+00:00",
+      "error": null,
+      "count": 15,
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCeWMp4Frgyv275gSnWNYoZQ": {
-      "attempt": "2026-12-18T03:07:11+00:00",
-      "error": "ValueError",
-      "count": 0
+      "attempt": "2026-12-18T03:08:04+00:00",
+      "error": null,
+      "count": 15,
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCfA5DnCDX3Ixy5QOAMGtBlA": {
-      "attempt": "2026-12-18T03:07:11+00:00",
-      "error": "ValueError",
-      "count": 0
+      "attempt": "2026-12-18T03:08:04+00:00",
+      "error": null,
+      "count": 15,
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCixe3VYdKvKavOyopBxsKCw": {
-      "attempt": "2026-12-18T03:07:11+00:00",
-      "error": "ValueError",
-      "count": 0
+      "attempt": "2026-12-18T03:08:04+00:00",
+      "error": null,
+      "count": 15,
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCjTbZBXEw-gplUAnMXLYHpg": {
-      "attempt": "2026-12-18T03:07:11+00:00",
-      "error": "ValueError",
-      "count": 0
+      "attempt": "2026-12-18T03:08:04+00:00",
+      "error": null,
+      "count": 15,
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCjb9thdXXl4wmeb8ArPna9g": {
-      "attempt": "2026-12-18T03:07:11+00:00",
-      "error": "ValueError",
-      "count": 0
+      "attempt": "2026-12-18T03:08:04+00:00",
+      "error": null,
+      "count": 15,
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCk-_PEY3iC6DIGJKuoEe9bw": {
-      "attempt": "2026-12-18T03:07:11+00:00",
-      "error": "ValueError",
-      "count": 0
+      "attempt": "2026-12-18T03:08:04+00:00",
+      "error": null,
+      "count": 15,
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCtcYJQAVosqW1EvVa2g0o2g": {
-      "attempt": "2026-12-18T03:07:11+00:00",
-      "error": "ValueError",
-      "count": 0
+      "attempt": "2026-12-18T03:08:04+00:00",
+      "error": null,
+      "count": 15,
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCxzNOk-4u6HyqDLHhwAaELQ": {
-      "attempt": "2026-12-18T03:07:11+00:00",
-      "error": "ValueError",
-      "count": 0
+      "attempt": "2026-12-18T03:08:04+00:00",
+      "error": null,
+      "count": 15,
+      "lastSuccess": "2026-12-18T03:08:04+00:00"
     }
   },
-  "successful": 27,
+  "successful": 42,
   "attempted": 48
 }
