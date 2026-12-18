@@ -1,0 +1,48 @@
+name: Publication et diagnostic
+on:
+  push:
+    branches: [main]
+    paths: ['data/incoming/*.json', '.github/workflows/publication.yml', 'scripts/publish.mjs']
+  workflow_dispatch:
+  schedule:
+    - cron: '17 20,21 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: publication-corpus
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node scripts/test-publish.mjs
+      - name: Appliquer les lots indépendamment
+        shell: bash
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            result=0
+            node scripts/publish.mjs || result=1
+            node scripts/validate-claims.mjs
+            git add -u -- data index.html
+            if git diff --cached --quiet; then exit "$result"; fi
+            git commit -m 'Publier les fiches documentées et synchroniser le site'
+            if git push origin HEAD:main; then exit "$result"; fi
+            git fetch origin main
+            git reset --hard origin/main
+          done
+          exit 1
+      - name: Diagnostic de fin de journée
+        if: always() && (github.event.schedule == '17 21 * * *' || github.event_name == 'workflow_dispatch')
+        run: |
+          set -o pipefail
+          node scripts/diagnostic.mjs 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"

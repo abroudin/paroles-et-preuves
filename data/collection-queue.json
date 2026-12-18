@@ -100,16 +100,22 @@
     },
     {
       "firstSeen": "2026-12-10",
-      "lastChecked": "2026-12-10",
-      "status": "a_verifier",
-      "claimIds": [],
+      "lastChecked": "2026-12-18",
+      "status": "integre",
+      "claimIds": [
+        "dec26-macron-budget",
+        "dec26-macron-lpm",
+        "dec26-macron-actualisation",
+        "dec26-macron-aid",
+        "dec26-macron-amiad"
+      ],
       "personId": "macron",
       "publicationDate": "2026-12-10",
       "declarationDate": "2026-12-10",
       "sourceType": "official_transcript",
       "url": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
       "access": "Extrait indexé du discours officiel consulté; texte intégral non contrôlé.",
-      "reason": "Discours sur la défense; vérifier notamment le périmètre et la période du doublement du budget militaire rapporté par Frandroid.",
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut.",
       "findings": [
         "https://www.frandroid.com/produits-android/3360527_ia-drones-robots-macron-reclame-un-effort-existentiel-aux-armees-francaises"
       ]
@@ -134,11 +140,13 @@
       "declarationDate": "2026-12-11",
       "sourceType": "official_transcript",
       "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-16",
-      "status": "a_verifier",
+      "lastChecked": "2026-12-18",
+      "status": "integre",
       "access": "page officielle consultée",
-      "reason": "Transcription officielle consultée partiellement; chiffres et périmètres à recouper.",
-      "claimIds": []
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut.",
+      "claimIds": [
+        "dec26-macron-chlordecone"
+      ]
     },
     {
       "personId": "jean-luc-melenchon",
@@ -204,6 +212,56 @@
       "access": "page officielle consultée",
       "reason": "Intervention datée sur le site officiel. Transcription intégrale non obtenue.",
       "claimIds": []
+    },
+    {
+      "personId": "francois-ruffin",
+      "url": "https://questions.assemblee-nationale.fr/q17/17-20022QE.htm",
+      "sourceType": "signed_text",
+      "firstSeen": "2026-12-18",
+      "publicationDate": "2026-12-01",
+      "declarationDate": null,
+      "claimIds": [
+        "dec26-ruffin-coty-emplois",
+        "dec26-ruffin-coty-distribution",
+        "dec26-ruffin-coty-benefices",
+        "dec26-ruffin-coty-exercice"
+      ],
+      "access": "Source consultée",
+      "lastChecked": "2026-12-18",
+      "status": "integre",
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
+    },
+    {
+      "personId": "delphine-batho",
+      "url": "https://questions.assemblee-nationale.fr/q17/17-20121QE.htm",
+      "sourceType": "signed_text",
+      "firstSeen": "2026-12-18",
+      "publicationDate": "2026-12-01",
+      "declarationDate": null,
+      "claimIds": [
+        "dec26-batho-kine-apl",
+        "dec26-batho-kine-rang"
+      ],
+      "access": "Source consultée",
+      "lastChecked": "2026-12-18",
+      "status": "integre",
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
+    },
+    {
+      "personId": "delphine-batho",
+      "url": "https://questions.assemblee-nationale.fr/q17/17-19968QE.htm",
+      "sourceType": "signed_text",
+      "firstSeen": "2026-12-18",
+      "publicationDate": "2026-12-01",
+      "declarationDate": null,
+      "claimIds": [
+        "dec26-batho-eau-montant",
+        "dec26-batho-eau-region"
+      ],
+      "access": "Source consultée",
+      "lastChecked": "2026-12-18",
+      "status": "integre",
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
     }
   ],
   "updatedAt": "2026-12-18"

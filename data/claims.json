@@ -1,6 +1,6 @@
 {
   "project": "Paroles & preuves",
-  "snapshotDate": "2026-12-08",
+  "snapshotDate": "2026-12-18",
   "status": "Analyses documentaires préliminaires, non validées par un comité de rédaction",
   "version": 4,
   "claims": [
@@ -1342,7 +1342,565 @@
         "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
+    },
+    {
+      "id": "dec26-ruffin-coty-emplois",
+      "personId": "francois-ruffin",
+      "date": "2026-12-01",
+      "publicationDate": "2026-12-01",
+      "theme": "Emploi",
+      "claim": "Selon François Ruffin, Coty a annoncé le 3 novembre 2026 la suppression de 155 des 200 postes en France.",
+      "rawQuote": "",
+      "context": "Question écrite n° 20022. Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
+      "source": "https://questions.assemblee-nationale.fr/q17/17-20022QE.htm",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://questions.assemblee-nationale.fr/q17/17-20022QE.htm",
+        "sourceExcerpt": "155 postes sur 200",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "dec26-ruffin-coty-distribution",
+      "personId": "francois-ruffin",
+      "date": "2026-12-01",
+      "publicationDate": "2026-12-01",
+      "theme": "Économie",
+      "claim": "François Ruffin indique que Coty a annoncé son retrait de la grande distribution en France en novembre 2026.",
+      "rawQuote": "",
+      "context": "Question écrite n° 20022. Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
+      "source": "https://questions.assemblee-nationale.fr/q17/17-20022QE.htm",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://questions.assemblee-nationale.fr/q17/17-20022QE.htm",
+        "sourceExcerpt": "l'arrêt de son activité",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "dec26-ruffin-coty-benefices",
+      "personId": "francois-ruffin",
+      "date": "2026-12-01",
+      "publicationDate": "2026-12-01",
+      "theme": "Économie",
+      "claim": "François Ruffin estime à près de 200 millions d’euros le bénéfice net cumulé de Coty France de 2022 à 2025.",
+      "rawQuote": "",
+      "context": "Question écrite n° 20022. Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
+      "source": "https://questions.assemblee-nationale.fr/q17/17-20022QE.htm",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://questions.assemblee-nationale.fr/q17/17-20022QE.htm",
+        "sourceExcerpt": "entre 2022 et 2025",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "dec26-ruffin-coty-exercice",
+      "personId": "francois-ruffin",
+      "date": "2026-12-01",
+      "publicationDate": "2026-12-01",
+      "theme": "Économie",
+      "claim": "François Ruffin chiffre à 38,5 millions d’euros le bénéfice net de Coty France pour le dernier exercice cité dans sa question.",
+      "rawQuote": "",
+      "context": "Question écrite n° 20022. Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
+      "source": "https://questions.assemblee-nationale.fr/q17/17-20022QE.htm",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://questions.assemblee-nationale.fr/q17/17-20022QE.htm",
+        "sourceExcerpt": "38,5 millions sur le dernier exercice",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "dec26-batho-kine-apl",
+      "personId": "delphine-batho",
+      "date": "2026-12-01",
+      "publicationDate": "2026-12-01",
+      "theme": "Santé",
+      "claim": "Delphine Batho situe à 55,7 l’indicateur d’accessibilité potentielle localisée aux kinésithérapeutes dans les Deux-Sèvres en 2024.",
+      "rawQuote": "",
+      "context": "Question écrite n° 20121. Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
+      "source": "https://questions.assemblee-nationale.fr/q17/17-20121QE.htm",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://questions.assemblee-nationale.fr/q17/17-20121QE.htm",
+        "sourceExcerpt": "55,7 dans les Deux-Sèvres",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "dec26-batho-kine-rang",
+      "personId": "delphine-batho",
+      "date": "2026-12-01",
+      "publicationDate": "2026-12-01",
+      "theme": "Santé",
+      "claim": "Selon Delphine Batho, les Deux-Sèvres avaient en 2024 l’indicateur d’accès aux kinésithérapeutes le plus bas de Nouvelle-Aquitaine.",
+      "rawQuote": "",
+      "context": "Question écrite n° 20121. Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
+      "source": "https://questions.assemblee-nationale.fr/q17/17-20121QE.htm",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://questions.assemblee-nationale.fr/q17/17-20121QE.htm",
+        "sourceExcerpt": "le niveau le plus faible de la région",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "dec26-batho-eau-montant",
+      "personId": "delphine-batho",
+      "date": "2026-12-01",
+      "publicationDate": "2026-12-01",
+      "theme": "Agriculture",
+      "claim": "Selon Delphine Batho, le plan Eau de 2023 prévoyait de doter le fonds d’investissement hydraulique agricole de 30 millions d’euros par an.",
+      "rawQuote": "",
+      "context": "Question écrite n° 19968. Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
+      "source": "https://questions.assemblee-nationale.fr/q17/17-19968QE.htm",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://questions.assemblee-nationale.fr/q17/17-19968QE.htm",
+        "sourceExcerpt": "30 millions d'euros par an",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "dec26-batho-eau-region",
+      "personId": "delphine-batho",
+      "date": "2026-12-01",
+      "publicationDate": "2026-12-01",
+      "theme": "Agriculture",
+      "claim": "Delphine Batho indique que les services régionaux de l’État ont lancé les appels à projets du fonds hydraulique agricole en 2025 et 2026.",
+      "rawQuote": "",
+      "context": "Question écrite n° 19968. Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
+      "source": "https://questions.assemblee-nationale.fr/q17/17-19968QE.htm",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://questions.assemblee-nationale.fr/q17/17-19968QE.htm",
+        "sourceExcerpt": "en 2025 et en 2026",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "dec26-macron-budget",
+      "personId": "macron",
+      "date": "2026-12-10",
+      "publicationDate": "2026-12-10",
+      "theme": "Défense",
+      "claim": "Emmanuel Macron affirme que le budget des armées françaises a doublé en dix ans.",
+      "rawQuote": "",
+      "context": "Discours des 150 ans de l’École de guerre. Attribution documentaire d’après la transcription officielle de l’Élysée. L’enregistrement n’a pas été contrôlé.",
+      "source": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "official_transcript",
+        "originalUrl": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
+        "sourceExcerpt": "doubler le budget",
+        "sourceChecked": true,
+        "originalChecked": false,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Attribution documentaire d’après la transcription officielle de l’Élysée. L’enregistrement n’a pas été contrôlé.",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du discours daté et attribué par l’Élysée. Paraphrase du passage, sans revendication de contrôle audiovisuel.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "dec26-macron-lpm",
+      "personId": "macron",
+      "date": "2026-12-10",
+      "publicationDate": "2026-12-10",
+      "theme": "Défense",
+      "claim": "Emmanuel Macron chiffre à 413 milliards d’euros les besoins couverts par la programmation militaire initiale de 2024 à 2030.",
+      "rawQuote": "",
+      "context": "Discours des 150 ans de l’École de guerre. Attribution documentaire d’après la transcription officielle de l’Élysée. L’enregistrement n’a pas été contrôlé.",
+      "source": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "official_transcript",
+        "originalUrl": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
+        "sourceExcerpt": "413 milliards d'euros",
+        "sourceChecked": true,
+        "originalChecked": false,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Attribution documentaire d’après la transcription officielle de l’Élysée. L’enregistrement n’a pas été contrôlé.",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du discours daté et attribué par l’Élysée. Paraphrase du passage, sans revendication de contrôle audiovisuel.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "dec26-macron-actualisation",
+      "personId": "macron",
+      "date": "2026-12-10",
+      "publicationDate": "2026-12-10",
+      "theme": "Défense",
+      "claim": "Selon Emmanuel Macron, l’actualisation de la programmation militaire promulguée en août 2026 ajoute 36 milliards d’euros au montant initial.",
+      "rawQuote": "",
+      "context": "Discours des 150 ans de l’École de guerre. Attribution documentaire d’après la transcription officielle de l’Élysée. L’enregistrement n’a pas été contrôlé.",
+      "source": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "official_transcript",
+        "originalUrl": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
+        "sourceExcerpt": "trente-six milliards d'euros",
+        "sourceChecked": true,
+        "originalChecked": false,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Attribution documentaire d’après la transcription officielle de l’Élysée. L’enregistrement n’a pas été contrôlé.",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du discours daté et attribué par l’Élysée. Paraphrase du passage, sans revendication de contrôle audiovisuel.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "dec26-macron-aid",
+      "personId": "macron",
+      "date": "2026-12-10",
+      "publicationDate": "2026-12-10",
+      "theme": "Défense",
+      "claim": "Emmanuel Macron situe en 2018 la création de l’Agence de l’innovation de défense.",
+      "rawQuote": "",
+      "context": "Discours des 150 ans de l’École de guerre. Attribution documentaire d’après la transcription officielle de l’Élysée. L’enregistrement n’a pas été contrôlé.",
+      "source": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
+      "status": "confirme",
+      "explanation": "Le décret n° 2018-764 du 30 août 2018 crée l’Agence de l’innovation de défense comme service à compétence nationale. L’année de création juridique correspond au discours.",
+      "evidence": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037352050",
+      "evidenceLinks": [
+        "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037352050"
+      ],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": "2026-12-18",
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-18",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "official_transcript",
+        "originalUrl": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
+        "sourceExcerpt": "création dès 2018",
+        "sourceChecked": true,
+        "originalChecked": false,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Attribution documentaire d’après la transcription officielle de l’Élysée. L’enregistrement n’a pas été contrôlé.",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du discours daté et attribué par l’Élysée. Paraphrase du passage, sans revendication de contrôle audiovisuel. Lecture du décret n° 2018-764 sur Légifrance et comparaison de l’année et du nom de l’organisme avec le discours.",
+        "independentEvidenceVerified": true,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "dec26-macron-amiad",
+      "personId": "macron",
+      "date": "2026-12-10",
+      "publicationDate": "2026-12-10",
+      "theme": "Défense",
+      "claim": "Emmanuel Macron date de 2024 la création de l’agence ministérielle chargée de l’intelligence artificielle de défense.",
+      "rawQuote": "",
+      "context": "Discours des 150 ans de l’École de guerre. Attribution documentaire d’après la transcription officielle de l’Élysée. L’enregistrement n’a pas été contrôlé.",
+      "source": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
+      "status": "confirme",
+      "explanation": "L’article 1 du décret n° 2024-376 du 23 avril 2024 crée l’agence ministérielle pour l’intelligence artificielle de défense. La date concerne sa création juridique.",
+      "evidence": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049467967",
+      "evidenceLinks": [
+        "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049467967"
+      ],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": "2026-12-18",
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-18",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "official_transcript",
+        "originalUrl": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
+        "sourceExcerpt": "défense en 2024",
+        "sourceChecked": true,
+        "originalChecked": false,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Attribution documentaire d’après la transcription officielle de l’Élysée. L’enregistrement n’a pas été contrôlé.",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du discours daté et attribué par l’Élysée. Paraphrase du passage, sans revendication de contrôle audiovisuel. Lecture du décret n° 2024-376 sur Légifrance et comparaison de l’année et du nom de l’organisme avec le discours.",
+        "independentEvidenceVerified": true,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "dec26-macron-chlordecone",
+      "personId": "macron",
+      "date": "2026-12-11",
+      "publicationDate": "2026-12-11",
+      "theme": "Santé",
+      "claim": "Emmanuel Macron indique que l’indemnisation de victimes du chlordécone a commencé.",
+      "rawQuote": "",
+      "context": "Déplacement en Martinique, réponse sur le chlordécone. Attribution documentaire d’après la transcription officielle de l’Élysée. L’enregistrement n’a pas été contrôlé.",
+      "source": "https://www.elysee.fr/emmanuel-macron/2026/12/11/deplacement-en-martinique",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "official_transcript",
+        "originalUrl": "https://www.elysee.fr/emmanuel-macron/2026/12/11/deplacement-en-martinique",
+        "sourceExcerpt": "on a commencé à indemniser",
+        "sourceChecked": true,
+        "originalChecked": false,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Attribution documentaire d’après la transcription officielle de l’Élysée. L’enregistrement n’a pas été contrôlé.",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du discours daté et attribué par l’Élysée. Paraphrase du passage, sans revendication de contrôle audiovisuel.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
     }
   ],
-  "lastUpdateDescription": "Deux vérifications documentaires sur l’électricité et EDF ajoutées le 8 décembre."
+  "lastUpdateDescription": "Mise à jour des fiches et de leur historique le 2026-12-18."
 }
