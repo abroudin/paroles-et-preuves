@@ -3235,6 +3235,234 @@
         "independentEvidenceVerified": false,
         "editorialStatus": "preliminary"
       }
+    },
+    {
+      "id": "2026-groupe-socialistes-reserves",
+      "personId": "groupe-socialistes",
+      "date": "2026-12-17",
+      "publicationDate": "2026-12-17",
+      "theme": "Justice",
+      "claim": "Le Conseil constitutionnel a assorti sa décision sur la présomption de légitime défense des forces de l’ordre de deux réserves d’interprétation.",
+      "rawQuote": "",
+      "context": "Communiqué du groupe sur une proposition d’abrogation. Date de publication du texte.",
+      "source": "https://parti-socialiste.fr/vie-parlementaire/les-depute-es-socialistes-et-apparentes-deposent-une-loi-dabrogation-de-la-presomption-de-legitime-defense-des-forces-de-lordre/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_statement",
+        "originalChecked": true,
+        "sourceChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "originalUrl": "https://parti-socialiste.fr/vie-parlementaire/les-depute-es-socialistes-et-apparentes-deposent-une-loi-dabrogation-de-la-presomption-de-legitime-defense-des-forces-de-lordre/",
+        "sourceExcerpt": "En assortissant sa décision de deux réserves d’interprétation",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la publication datée sur le site de la formation. Attribution à Députés socialistes et apparentés selon le texte et sa présentation. Formulation résumée, fond à vérifier.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "2026-collectif-npa-demandeurs",
+      "personId": "collectif-npa",
+      "date": "2026-10-30",
+      "publicationDate": "2026-10-30",
+      "theme": "Emploi",
+      "claim": "À la fin du troisième trimestre 2026, le nombre de demandeurs d’emploi toutes catégories confondues atteignait 5,85 millions.",
+      "rawQuote": "",
+      "context": "Brève sur les inscriptions, à distinguer du chômage au sens du BIT. Date de publication du texte.",
+      "source": "https://www.npa-revolutionnaires.org/articles/pres-de-six-millions-de-personnes-au-chomage-au-troisieme-trimestre-2026",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_statement",
+        "originalChecked": true,
+        "sourceChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "originalUrl": "https://www.npa-revolutionnaires.org/articles/pres-de-six-millions-de-personnes-au-chomage-au-troisieme-trimestre-2026",
+        "sourceExcerpt": "toutes catégories confondues, s’établit à 5,85 millions",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la publication datée sur le site de la formation. Attribution à NPA-Révolutionnaires selon le texte et sa présentation. Formulation résumée, fond à vérifier.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "2026-collectif-npa-categorie-a",
+      "personId": "collectif-npa",
+      "date": "2026-10-30",
+      "publicationDate": "2026-10-30",
+      "theme": "Emploi",
+      "claim": "À la fin du troisième trimestre 2026, 3,35 millions de demandeurs d’emploi étaient inscrits en catégorie A.",
+      "rawQuote": "",
+      "context": "La brève distingue cette catégorie du total des inscriptions. Date de publication du texte.",
+      "source": "https://www.npa-revolutionnaires.org/articles/pres-de-six-millions-de-personnes-au-chomage-au-troisieme-trimestre-2026",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_statement",
+        "originalChecked": true,
+        "sourceChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "originalUrl": "https://www.npa-revolutionnaires.org/articles/pres-de-six-millions-de-personnes-au-chomage-au-troisieme-trimestre-2026",
+        "sourceExcerpt": "catégorie A (sans aucune activité) sont au nombre de 3,35 millions",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la publication datée sur le site de la formation. Attribution à NPA-Révolutionnaires selon le texte et sa présentation. Formulation résumée, fond à vérifier.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "2026-collectif-sd-article-20",
+      "personId": "collectif-sd",
+      "date": "2026-11-05",
+      "publicationDate": "2026-11-05",
+      "theme": "Institutions",
+      "claim": "L’article 20 de la Constitution rend le Gouvernement responsable devant le Parlement.",
+      "rawQuote": "",
+      "context": "Présentation du programme institutionnel du parti. Date de publication du texte.",
+      "source": "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_statement",
+        "originalChecked": true,
+        "sourceChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "originalUrl": "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/",
+        "sourceExcerpt": "rend le gouvernement responsable devant le Parlement (article 20)",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la publication datée sur le site de la formation. Attribution à Solution démocratique selon le texte et sa présentation. Formulation résumée, fond à vérifier.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "2026-didier-daric-rsa",
+      "personId": "didier-daric",
+      "date": "2026-11-23",
+      "publicationDate": "2026-11-23",
+      "theme": "Solidarités",
+      "claim": "Dans l’Eure, les dépenses de RSA ont atteint 91 millions d’euros en 2024.",
+      "rawQuote": "",
+      "context": "Le communiqué départemental distingue les dépenses totales des allocations versées. Date de publication du texte.",
+      "source": "https://fede27.parti-reconquete.fr/dl/rsa-dans-l-eure-91-millions-d-euros-par-an-et-aucun-chiffre-sur-la-part-versee-aux-etrangers.pdf#page=1",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalChecked": true,
+        "sourceChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "originalUrl": "https://fede27.parti-reconquete.fr/dl/rsa-dans-l-eure-91-millions-d-euros-par-an-et-aucun-chiffre-sur-la-part-versee-aux-etrangers.pdf#page=1",
+        "sourceExcerpt": "91,0 M€ en 2024, dont 85,7 M€ d'allocations versées.",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la publication datée sur le site de la formation. Attribution à Didier Daric selon le texte et sa présentation. Formulation résumée, fond à vérifier.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "2026-collectif-pa-saumons",
+      "personId": "collectif-pa",
+      "date": "2026-01-13",
+      "publicationDate": "2026-01-13",
+      "theme": "Environnement",
+      "claim": "Le projet Pure Salmon au Verdon-sur-Mer prévoit une capacité de production allant jusqu’à 10 000 tonnes de saumons par an.",
+      "rawQuote": "",
+      "context": "Le communiqué porte sur la capacité prévue du projet. La production effective reste inconnue. Date de publication du texte.",
+      "source": "https://parti-animaliste.fr/news/communique-de-presse/ferme-usine-pure-salmon-le-prefet-doit-dire-non",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_statement",
+        "originalChecked": true,
+        "sourceChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "originalUrl": "https://parti-animaliste.fr/news/communique-de-presse/ferme-usine-pure-salmon-le-prefet-doit-dire-non",
+        "sourceExcerpt": "10 000 tonnes de saumons par an",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la publication datée sur le site de la formation. Attribution à Parti animaliste selon le texte et sa présentation. Formulation résumée, fond à vérifier.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
     }
   ],
   "lastUpdateDescription": "Mise à jour des fiches et de leur historique le 2026-12-18."

@@ -23,3 +23,8 @@ except ValueError:
     pass
 else:
     raise AssertionError('foreign channel accepted')
+targets=set(m['sources']())
+for domain,*_ in m['read']('party-sources').values():
+    if domain:
+        assert 'https://'+domain+'/' in targets
+assert 'https://www2.assemblee-nationale.fr/instances/fiche/OMC_PO845407' in targets

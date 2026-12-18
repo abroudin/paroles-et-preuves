@@ -54,7 +54,7 @@ def fetch(url):
         try:
             req = urllib.request.Request(url, headers={'User-Agent':'ParolesEtPreuves/1.0 (+https://github.com/abroudin/paroles-et-preuves)'})
             with urllib.request.urlopen(req, timeout=10) as response:
-                links = parse(url, response.read(3000000))
+                links = parse(url if 'youtube.com/feeds/' in url else response.geturl(), response.read(3000000))
             if links:
                 return links, None
             error = 'no_links'
@@ -68,6 +68,8 @@ def fetch(url):
 
 def sources():
     targets = {s['url'] for p in read('people')['people'] for s in p.get('officialSources',[]) if s['url'].startswith('https://') and not s['url'].startswith('https://x.com/')}
+    targets.update('https://'+v[0]+'/' for v in read('party-sources').values() if v[0])
+    targets.add('https://www2.assemblee-nationale.fr/instances/fiche/OMC_PO845407')
     for c in read('youtube-channels')['channels']:
         match = re.fullmatch(r'https://www.youtube.com/channel/(UC[\w-]{22})',c['url'])
         if match:

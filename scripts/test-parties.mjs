@@ -8,6 +8,8 @@ assert.equal(new Set(parties.map(x=>x.id)).size,parties.length);
 assert(parties.every(g=>g.id&&g.authors.length));
 assert(parties.every(g=>!g.authors.some(p=>p.candidacy==='institution')));
 assert(partyView().includes('?party=lfi'));
+assert.equal((partyView().match(/class="party-logo/g)||[]).length,parties.length);
+assert(parties.every(g=>partyBrand(g).includes(partyMarks[g.id]?'assets/parties/'+g.id+'.png':'Initiales')));
 partyQuery='bompard';
 assert.equal((partyView().match(/class="party-card"/g)||[]).length,1);
 for(const g of parties){

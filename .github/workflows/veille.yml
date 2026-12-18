@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/collect-watch.py', '.github/workflows/veille.yml']
+    paths: ['data/party-sources.json', 'scripts/collect-watch.py', '.github/workflows/veille.yml']
 concurrency:
   group: collecte-liens
   cancel-in-progress: false
@@ -20,6 +20,7 @@ jobs:
         with:
           ref: main
       - run: python3 scripts/test-watch.py
+      - run: node scripts/coverage.mjs
       - run: python3 scripts/collect-watch.py
       - name: Conserver les liens et les erreurs même en cas de panne des sources
         if: always() && hashFiles('data/watch-inbox.json') != ''

@@ -1,0 +1,85 @@
+[
+  {
+    "party": "Parti socialiste",
+    "checkedAt": "2026-12-18",
+    "url": "https://parti-socialiste.fr/vie-parlementaire/les-depute-es-socialistes-et-apparentes-deposent-une-loi-dabrogation-de-la-presomption-de-legitime-defense-des-forces-de-lordre/",
+    "result": "integre",
+    "note": "Attribution contrôlée, analyse de fond en attente.",
+    "claimIds": [
+      "2026-groupe-socialistes-reserves"
+    ]
+  },
+  {
+    "party": "NPA-Révolutionnaires",
+    "checkedAt": "2026-12-18",
+    "url": "https://www.npa-revolutionnaires.org/articles/pres-de-six-millions-de-personnes-au-chomage-au-troisieme-trimestre-2026",
+    "result": "integre",
+    "note": "Attribution contrôlée, analyse de fond en attente.",
+    "claimIds": [
+      "2026-collectif-npa-demandeurs",
+      "2026-collectif-npa-categorie-a"
+    ]
+  },
+  {
+    "party": "Solution démocratique",
+    "checkedAt": "2026-12-18",
+    "url": "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/",
+    "result": "integre",
+    "note": "Attribution contrôlée, analyse de fond en attente.",
+    "claimIds": [
+      "2026-collectif-sd-article-20"
+    ]
+  },
+  {
+    "party": "Reconquête",
+    "checkedAt": "2026-12-18",
+    "url": "https://fede27.parti-reconquete.fr/dl/rsa-dans-l-eure-91-millions-d-euros-par-an-et-aucun-chiffre-sur-la-part-versee-aux-etrangers.pdf#page=1",
+    "result": "integre",
+    "note": "Attribution contrôlée, analyse de fond en attente.",
+    "claimIds": [
+      "2026-didier-daric-rsa"
+    ]
+  },
+  {
+    "party": "Parti animaliste",
+    "checkedAt": "2026-12-18",
+    "url": "https://parti-animaliste.fr/news/communique-de-presse/ferme-usine-pure-salmon-le-prefet-doit-dire-non",
+    "result": "integre",
+    "note": "Attribution contrôlée, analyse de fond en attente.",
+    "claimIds": [
+      "2026-collectif-pa-saumons"
+    ]
+  },
+  {
+    "party": "Horizons",
+    "checkedAt": "2026-12-18",
+    "url": "https://horizonsleparti.fr/le-plan-dedouard-philippe-contre-le-narcotrafic/",
+    "result": "a_revoir",
+    "note": "Date complète de publication non établie lors de la lecture.",
+    "claimIds": []
+  },
+  {
+    "party": "Équinoxe",
+    "checkedAt": "2026-12-18",
+    "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Parti-Equinoxe-Contre-budget-2027.pdf#page=24",
+    "result": "a_revoir",
+    "note": "Date complète de publication non établie lors de la lecture.",
+    "claimIds": []
+  },
+  {
+    "party": "Révolution permanente",
+    "checkedAt": "2026-12-18",
+    "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-2027-decouvre-la-campagne-et-rejoins-les-assemblees-ouvertes-partout-en-France",
+    "result": "a_revoir",
+    "note": "Date complète de publication non établie lors de la lecture.",
+    "claimIds": []
+  },
+  {
+    "party": "Mouvement écologiste indépendant",
+    "checkedAt": "2026-12-18",
+    "url": "https://les-ecologistes-mei.org/erwan-rohou/",
+    "result": "a_revoir",
+    "note": "Date complète de publication non établie lors de la lecture.",
+    "claimIds": []
+  }
+]

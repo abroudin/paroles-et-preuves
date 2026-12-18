@@ -436,6 +436,82 @@
       "lastChecked": "2026-12-18",
       "status": "integre",
       "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
+    },
+    {
+      "personId": "groupe-socialistes",
+      "url": "https://parti-socialiste.fr/vie-parlementaire/les-depute-es-socialistes-et-apparentes-deposent-une-loi-dabrogation-de-la-presomption-de-legitime-defense-des-forces-de-lordre/",
+      "sourceType": "signed_statement",
+      "firstSeen": "2026-12-18",
+      "publicationDate": "2026-12-17",
+      "declarationDate": null,
+      "claimIds": [
+        "2026-groupe-socialistes-reserves"
+      ],
+      "access": "Source consultée",
+      "lastChecked": "2026-12-18",
+      "status": "integre",
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
+    },
+    {
+      "personId": "collectif-npa",
+      "url": "https://www.npa-revolutionnaires.org/articles/pres-de-six-millions-de-personnes-au-chomage-au-troisieme-trimestre-2026",
+      "sourceType": "signed_statement",
+      "firstSeen": "2026-12-18",
+      "publicationDate": "2026-10-30",
+      "declarationDate": null,
+      "claimIds": [
+        "2026-collectif-npa-demandeurs",
+        "2026-collectif-npa-categorie-a"
+      ],
+      "access": "Source consultée",
+      "lastChecked": "2026-12-18",
+      "status": "integre",
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
+    },
+    {
+      "personId": "collectif-sd",
+      "url": "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/",
+      "sourceType": "signed_statement",
+      "firstSeen": "2026-12-18",
+      "publicationDate": "2026-11-05",
+      "declarationDate": null,
+      "claimIds": [
+        "2026-collectif-sd-article-20"
+      ],
+      "access": "Source consultée",
+      "lastChecked": "2026-12-18",
+      "status": "integre",
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
+    },
+    {
+      "personId": "didier-daric",
+      "url": "https://fede27.parti-reconquete.fr/dl/rsa-dans-l-eure-91-millions-d-euros-par-an-et-aucun-chiffre-sur-la-part-versee-aux-etrangers.pdf#page=1",
+      "sourceType": "signed_text",
+      "firstSeen": "2026-12-18",
+      "publicationDate": "2026-11-23",
+      "declarationDate": null,
+      "claimIds": [
+        "2026-didier-daric-rsa"
+      ],
+      "access": "Source consultée",
+      "lastChecked": "2026-12-18",
+      "status": "integre",
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
+    },
+    {
+      "personId": "collectif-pa",
+      "url": "https://parti-animaliste.fr/news/communique-de-presse/ferme-usine-pure-salmon-le-prefet-doit-dire-non",
+      "sourceType": "signed_statement",
+      "firstSeen": "2026-12-18",
+      "publicationDate": "2026-01-13",
+      "declarationDate": null,
+      "claimIds": [
+        "2026-collectif-pa-saumons"
+      ],
+      "access": "Source consultée",
+      "lastChecked": "2026-12-18",
+      "status": "integre",
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
     }
   ],
   "updatedAt": "2026-12-18"
