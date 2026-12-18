@@ -152,7 +152,59 @@
       "access": "page officielle consultée",
       "reason": "Page officielle consultée; transcription intégrale non obtenue.",
       "claimIds": []
+    },
+    {
+      "personId": "macron",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/17/hommage-national-a-ginette-kolinka",
+      "publicationDate": "2026-12-17",
+      "declarationDate": "2026-12-17",
+      "sourceType": "official_transcript",
+      "firstSeen": "2026-12-17",
+      "lastChecked": "2026-12-18",
+      "status": "a_verifier",
+      "access": "page officielle consultée",
+      "reason": "Discours publié par l’Élysée. Vérification indépendante des faits à effectuer.",
+      "claimIds": []
+    },
+    {
+      "personId": "jean-luc-melenchon",
+      "url": "https://melenchon.fr/2026/12/16/jean-luc-melenchon-au-jt-de-guadeloupe-la-1ere/",
+      "publicationDate": "2026-12-16",
+      "declarationDate": "2026-12-16",
+      "sourceType": "video",
+      "firstSeen": "2026-12-17",
+      "lastChecked": "2026-12-18",
+      "status": "a_authentifier",
+      "access": "page officielle consultée",
+      "reason": "Intervention datée sur le site officiel. Transcription intégrale non obtenue.",
+      "claimIds": []
+    },
+    {
+      "personId": "jean-luc-melenchon",
+      "url": "https://melenchon.fr/2026/12/16/jean-luc-melenchon-invite-de-rci-guadeloupe/",
+      "publicationDate": "2026-12-16",
+      "declarationDate": "2026-12-16",
+      "sourceType": "video",
+      "firstSeen": "2026-12-17",
+      "lastChecked": "2026-12-18",
+      "status": "a_authentifier",
+      "access": "page officielle consultée",
+      "reason": "Intervention datée sur le site officiel. Transcription intégrale non obtenue.",
+      "claimIds": []
+    },
+    {
+      "personId": "jean-luc-melenchon",
+      "url": "https://melenchon.fr/2026/12/16/noublions-jamais-le-message-de-ginette-kolinka/",
+      "publicationDate": "2026-12-16",
+      "declarationDate": "2026-12-16",
+      "sourceType": "video",
+      "firstSeen": "2026-12-17",
+      "lastChecked": "2026-12-18",
+      "status": "a_authentifier",
+      "access": "page officielle consultée",
+      "reason": "Intervention datée sur le site officiel. Transcription intégrale non obtenue.",
+      "claimIds": []
     }
   ],
-  "updatedAt": "2026-12-16"
+  "updatedAt": "2026-12-18"
 }
