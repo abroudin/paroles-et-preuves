@@ -23,6 +23,7 @@ jobs:
         with:
           node-version: '24'
       - run: node scripts/test-publish.mjs
+      - run: node scripts/test-parties.mjs
       - name: Appliquer les lots indépendamment
         shell: bash
         run: |

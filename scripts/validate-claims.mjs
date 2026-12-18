@@ -38,6 +38,11 @@ if (JSON.stringify(htmlPeople) !== JSON.stringify(registry.people))
   problem('index.html et data/people.json sont différents');
 
 const peopleIds = new Set(registry.people.map(p => p.id));
+if (peopleIds.size !== registry.people.length) problem('identifiant de profil répété');
+for (const p of registry.people) {
+  if (['collectif','responsable'].includes(p.candidacy) && (!hasText(p.party)||!https(p.source)))
+    problem(p.id + ' : rattachement ou source du profil manquant');
+}
 const old = new Map(legacyFile.entries.map(x => [x.id, x.status]));
 const seen = new Set();
 let fresh = 0;
@@ -66,6 +71,9 @@ for (const c of bundle.claims) {
     error('nouvelle fiche ou verdict révisé sans sourceAudit');
     continue;
   }
+  if (registry.people.find(p=>p.id===c.personId)?.candidacy==='collectif' &&
+      !['signed_statement','signed_text','original_post'].includes(a.sourceType))
+    error('une publication collective exige une source écrite attribuée au collectif');
   if (!sources.has(a.sourceType)) error('type de source non reconnu');
   if (!https(a.originalUrl) || a.originalUrl !== c.source)
     error('source originale absente ou incohérente');

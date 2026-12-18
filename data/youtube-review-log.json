@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08",
+  "checkedAt": "2026-12-18",
   "coverage": "partial",
   "entries": [
     {
@@ -161,6 +161,114 @@
       "originalChecked": false,
       "publicationStatus": "blocked",
       "reason": "Transcription automatique non corroborée; propos sur réglementation et métriques à vérifier."
+    },
+    {
+      "videoId": "xx7gmi4k5tg",
+      "videoUrl": "https://www.youtube.com/watch?v=xx7gmi4k5tg",
+      "title": "Meeting au Robert",
+      "publicationDate": null,
+      "declarationDate": "2026-12-13",
+      "channel": null,
+      "discoverySource": "https://t.me/s/JLMelenchon",
+      "personIds": [
+        "jean-luc-melenchon"
+      ],
+      "transcriptStatus": "unavailable",
+      "analysisStatus": "not_reviewed",
+      "lastChecked": "2026-12-18",
+      "originalChecked": false,
+      "publicationStatus": "blocked",
+      "reason": "Lien partagé sur le canal vérifié de Jean-Luc Mélenchon. Page YouTube inaccessible à l’outil de consultation. Date de mise en ligne et chaîne à contrôler. Réessayer la transcription, sans déduire une absence de propos."
+    },
+    {
+      "videoId": "0dAzDkysT0s",
+      "videoUrl": "https://www.youtube.com/watch?v=0dAzDkysT0s",
+      "title": "RCI Guadeloupe",
+      "publicationDate": null,
+      "declarationDate": "2026-12-16",
+      "channel": null,
+      "discoverySource": "https://t.me/s/JLMelenchon",
+      "personIds": [
+        "jean-luc-melenchon"
+      ],
+      "transcriptStatus": "unavailable",
+      "analysisStatus": "not_reviewed",
+      "lastChecked": "2026-12-18",
+      "originalChecked": false,
+      "publicationStatus": "blocked",
+      "reason": "Lien partagé sur le canal vérifié de Jean-Luc Mélenchon. Page YouTube inaccessible à l’outil de consultation. Date de mise en ligne et chaîne à contrôler. Réessayer la transcription, sans déduire une absence de propos."
+    },
+    {
+      "videoId": "EQWLfaRb_QA",
+      "videoUrl": "https://www.youtube.com/watch?v=EQWLfaRb_QA",
+      "title": "JT de Guadeloupe La 1ère",
+      "publicationDate": null,
+      "declarationDate": "2026-12-16",
+      "channel": null,
+      "discoverySource": "https://t.me/s/JLMelenchon",
+      "personIds": [
+        "jean-luc-melenchon"
+      ],
+      "transcriptStatus": "unavailable",
+      "analysisStatus": "not_reviewed",
+      "lastChecked": "2026-12-18",
+      "originalChecked": false,
+      "publicationStatus": "blocked",
+      "reason": "Lien partagé sur le canal vérifié de Jean-Luc Mélenchon. Page YouTube inaccessible à l’outil de consultation. Date de mise en ligne et chaîne à contrôler. Réessayer la transcription, sans déduire une absence de propos."
+    },
+    {
+      "videoId": "8WxT6Ti2bdQ",
+      "videoUrl": "https://www.youtube.com/watch?v=8WxT6Ti2bdQ",
+      "title": "Hommage à Ginette Kolinka",
+      "publicationDate": null,
+      "declarationDate": "2026-12-16",
+      "channel": null,
+      "discoverySource": "https://t.me/s/JLMelenchon",
+      "personIds": [
+        "jean-luc-melenchon"
+      ],
+      "transcriptStatus": "unavailable",
+      "analysisStatus": "not_reviewed",
+      "lastChecked": "2026-12-18",
+      "originalChecked": false,
+      "publicationStatus": "blocked",
+      "reason": "Lien partagé sur le canal vérifié de Jean-Luc Mélenchon. Page YouTube inaccessible à l’outil de consultation. Date de mise en ligne et chaîne à contrôler. Réessayer la transcription, sans déduire une absence de propos."
+    },
+    {
+      "videoId": "Ork0sOfrGHo",
+      "videoUrl": "https://www.youtube.com/watch?v=Ork0sOfrGHo",
+      "title": "Meeting de Capesterre-Belle-Eau",
+      "publicationDate": null,
+      "declarationDate": "2026-12-17",
+      "channel": null,
+      "discoverySource": "https://t.me/s/JLMelenchon",
+      "personIds": [
+        "jean-luc-melenchon"
+      ],
+      "transcriptStatus": "unavailable",
+      "analysisStatus": "not_reviewed",
+      "lastChecked": "2026-12-18",
+      "originalChecked": false,
+      "publicationStatus": "blocked",
+      "reason": "Lien partagé sur le canal vérifié de Jean-Luc Mélenchon. Page YouTube inaccessible à l’outil de consultation. Date de mise en ligne et chaîne à contrôler. Réessayer la transcription, sans déduire une absence de propos."
+    },
+    {
+      "videoId": "Sneh8kPza5Y",
+      "videoUrl": "https://www.youtube.com/watch?v=Sneh8kPza5Y",
+      "title": "Discours sur l’abolition de l’esclavage",
+      "publicationDate": null,
+      "declarationDate": "2026-12-14",
+      "channel": null,
+      "discoverySource": "https://t.me/s/JLMelenchon",
+      "personIds": [
+        "jean-luc-melenchon"
+      ],
+      "transcriptStatus": "unavailable",
+      "analysisStatus": "not_reviewed",
+      "lastChecked": "2026-12-18",
+      "originalChecked": false,
+      "publicationStatus": "blocked",
+      "reason": "Lien partagé sur le canal vérifié de Jean-Luc Mélenchon. Page YouTube inaccessible à l’outil de consultation. Date de mise en ligne et chaîne à contrôler. Réessayer la transcription, sans déduire une absence de propos."
     }
   ]
 }

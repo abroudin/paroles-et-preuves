@@ -2740,6 +2740,501 @@
         "independentEvidenceVerified": false,
         "editorialStatus": "preliminary"
       }
+    },
+    {
+      "id": "2026-manuel-bompard-arcom",
+      "personId": "manuel-bompard",
+      "date": "2026-12-11",
+      "publicationDate": "2026-12-11",
+      "theme": "Médias",
+      "claim": "Manuel Bompard indique que l’Arcom a relevé le 4 février 2026 une erreur de BFMTV sur le motif d’une condamnation de LFI dans l’affaire Hanouna.",
+      "rawQuote": "",
+      "context": "Lettre signée par Manuel Bompard et publiée sur le blog de Jean-Luc Mélenchon. La date est celle de la publication.",
+      "source": "https://melenchon.fr/2026/12/11/la-guerre-de-bfm-contre-lfi/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "originalUrl": "https://melenchon.fr/2026/12/11/la-guerre-de-bfm-contre-lfi/",
+        "sourceExcerpt": "décision du 4 février 2026",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "2026-manuel-bompard-discours",
+      "personId": "manuel-bompard",
+      "date": "2026-12-11",
+      "publicationDate": "2026-12-11",
+      "theme": "Médias",
+      "claim": "Manuel Bompard affirme que BFMTV a interrompu la retransmission du discours de Jean-Luc Mélenchon le 5 décembre 2026.",
+      "rawQuote": "",
+      "context": "Lettre signée par Manuel Bompard et publiée sur le blog de Jean-Luc Mélenchon. La date est celle de la publication.",
+      "source": "https://melenchon.fr/2026/12/11/la-guerre-de-bfm-contre-lfi/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "originalUrl": "https://melenchon.fr/2026/12/11/la-guerre-de-bfm-contre-lfi/",
+        "sourceExcerpt": "en coupant brutalement sa retransmission",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "2026-mathilde-panot-gardes",
+      "personId": "mathilde-panot",
+      "date": "2026-10-06",
+      "publicationDate": "2026-10-07",
+      "theme": "Justice",
+      "claim": "Mathilde Panot chiffre à environ 4 400 le nombre de mineurs placés en garde à vue dans le cadre de la mobilisation lycéenne évoquée en séance.",
+      "rawQuote": "",
+      "context": "Question au gouvernement du 6 octobre sur la mobilisation lycéenne, publiée le 7 octobre 2026. Compte rendu officiel de l’Assemblée nationale, sans contrôle de l’enregistrement audiovisuel.",
+      "source": "https://questions.assemblee-nationale.fr/q17/17-1803QG.htm",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "official_transcript",
+        "sourceChecked": true,
+        "originalChecked": false,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "attributionDisclosure": "Compte rendu officiel de l’Assemblée nationale, sans contrôle de l’enregistrement audiovisuel.",
+        "originalUrl": "https://questions.assemblee-nationale.fr/q17/17-1803QG.htm",
+        "sourceExcerpt": "4 400 enfants ont été placés en garde à vue",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la question 1803 et recoupement de la date dans le compte rendu de la séance du 6 octobre 2026. La réponse ministérielle est exclue.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "2026-collectif-lfi-accord",
+      "personId": "collectif-lfi",
+      "date": "2026-12-13",
+      "publicationDate": "2026-12-13",
+      "theme": "Campagne",
+      "claim": "La France insoumise annonce que les adhérents des Écologistes ont approuvé un accord commun pour les élections présidentielle et législatives.",
+      "rawQuote": "",
+      "context": "Communiqué national de La France insoumise sur la coalition pour 2027.",
+      "source": "https://lafranceinsoumise.fr/2026/12/13/la-france-insoumise-salue-le-choix-historique-des-ecologistes-pour-2027/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_statement",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "originalUrl": "https://lafranceinsoumise.fr/2026/12/13/la-france-insoumise-salue-le-choix-historique-des-ecologistes-pour-2027/",
+        "sourceExcerpt": "un accord pour les élections",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "2026-collectif-lfi-coalition",
+      "personId": "collectif-lfi",
+      "date": "2026-12-13",
+      "publicationDate": "2026-12-13",
+      "theme": "Campagne",
+      "claim": "Selon LFI, le mouvement et Les Écologistes n’avaient encore jamais choisi de présenter une candidature commune à la présidentielle.",
+      "rawQuote": "",
+      "context": "Communiqué national de La France insoumise sur la coalition pour 2027.",
+      "source": "https://lafranceinsoumise.fr/2026/12/13/la-france-insoumise-salue-le-choix-historique-des-ecologistes-pour-2027/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_statement",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "originalUrl": "https://lafranceinsoumise.fr/2026/12/13/la-france-insoumise-salue-le-choix-historique-des-ecologistes-pour-2027/",
+        "sourceExcerpt": "une candidature commune",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "2026-groupe-lfi-contrat",
+      "personId": "groupe-lfi",
+      "date": "2026-12-09",
+      "publicationDate": "2026-12-09",
+      "theme": "Transports",
+      "claim": "Le groupe LFI affirme que le ministre des Transports a signé le contrat du projet A154-A120 avec Vinci.",
+      "rawQuote": "",
+      "context": "Communiqué du groupe parlementaire LFI sur le projet autoroutier A154-A120 en Eure-et-Loir.",
+      "source": "https://lafranceinsoumise.fr/2026/12/09/apres-le-fiasco-a69-le-gouvernement-persiste-et-signe-le-contrat-pour-la154-a120/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_statement",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "originalUrl": "https://lafranceinsoumise.fr/2026/12/09/apres-le-fiasco-a69-le-gouvernement-persiste-et-signe-le-contrat-pour-la154-a120/",
+        "sourceExcerpt": "le contrat avec Vinci",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "2026-groupe-lfi-agriculture",
+      "personId": "groupe-lfi",
+      "date": "2026-12-09",
+      "publicationDate": "2026-12-09",
+      "theme": "Environnement",
+      "claim": "Le groupe LFI estime que le tracé de l’A154-A120 menace plus de 600 hectares de terres agricoles.",
+      "rawQuote": "",
+      "context": "Communiqué du groupe parlementaire LFI sur le projet autoroutier A154-A120 en Eure-et-Loir.",
+      "source": "https://lafranceinsoumise.fr/2026/12/09/apres-le-fiasco-a69-le-gouvernement-persiste-et-signe-le-contrat-pour-la154-a120/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_statement",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "originalUrl": "https://lafranceinsoumise.fr/2026/12/09/apres-le-fiasco-a69-le-gouvernement-persiste-et-signe-le-contrat-pour-la154-a120/",
+        "sourceExcerpt": "600 ha de terres agricoles",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "2026-andre-rouge-recettes",
+      "personId": "andre-rouge",
+      "date": "2026-12-04",
+      "publicationDate": "2026-12-04",
+      "theme": "Fiscalité",
+      "claim": "André Rougé estime les recettes de l’octroi de mer à environ 1,8 milliard d’euros.",
+      "rawQuote": "",
+      "context": "Communiqué signé par André Rougé sur le site du Rassemblement national.",
+      "source": "https://rassemblementnational.fr/communiques/octroi-de-mer-quand-lr-le-ps-les-macronistes-et-lfi-choisissent-lopacite-et-la-vie-chere",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "originalUrl": "https://rassemblementnational.fr/communiques/octroi-de-mer-quand-lr-le-ps-les-macronistes-et-lfi-choisissent-lopacite-et-la-vie-chere",
+        "sourceExcerpt": "1,8 milliard d’euros environ",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "2026-andre-rouge-transparence",
+      "personId": "andre-rouge",
+      "date": "2026-12-04",
+      "publicationDate": "2026-12-04",
+      "theme": "Fiscalité",
+      "claim": "André Rougé indique avoir déposé un amendement sur la transparence des recettes de l’octroi de mer.",
+      "rawQuote": "",
+      "context": "Communiqué signé par André Rougé sur le site du Rassemblement national.",
+      "source": "https://rassemblementnational.fr/communiques/octroi-de-mer-quand-lr-le-ps-les-macronistes-et-lfi-choisissent-lopacite-et-la-vie-chere",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "originalUrl": "https://rassemblementnational.fr/communiques/octroi-de-mer-quand-lr-le-ps-les-macronistes-et-lfi-choisissent-lopacite-et-la-vie-chere",
+        "sourceExcerpt": "un amendement pour la transparence",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "2026-jean-paul-garraud-budget",
+      "personId": "jean-paul-garraud",
+      "date": "2026-12-04",
+      "publicationDate": "2026-12-04",
+      "theme": "Europe",
+      "claim": "Jean-Paul Garraud chiffre le budget 2026 du Conseil de l’Europe à 737,5 millions d’euros.",
+      "rawQuote": "",
+      "context": "Communiqué signé par Jean-Paul Garraud au nom de la délégation française du groupe Patriotes pour l’Europe.",
+      "source": "https://rassemblementnational.fr/communiques/conseil-de-leurope-lideologie-au-detriment-de-la-securite",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "originalUrl": "https://rassemblementnational.fr/communiques/conseil-de-leurope-lideologie-au-detriment-de-la-securite",
+        "sourceExcerpt": "737,5 millions d’euros",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "2026-jean-paul-garraud-contribution",
+      "personId": "jean-paul-garraud",
+      "date": "2026-12-04",
+      "publicationDate": "2026-12-04",
+      "theme": "Europe",
+      "claim": "Jean-Paul Garraud situe la contribution française au budget du Conseil de l’Europe en 2026 à près de 55 millions d’euros.",
+      "rawQuote": "",
+      "context": "Communiqué signé par Jean-Paul Garraud au nom de la délégation française du groupe Patriotes pour l’Europe.",
+      "source": "https://rassemblementnational.fr/communiques/conseil-de-leurope-lideologie-au-detriment-de-la-securite",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "originalUrl": "https://rassemblementnational.fr/communiques/conseil-de-leurope-lideologie-au-detriment-de-la-securite",
+        "sourceExcerpt": "55 millions d’euros",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "2026-collectif-eco-rapds-vote",
+      "personId": "collectif-eco-rapds",
+      "date": "2026-12-13",
+      "publicationDate": "2026-12-13",
+      "theme": "Campagne",
+      "claim": "Les Écologistes Rhône-Alpes Pays de Savoie indiquent que le vote sur l’accord avec LFI a recueilli 67 % de voix favorables.",
+      "rawQuote": "",
+      "context": "Communiqué régional des Écologistes Rhône-Alpes Pays de Savoie sur le vote national.",
+      "source": "https://rapds.lesecologistes.fr/posts/71baRiI5r4QqrcABGGwf4e/presidentielle-2027-les-adherent-es-des-ecologistes-approuvent-largement-l-accord-de-coalition-avec-la-france-insoumise",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_statement",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "originalUrl": "https://rapds.lesecologistes.fr/posts/71baRiI5r4QqrcABGGwf4e/presidentielle-2027-les-adherent-es-des-ecologistes-approuvent-largement-l-accord-de-coalition-avec-la-france-insoumise",
+        "sourceExcerpt": "67 % en faveur",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "2026-collectif-eco-rapds-participation",
+      "personId": "collectif-eco-rapds",
+      "date": "2026-12-13",
+      "publicationDate": "2026-12-13",
+      "theme": "Campagne",
+      "claim": "Les Écologistes Rhône-Alpes Pays de Savoie annoncent une participation de 75 % à la consultation interne sur l’accord avec LFI.",
+      "rawQuote": "",
+      "context": "Communiqué régional des Écologistes Rhône-Alpes Pays de Savoie sur le vote national.",
+      "source": "https://rapds.lesecologistes.fr/posts/71baRiI5r4QqrcABGGwf4e/presidentielle-2027-les-adherent-es-des-ecologistes-approuvent-largement-l-accord-de-coalition-avec-la-france-insoumise",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_statement",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "originalUrl": "https://rapds.lesecologistes.fr/posts/71baRiI5r4QqrcABGGwf4e/presidentielle-2027-les-adherent-es-des-ecologistes-approuvent-largement-l-accord-de-coalition-avec-la-france-insoumise",
+        "sourceExcerpt": "taux de participation de 75 %",
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
     }
   ],
   "lastUpdateDescription": "Mise à jour des fiches et de leur historique le 2026-12-18."

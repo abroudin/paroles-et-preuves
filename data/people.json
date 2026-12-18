@@ -1,7 +1,7 @@
 {
   "project": "Paroles & preuves",
-  "lastUpdated": "2026-11-22",
-  "scope": "Recensement documentaire de candidatures annoncées, envisagées ou conditionnelles pour l'élection présidentielle française 2027. Aucun statut ne vaut qualification officielle.",
+  "lastUpdated": "2026-12-18",
+  "scope": "Suivi de candidatures, de responsables et d’expressions collectives de partis, groupes et mouvements. Les profils de type responsable ou collectif ne sont pas des candidatures.",
   "method": "Les annonces recensées proviennent notamment de LCP (20 novembre 2026), Toute l'Europe (9 novembre 2026) et d'articles plus récents par personne. Périmètre non exhaustif.",
   "sources": [
     "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
@@ -504,6 +504,16 @@
           "kind": "x",
           "label": "X, @JLMelenchon",
           "url": "https://x.com/JLMelenchon"
+        },
+        {
+          "kind": "site",
+          "label": "Notes personnelles",
+          "url": "https://melenchon.fr/category/zone-daffichage/mes-notes/"
+        },
+        {
+          "kind": "site",
+          "label": "Canal Telegram vérifié",
+          "url": "https://t.me/s/JLMelenchon"
         }
       ]
     },
@@ -870,6 +880,123 @@
       "candidacyNote": "N'exclut pas une candidature, aucune annonce formelle",
       "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Breton%20EC%20Portrait%202019.jpg?width=240",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Breton%20EC%20Portrait%202019.jpg"
+    },
+    {
+      "id": "manuel-bompard",
+      "name": "Manuel Bompard",
+      "party": "La France insoumise",
+      "role": "Coordinateur de La France insoumise",
+      "initials": "MB",
+      "candidacy": "responsable",
+      "source": "https://melenchon.fr/2026/12/11/la-guerre-de-bfm-contre-lfi/",
+      "officialSources": [
+        {
+          "kind": "site",
+          "label": "Publication de référence",
+          "url": "https://melenchon.fr/2026/12/11/la-guerre-de-bfm-contre-lfi/"
+        }
+      ]
+    },
+    {
+      "id": "mathilde-panot",
+      "name": "Mathilde Panot",
+      "party": "La France insoumise",
+      "role": "Députée du groupe LFI-NFP",
+      "initials": "MP",
+      "candidacy": "responsable",
+      "source": "https://questions.assemblee-nationale.fr/q17/17-1803QG.htm",
+      "officialSources": [
+        {
+          "kind": "site",
+          "label": "Publication de référence",
+          "url": "https://questions.assemblee-nationale.fr/q17/17-1803QG.htm"
+        }
+      ]
+    },
+    {
+      "id": "collectif-lfi",
+      "name": "La France insoumise",
+      "party": "La France insoumise",
+      "role": "Communiqués du mouvement",
+      "initials": "LFI",
+      "candidacy": "collectif",
+      "source": "https://lafranceinsoumise.fr/2026/12/13/la-france-insoumise-salue-le-choix-historique-des-ecologistes-pour-2027/",
+      "officialSources": [
+        {
+          "kind": "parti",
+          "label": "Publication de référence",
+          "url": "https://lafranceinsoumise.fr/2026/12/13/la-france-insoumise-salue-le-choix-historique-des-ecologistes-pour-2027/"
+        }
+      ]
+    },
+    {
+      "id": "groupe-lfi",
+      "name": "Groupe LFI à l’Assemblée",
+      "party": "La France insoumise",
+      "role": "Groupe parlementaire",
+      "initials": "LFI",
+      "candidacy": "collectif",
+      "source": "https://lafranceinsoumise.fr/2026/12/09/apres-le-fiasco-a69-le-gouvernement-persiste-et-signe-le-contrat-pour-la154-a120/",
+      "officialSources": [
+        {
+          "kind": "parti",
+          "label": "Publication de référence",
+          "url": "https://lafranceinsoumise.fr/2026/12/09/apres-le-fiasco-a69-le-gouvernement-persiste-et-signe-le-contrat-pour-la154-a120/"
+        }
+      ]
+    },
+    {
+      "id": "andre-rouge",
+      "name": "André Rougé",
+      "party": "Rassemblement national",
+      "role": "Député européen",
+      "initials": "AR",
+      "candidacy": "responsable",
+      "source": "https://www.europarl.europa.eu/meps/fr/197690/ANDRE_ROUGE/home",
+      "officialSources": [
+        {
+          "kind": "site",
+          "label": "Publication de référence",
+          "url": "https://rassemblementnational.fr/communiques/octroi-de-mer-quand-lr-le-ps-les-macronistes-et-lfi-choisissent-lopacite-et-la-vie-chere"
+        },
+        {
+          "kind": "parti",
+          "label": "Communiqués du RN",
+          "url": "https://rassemblementnational.fr/communiques"
+        }
+      ]
+    },
+    {
+      "id": "jean-paul-garraud",
+      "name": "Jean-Paul Garraud",
+      "party": "Rassemblement national",
+      "role": "Député européen",
+      "initials": "JG",
+      "candidacy": "responsable",
+      "source": "https://www.europarl.europa.eu/meps/fr/197628/JEAN-PAUL_GARRAUD/home",
+      "officialSources": [
+        {
+          "kind": "site",
+          "label": "Publication de référence",
+          "url": "https://rassemblementnational.fr/communiques/conseil-de-leurope-lideologie-au-detriment-de-la-securite"
+        }
+      ]
+    },
+    {
+      "id": "collectif-eco-rapds",
+      "name": "Les Écologistes Rhône-Alpes Pays de Savoie",
+      "party": "Les Écologistes",
+      "role": "Communiqués régionaux",
+      "initials": "ÉC",
+      "candidacy": "collectif",
+      "source": "https://rapds.lesecologistes.fr/posts/71baRiI5r4QqrcABGGwf4e/presidentielle-2027-les-adherent-es-des-ecologistes-approuvent-largement-l-accord-de-coalition-avec-la-france-insoumise",
+      "officialSources": [
+        {
+          "kind": "parti",
+          "label": "Publication de référence",
+          "url": "https://rapds.lesecologistes.fr/posts/71baRiI5r4QqrcABGGwf4e/presidentielle-2027-les-adherent-es-des-ecologistes-approuvent-largement-l-accord-de-coalition-avec-la-france-insoumise"
+        }
+      ]
     }
   ],
   "portraits": {

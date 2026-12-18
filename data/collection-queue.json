@@ -325,6 +325,117 @@
       "lastChecked": "2026-12-18",
       "status": "integre",
       "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
+    },
+    {
+      "personId": "manuel-bompard",
+      "url": "https://melenchon.fr/2026/12/11/la-guerre-de-bfm-contre-lfi/",
+      "sourceType": "signed_text",
+      "firstSeen": "2026-12-18",
+      "publicationDate": "2026-12-11",
+      "declarationDate": null,
+      "claimIds": [
+        "2026-manuel-bompard-arcom",
+        "2026-manuel-bompard-discours"
+      ],
+      "access": "Source consultée",
+      "lastChecked": "2026-12-18",
+      "status": "integre",
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
+    },
+    {
+      "personId": "mathilde-panot",
+      "url": "https://questions.assemblee-nationale.fr/q17/17-1803QG.htm",
+      "sourceType": "official_transcript",
+      "firstSeen": "2026-12-18",
+      "publicationDate": "2026-10-07",
+      "declarationDate": "2026-10-06",
+      "claimIds": [
+        "2026-mathilde-panot-gardes"
+      ],
+      "access": "Source consultée",
+      "lastChecked": "2026-12-18",
+      "status": "integre",
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
+    },
+    {
+      "personId": "collectif-lfi",
+      "url": "https://lafranceinsoumise.fr/2026/12/13/la-france-insoumise-salue-le-choix-historique-des-ecologistes-pour-2027/",
+      "sourceType": "signed_statement",
+      "firstSeen": "2026-12-18",
+      "publicationDate": "2026-12-13",
+      "declarationDate": null,
+      "claimIds": [
+        "2026-collectif-lfi-accord",
+        "2026-collectif-lfi-coalition"
+      ],
+      "access": "Source consultée",
+      "lastChecked": "2026-12-18",
+      "status": "integre",
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
+    },
+    {
+      "personId": "groupe-lfi",
+      "url": "https://lafranceinsoumise.fr/2026/12/09/apres-le-fiasco-a69-le-gouvernement-persiste-et-signe-le-contrat-pour-la154-a120/",
+      "sourceType": "signed_statement",
+      "firstSeen": "2026-12-18",
+      "publicationDate": "2026-12-09",
+      "declarationDate": null,
+      "claimIds": [
+        "2026-groupe-lfi-contrat",
+        "2026-groupe-lfi-agriculture"
+      ],
+      "access": "Source consultée",
+      "lastChecked": "2026-12-18",
+      "status": "integre",
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
+    },
+    {
+      "personId": "andre-rouge",
+      "url": "https://rassemblementnational.fr/communiques/octroi-de-mer-quand-lr-le-ps-les-macronistes-et-lfi-choisissent-lopacite-et-la-vie-chere",
+      "sourceType": "signed_text",
+      "firstSeen": "2026-12-18",
+      "publicationDate": "2026-12-04",
+      "declarationDate": null,
+      "claimIds": [
+        "2026-andre-rouge-recettes",
+        "2026-andre-rouge-transparence"
+      ],
+      "access": "Source consultée",
+      "lastChecked": "2026-12-18",
+      "status": "integre",
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
+    },
+    {
+      "personId": "jean-paul-garraud",
+      "url": "https://rassemblementnational.fr/communiques/conseil-de-leurope-lideologie-au-detriment-de-la-securite",
+      "sourceType": "signed_text",
+      "firstSeen": "2026-12-18",
+      "publicationDate": "2026-12-04",
+      "declarationDate": null,
+      "claimIds": [
+        "2026-jean-paul-garraud-budget",
+        "2026-jean-paul-garraud-contribution"
+      ],
+      "access": "Source consultée",
+      "lastChecked": "2026-12-18",
+      "status": "integre",
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
+    },
+    {
+      "personId": "collectif-eco-rapds",
+      "url": "https://rapds.lesecologistes.fr/posts/71baRiI5r4QqrcABGGwf4e/presidentielle-2027-les-adherent-es-des-ecologistes-approuvent-largement-l-accord-de-coalition-avec-la-france-insoumise",
+      "sourceType": "signed_statement",
+      "firstSeen": "2026-12-18",
+      "publicationDate": "2026-12-13",
+      "declarationDate": null,
+      "claimIds": [
+        "2026-collectif-eco-rapds-vote",
+        "2026-collectif-eco-rapds-participation"
+      ],
+      "access": "Source consultée",
+      "lastChecked": "2026-12-18",
+      "status": "integre",
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
     }
   ],
   "updatedAt": "2026-12-18"
