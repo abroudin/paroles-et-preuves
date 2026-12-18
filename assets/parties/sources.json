@@ -1,0 +1,208 @@
+{
+  "revolution-permanente": {
+    "source": "https://www.revolutionpermanente.fr/squelettes/assets/img/buscador.svg",
+    "page": "https://www.revolutionpermanente.fr/",
+    "type": "site",
+    "width": 360,
+    "height": 360
+  },
+  "equinoxe": {
+    "source": "https://parti-equinoxe.fr/wp-content/uploads/2023/07/LOGO_EQUINOXE_JAUNE-130x61.png",
+    "page": "https://parti-equinoxe.fr/",
+    "type": "site",
+    "width": 130,
+    "height": 61
+  },
+  "la-convention": null,
+  "lr": {
+    "source": "https://republicains.fr/wp-content/uploads/2025/09/Les_republicains_logo.svg",
+    "page": "https://republicains.fr/",
+    "type": "site",
+    "width": 360,
+    "height": 236
+  },
+  "solution-democratique": {
+    "source": "https://solutiondemocratique.fr/wp-content/uploads/2024/09/cropped-logo-solution-democratique-145x48.webp",
+    "page": "https://solutiondemocratique.fr/",
+    "type": "site",
+    "width": 145,
+    "height": 48
+  },
+  "ne": {
+    "source": "https://www.unenouvelleenergie.fr/logo-entete.svg",
+    "page": "https://www.unenouvelleenergie.fr/",
+    "type": "site",
+    "width": 360,
+    "height": 317
+  },
+  "ge": {
+    "source": "https://www.generationecologie.fr/wp-content/themes/coopi/static/assets/favicon/apple-touch-icon.png",
+    "page": "https://www.generationecologie.fr/",
+    "type": "icone",
+    "width": 180,
+    "height": 180
+  },
+  "la-france-humaniste": {
+    "source": "https://villepin.fr/apple-touch-icon.png",
+    "page": "https://villepin.fr/",
+    "type": "icone",
+    "width": 180,
+    "height": 180
+  },
+  "horizons": {
+    "source": "https://horizonsleparti.fr/wp-content/uploads/2021/10/logo-blanc.svg",
+    "page": "https://horizonsleparti.fr/",
+    "type": "site",
+    "width": 360,
+    "height": 26
+  },
+  "reconquete": {
+    "source": "https://d1ryuznwh4jrvb.cloudfront.net/assets-www/img/logos/logo-R-blanc.svg",
+    "page": "https://www.parti-reconquete.fr/",
+    "type": "site",
+    "width": 360,
+    "height": 48
+  },
+  "mouvement-ecologiste-independant": {
+    "source": "https://les-ecologistes-mei.org/wp-content/uploads/2026/11/Logo-V2.png",
+    "page": "https://les-ecologistes-mei.org/",
+    "type": "site",
+    "width": 360,
+    "height": 117
+  },
+  "pcf": {
+    "source": "https://www.pcf.fr/_experience/assets/8a2c4a1ee0f09d9ea0079a32715ba6e09cef617d/logo/pcf-logo.png",
+    "page": "https://www.pcf.fr/",
+    "type": "site",
+    "width": 360,
+    "height": 248
+  },
+  "les-patriotes": {
+    "source": "https://les-patriotes.fr/wp-content/uploads/2022/08/logo-rectangle-baniere-superieure-gauche-site-lp-v3-moins-long.png",
+    "page": "https://les-patriotes.fr/",
+    "type": "site",
+    "width": 360,
+    "height": 132
+  },
+  "france-libre": {
+    "source": "https://france-libre.fr/wp-content/themes/francelibre/images/FLWeb.png",
+    "page": "https://france-libre.fr/",
+    "type": "site",
+    "width": 360,
+    "height": 360
+  },
+  "upr": {
+    "source": "https://upr.fr/_astro/logo-up-square.DADRhRyJ.svg",
+    "page": "https://upr.fr/",
+    "type": "site",
+    "width": 331,
+    "height": 360
+  },
+  "debout": {
+    "source": "https://debout.fr/wp-content/uploads/2026/06/LOGO_Horizontal_RVB_blanc_DEBOUT-1-scaled.png",
+    "page": "https://debout.fr/",
+    "type": "site",
+    "width": 360,
+    "height": 79
+  },
+  "renaissance": {
+    "source": "https://cdn.prod.website-files.com/652418149107f2736cbe65d9/652958ff3990300a6e831543_LOGO%20RE%20Grand%20NOIR.svg",
+    "page": "https://parti-renaissance.fr/",
+    "type": "site",
+    "width": 360,
+    "height": 360
+  },
+  "resistons": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/78/Logo-resistons.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+    "page": "https://fr.wikipedia.org/wiki/R%C3%A9sistons",
+    "type": "wikipedia",
+    "width": 257,
+    "height": 88
+  },
+  "a-nous-maintenant": {
+    "source": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcUe_G9lApm0EZC_EzB0S94q2pRnwNeqQ7CTTdOdIJN4Vht8FTqzOfmUZwenLXVXRM6bzkVxmcoGhyh2qdUdfIHElJdUImJcDm7rgdR0HZq9bzZMAn_ybK9KfDV_73Goy_7jtIv75Mw3zewcpgaIurO466bgp4-XjZQVl04BUjvUHabcWsc8ONqRi8KPP2y3g03gDfdWLDQXK3y4S3vUZg",
+    "page": "https://www.anousmaintenant.fr/",
+    "type": "icone",
+    "width": 360,
+    "height": 360
+  },
+  "lfi": {
+    "source": "https://lafranceinsoumise.fr/wp-content/uploads/2026/05/LOGO-LFI-VIOLET.png",
+    "page": "https://lafranceinsoumise.fr/",
+    "type": "site",
+    "width": 360,
+    "height": 121
+  },
+  "la-france-adulte": {
+    "source": "https://joelcheve.fr/favicon.ico?v=1795977394",
+    "page": "https://www.lafranceadulte.fr/",
+    "type": "icone",
+    "width": 32,
+    "height": 32
+  },
+  "les-ruches": {
+    "source": "https://ruches.org/logo-horizontal.svg",
+    "page": "https://ruches.org/",
+    "type": "site",
+    "width": 360,
+    "height": 146
+  },
+  "ps": {
+    "source": "https://parti-socialiste.fr/wp-content/uploads/2026/11/PS25_Logo-rose.svg",
+    "page": "https://parti-socialiste.fr/",
+    "type": "site",
+    "width": 360,
+    "height": 145
+  },
+  "trajectoire": {
+    "source": "https://trajectoire2027.fr/favicon.ico",
+    "page": "https://trajectoire2027.fr/",
+    "type": "icone",
+    "width": 48,
+    "height": 48
+  },
+  "rn": null,
+  "eelv": {
+    "source": "https://www.lesecologistes.fr/res/european-greens.png",
+    "page": "https://lesecologistes.fr/",
+    "type": "site",
+    "width": 318,
+    "height": 166
+  },
+  "parti-animaliste": {
+    "source": "https://parti-animaliste.fr/wp-content/uploads/2026/04/logo.png",
+    "page": "https://parti-animaliste.fr/",
+    "type": "site",
+    "width": 360,
+    "height": 95
+  },
+  "lo": {
+    "source": "https://www.lutte-ouvriere.org/static/portail/img/logo.svg",
+    "page": "https://www.lutte-ouvriere.org/",
+    "type": "site",
+    "width": 360,
+    "height": 133
+  },
+  "dlf": {
+    "source": "https://www.debout-la-france.fr/wp-content/uploads/2022/11/logo-debout-la-france-fr.png",
+    "page": "https://www.debout-la-france.fr/",
+    "type": "site",
+    "width": 360,
+    "height": 173
+  },
+  "ensemble-pour-la-republique": null,
+  "place-publique": {
+    "source": "https://console.mobilisation-place-publique.eu/serve/theme-asset/816028e7-20b4-45bf-a62d-56d3961dba01.svg",
+    "page": "https://place-publique.eu/",
+    "type": "site",
+    "width": 360,
+    "height": 160
+  },
+  "npa": {
+    "source": "https://www.npa-revolutionnaires.org/logo-npa.png",
+    "page": "https://www.npa-revolutionnaires.org/",
+    "type": "site",
+    "width": 258,
+    "height": 130
+  }
+}
