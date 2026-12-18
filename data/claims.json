@@ -1900,6 +1900,846 @@
         "independentEvidenceVerified": false,
         "editorialStatus": "preliminary"
       }
+    },
+    {
+      "id": "jlm-20261209-epr-annonce",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-12-09",
+      "publicationDate": "2026-12-09",
+      "theme": "Énergie",
+      "claim": "Jean-Luc Mélenchon indique que le 8 décembre 2026, Emmanuel Macron a annoncé huit EPR2 supplémentaires.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 décembre 2026.",
+      "source": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+      "status": "confirme",
+      "explanation": "Le 8 décembre 2026, l’Élysée a publié l’annonce de huit nouveaux réacteurs EPR2 sur quatre sites, en complément des six précédents. Ce contrôle porte sur l’annonce, sans présumer la réalisation du programme.",
+      "evidence": "https://www.elysee.fr/emmanuel-macron/2026/12/08/annonces-importantes-pour-lavenir",
+      "evidenceLinks": [
+        "https://www.elysee.fr/emmanuel-macron/2026/12/08/annonces-importantes-pour-lavenir"
+      ],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": "2026-12-18",
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-18",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+        "sourceExcerpt": "EPR2 supplémentaires",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés. Comparaison du périmètre et de la formulation avec le document indépendant référencé. Le 8 décembre 2026, l’Élysée a publié l’annonce de huit nouveaux réacteurs EPR2 sur quatre sites, en complément des six précédents. Ce contrôle porte sur l’annonce, sans présumer la réalisation du programme.",
+        "independentEvidenceVerified": true,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261209-creys",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-12-09",
+      "publicationDate": "2026-12-09",
+      "theme": "Énergie",
+      "claim": "Selon Jean-Luc Mélenchon, deux des réacteurs projetés sont destinés au site de Creys-Mépieu.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 décembre 2026.",
+      "source": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+      "status": "confirme",
+      "explanation": "Dans sa déclaration du 8 décembre 2026, Emmanuel Macron énumère quatre sites, dont Creys-Mépieu, et prévoit une paire d’EPR2 par site. Le contrôle porte sur le projet annoncé.",
+      "evidence": "https://www.elysee.fr/emmanuel-macron/2026/12/08/annonces-importantes-pour-lavenir",
+      "evidenceLinks": [
+        "https://www.elysee.fr/emmanuel-macron/2026/12/08/annonces-importantes-pour-lavenir"
+      ],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": "2026-12-18",
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-18",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+        "sourceExcerpt": "à Creys-Mépieu",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés. Comparaison du périmètre et de la formulation avec le document indépendant référencé. Dans sa déclaration du 8 décembre 2026, Emmanuel Macron énumère quatre sites, dont Creys-Mépieu, et prévoit une paire d’EPR2 par site. Le contrôle porte sur le projet annoncé.",
+        "independentEvidenceVerified": true,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261209-blayais",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-12-09",
+      "publicationDate": "2026-12-09",
+      "theme": "Énergie",
+      "claim": "Jean-Luc Mélenchon rappelle que la centrale du Blayais a subi une inondation partielle en 1999.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 décembre 2026.",
+      "source": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+      "status": "confirme",
+      "explanation": "La note technique du 1er février 2002 publiée sur le site de l’ASNR documente l’inondation des installations du Blayais les 27 et 28 décembre 1999. Seuls le lieu et la survenue de l’inondation sont examinés ici.",
+      "evidence": "https://recherche-expertise.asnr.fr/actualites/linondation-centrale-blayais-decembre-1999",
+      "evidenceLinks": [
+        "https://recherche-expertise.asnr.fr/actualites/linondation-centrale-blayais-decembre-1999"
+      ],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": "2026-12-18",
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-18",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+        "sourceExcerpt": "du Blayais dans",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés. Comparaison du périmètre et de la formulation avec le document indépendant référencé. La note technique du 1er février 2002 publiée sur le site de l’ASNR documente l’inondation des installations du Blayais les 27 et 28 décembre 1999. Seuls le lieu et la survenue de l’inondation sont examinés ici.",
+        "independentEvidenceVerified": true,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261209-flamanville-delai",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-12-09",
+      "publicationDate": "2026-12-09",
+      "theme": "Énergie",
+      "claim": "Jean-Luc Mélenchon évalue à douze ans le retard du chantier de l’EPR de Flamanville.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 décembre 2026. Le point de comparaison retenu pour la livraison doit être contrôlé.",
+      "source": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+        "sourceExcerpt": "douze ans de retard",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261209-flamanville-cout",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-12-09",
+      "publicationDate": "2026-12-09",
+      "theme": "Énergie",
+      "claim": "Jean-Luc Mélenchon chiffre à 20 milliards d’euros le dépassement du budget de l’EPR de Flamanville.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 décembre 2026. Il s’agit du surcoût annoncé. Le périmètre des dépenses et la valeur monétaire de référence restent à préciser.",
+      "source": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+        "sourceExcerpt": "de dépassement",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261209-dechets",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-12-09",
+      "publicationDate": "2026-12-09",
+      "theme": "Énergie",
+      "claim": "Jean-Luc Mélenchon évalue à 1,8 million de mètres cubes le volume de déchets radioactifs stockés en France.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 décembre 2026. Le contrôle doit distinguer inventaire total, entreposage et stockage définitif.",
+      "source": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+        "sourceExcerpt": "stocke actuellement",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261209-bugey",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-12-09",
+      "publicationDate": "2026-12-09",
+      "theme": "Énergie",
+      "claim": "Selon Jean-Luc Mélenchon, trois établissements classés Seveso se situent à moins de cinq kilomètres de la centrale du Bugey.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 décembre 2026.",
+      "source": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+        "sourceExcerpt": "sites Seveso",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261209-finlande",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-12-09",
+      "publicationDate": "2026-12-09",
+      "theme": "Énergie",
+      "claim": "Jean-Luc Mélenchon chiffre à treize ans le retard de l’EPR construit en Finlande.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 décembre 2026.",
+      "source": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+        "sourceExcerpt": "pour celui de Finlande",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261209-epr2-cout",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-12-09",
+      "publicationDate": "2026-12-09",
+      "theme": "Énergie",
+      "claim": "Jean-Luc Mélenchon avance un coût prévisionnel de 150 milliards d’euros pour les six premiers EPR2 français.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 décembre 2026. Il s’agit d’une estimation du programme. La prise en compte des intérêts de financement reste à contrôler.",
+      "source": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+        "sourceExcerpt": "six premiers EPR2",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261111-decouverts",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-11-11",
+      "publicationDate": "2026-11-11",
+      "theme": "Banque",
+      "claim": "Jean-Luc Mélenchon affirme que la réforme du crédit à la consommation étend ce régime aux petits découverts bancaires.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 11 novembre 2026.",
+      "source": "https://melenchon.fr/2026/11/11/les-ennuis-volent-en-escadrille/",
+      "status": "confirme",
+      "explanation": "L’Observatoire de l’inclusion bancaire, dans son rapport annuel 2025, page 53, décrit l’extension de la réglementation aux découverts de moins de 200 euros et de moins d’un mois. Ce contrôle porte sur cette catégorie.",
+      "evidence": "https://www.banque-france.fr/index.php/system/files/2026-06/OIB-2025_Rapport_0.pdf#page=53",
+      "evidenceLinks": [
+        "https://www.banque-france.fr/index.php/system/files/2026-06/OIB-2025_Rapport_0.pdf#page=53"
+      ],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": "2026-12-18",
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-18",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/11/11/les-ennuis-volent-en-escadrille/",
+        "sourceExcerpt": "les découverts passent",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés. Comparaison du périmètre et de la formulation avec le document indépendant référencé. L’Observatoire de l’inclusion bancaire, dans son rapport annuel 2025, page 53, décrit l’extension de la réglementation aux découverts de moins de 200 euros et de moins d’un mois. Ce contrôle porte sur cette catégorie.",
+        "independentEvidenceVerified": true,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261111-solvabilite",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-11-11",
+      "publicationDate": "2026-11-11",
+      "theme": "Banque",
+      "claim": "Selon Jean-Luc Mélenchon, la réforme impose aux banques de vérifier la solvabilité du client avant de lui accorder un petit découvert.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 11 novembre 2026.",
+      "source": "https://melenchon.fr/2026/11/11/les-ennuis-volent-en-escadrille/",
+      "status": "confirme",
+      "explanation": "Le rapport annuel 2025 de l’Observatoire de l’inclusion bancaire, page 53, prévoit que les banques doivent formaliser le contrôle de solvabilité pour les découverts de moins de 200 euros et de moins d’un mois. Cela ne signifie pas un refus automatique.",
+      "evidence": "https://www.banque-france.fr/index.php/system/files/2026-06/OIB-2025_Rapport_0.pdf#page=53",
+      "evidenceLinks": [
+        "https://www.banque-france.fr/index.php/system/files/2026-06/OIB-2025_Rapport_0.pdf#page=53"
+      ],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": "2026-12-18",
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-18",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/11/11/les-ennuis-volent-en-escadrille/",
+        "sourceExcerpt": "la solvabilité",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés. Comparaison du périmètre et de la formulation avec le document indépendant référencé. Le rapport annuel 2025 de l’Observatoire de l’inclusion bancaire, page 53, prévoit que les banques doivent formaliser le contrôle de solvabilité pour les découverts de moins de 200 euros et de moins d’un mois. Cela ne signifie pas un refus automatique.",
+        "independentEvidenceVerified": true,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261111-date-credit",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-11-11",
+      "publicationDate": "2026-11-11",
+      "theme": "Banque",
+      "claim": "Jean-Luc Mélenchon situe au 20 novembre 2026 la mise en application des nouvelles règles sur les découverts bancaires.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 11 novembre 2026.",
+      "source": "https://melenchon.fr/2026/11/11/les-ennuis-volent-en-escadrille/",
+      "status": "confirme",
+      "explanation": "Selon l’Observatoire de l’inclusion bancaire, rapport annuel 2025, page 53, les nouvelles obligations issues de la directive européenne 2023/2225 sont applicables en France à partir du 20 novembre 2026.",
+      "evidence": "https://www.banque-france.fr/index.php/system/files/2026-06/OIB-2025_Rapport_0.pdf#page=53",
+      "evidenceLinks": [
+        "https://www.banque-france.fr/index.php/system/files/2026-06/OIB-2025_Rapport_0.pdf#page=53"
+      ],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": "2026-12-18",
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-18",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/11/11/les-ennuis-volent-en-escadrille/",
+        "sourceExcerpt": "20 novembre prochain",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés. Comparaison du périmètre et de la formulation avec le document indépendant référencé. Selon l’Observatoire de l’inclusion bancaire, rapport annuel 2025, page 53, les nouvelles obligations issues de la directive européenne 2023/2225 sont applicables en France à partir du 20 novembre 2026.",
+        "independentEvidenceVerified": true,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261111-pauvrete-ue",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-11-11",
+      "publicationDate": "2026-11-11",
+      "theme": "Niveau de vie",
+      "claim": "Jean-Luc Mélenchon estime que 20 % de la population de l’Union européenne vit sous le seuil de pauvreté.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 11 novembre 2026. La note ne précise ni le millésime ni la définition statistique.",
+      "source": "https://melenchon.fr/2026/11/11/les-ennuis-volent-en-escadrille/",
+      "status": "nuance",
+      "explanation": "Pour 2025, Eurostat (édition 2026) recense 72,4 millions de personnes sous le seuil de pauvreté monétaire, soit environ 16,3 % de la population couverte (72,4 × 20,9 ÷ 92,7). Le taux de 20,9 % correspond au risque de pauvreté ou d’exclusion sociale, indicateur plus large qui inclut aussi la privation sévère et la très faible intensité de travail. La note ne précise pas son année de référence.",
+      "evidence": "https://ec.europa.eu/eurostat/documents/15216629/24279737/KS-01-26-036-EN-N.pdf#page=15",
+      "evidenceLinks": [
+        "https://ec.europa.eu/eurostat/documents/15216629/24279737/KS-01-26-036-EN-N.pdf#page=15"
+      ],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": "2026-12-18",
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-18",
+          "action": "Vérification du fond documentée. Statut retenu : nuance."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/11/11/les-ennuis-volent-en-escadrille/",
+        "sourceExcerpt": "de la population",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés. Comparaison du périmètre et de la formulation avec le document indépendant référencé. Pour 2025, Eurostat (édition 2026) recense 72,4 millions de personnes sous le seuil de pauvreté monétaire, soit environ 16,3 % de la population couverte (72,4 × 20,9 ÷ 92,7). Le taux de 20,9 % correspond au risque de pauvreté ou d’exclusion sociale, indicateur plus large qui inclut aussi la privation sévère et la très faible intensité de travail. La note ne précise pas son année de référence.",
+        "independentEvidenceVerified": true,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261111-petition",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-11-11",
+      "publicationDate": "2026-11-11",
+      "theme": "Banque",
+      "claim": "Jean-Luc Mélenchon fait état de 67 000 signatures pour la pétition de LFI sur les découverts bancaires.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 11 novembre 2026.",
+      "source": "https://melenchon.fr/2026/11/11/les-ennuis-volent-en-escadrille/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/11/11/les-ennuis-volent-en-escadrille/",
+        "sourceExcerpt": "67 000 signataires",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261111-arrets",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-11-11",
+      "publicationDate": "2026-11-11",
+      "theme": "Santé",
+      "claim": "Jean-Luc Mélenchon indique que le Royaume-Uni autorise les salariés à déclarer eux-mêmes une courte absence pour maladie.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 11 novembre 2026. Il compare plusieurs dispositifs nationaux. Cette fiche porte sur le Royaume-Uni.",
+      "source": "https://melenchon.fr/2026/11/11/les-ennuis-volent-en-escadrille/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/11/11/les-ennuis-volent-en-escadrille/",
+        "sourceExcerpt": "Royaume-Uni, Allemagne",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261111-temps",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-11-11",
+      "publicationDate": "2026-11-11",
+      "theme": "Santé",
+      "claim": "Jean-Luc Mélenchon indique que les médecins consacrent un cinquième de leur temps à des tâches administratives.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 11 novembre 2026. Le texte ne distingue pas les spécialités ni les modes d’exercice.",
+      "source": "https://melenchon.fr/2026/11/11/les-ennuis-volent-en-escadrille/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/11/11/les-ennuis-volent-en-escadrille/",
+        "sourceExcerpt": "travail administratif",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261111-cour",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-11-11",
+      "publicationDate": "2026-11-11",
+      "theme": "Santé",
+      "claim": "Selon Jean-Luc Mélenchon, la Cour des comptes a recommandé en mai 2024 de permettre aux salariés de déclarer eux-mêmes leurs arrêts maladie de courte durée.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 11 novembre 2026.",
+      "source": "https://melenchon.fr/2026/11/11/les-ennuis-volent-en-escadrille/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/11/11/les-ennuis-volent-en-escadrille/",
+        "sourceExcerpt": "Cour des comptes",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261109-saint-denis",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-11-09",
+      "publicationDate": "2026-11-09",
+      "theme": "Campagne",
+      "claim": "Jean-Luc Mélenchon estime à plus de 26 000 le nombre de participants au rassemblement du 7 juin 2026 à Saint-Denis.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 novembre 2026. Estimation publiée par le candidat. Le jour indiqué sur la fiche est celui de la publication.",
+      "source": "https://melenchon.fr/2026/11/09/dans-la-legende-de-la-gauche/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/11/09/dans-la-legende-de-la-gauche/",
+        "sourceExcerpt": "26 000 personnes",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261109-bourget",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-11-09",
+      "publicationDate": "2026-11-09",
+      "theme": "Campagne",
+      "claim": "Jean-Luc Mélenchon fait état de 20 000 participants à son meeting du 7 novembre 2026 au Bourget.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 novembre 2026. Estimation du candidat, distincte d’un décompte indépendant.",
+      "source": "https://melenchon.fr/2026/11/09/dans-la-legende-de-la-gauche/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/11/09/dans-la-legende-de-la-gauche/",
+        "sourceExcerpt": "20 000 personnes",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261109-organisation",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-11-09",
+      "publicationDate": "2026-11-09",
+      "theme": "Campagne",
+      "claim": "Selon Jean-Luc Mélenchon, près de mille personnes, dont les bénévoles et le service d’ordre, ont participé à l’organisation du meeting du Bourget.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 novembre 2026.",
+      "source": "https://melenchon.fr/2026/11/09/dans-la-legende-de-la-gauche/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/11/09/dans-la-legende-de-la-gauche/",
+        "sourceExcerpt": "avoisine les mille personnes",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
+    },
+    {
+      "id": "jlm-20261109-presse",
+      "personId": "jean-luc-melenchon",
+      "date": "2026-11-09",
+      "publicationDate": "2026-11-09",
+      "theme": "Campagne",
+      "claim": "Selon Jean-Luc Mélenchon, plus de 300 journalistes étaient présents au meeting du Bourget le 7 novembre 2026.",
+      "rawQuote": "",
+      "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 novembre 2026.",
+      "source": "https://melenchon.fr/2026/11/09/dans-la-legende-de-la-gauche/",
+      "status": "attente",
+      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
+      "evidence": "",
+      "evidenceLinks": [],
+      "reviewer": "Analyse documentaire préliminaire",
+      "reviewedAt": null,
+      "createdAt": "2026-12-18",
+      "history": [
+        {
+          "at": "2026-12-18",
+          "action": "Attribution documentée. En attente de vérification."
+        }
+      ],
+      "sourceAudit": {
+        "sourceType": "signed_text",
+        "originalUrl": "https://melenchon.fr/2026/11/09/dans-la-legende-de-la-gauche/",
+        "sourceExcerpt": "trois cents journalistes",
+        "sourceChecked": true,
+        "originalChecked": true,
+        "attributionVerified": true,
+        "wordingDisputed": false,
+        "checkedAt": "2026-12-18",
+        "conflictingSources": [],
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
+        "independentEvidenceVerified": false,
+        "editorialStatus": "preliminary"
+      }
     }
   ],
   "lastUpdateDescription": "Mise à jour des fiches et de leur historique le 2026-12-18."

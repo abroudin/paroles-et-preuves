@@ -262,6 +262,69 @@
       "lastChecked": "2026-12-18",
       "status": "integre",
       "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
+    },
+    {
+      "personId": "jean-luc-melenchon",
+      "url": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+      "sourceType": "signed_text",
+      "firstSeen": "2026-12-18",
+      "publicationDate": "2026-12-09",
+      "declarationDate": null,
+      "claimIds": [
+        "jlm-20261209-epr-annonce",
+        "jlm-20261209-creys",
+        "jlm-20261209-blayais",
+        "jlm-20261209-flamanville-delai",
+        "jlm-20261209-flamanville-cout",
+        "jlm-20261209-dechets",
+        "jlm-20261209-bugey",
+        "jlm-20261209-finlande",
+        "jlm-20261209-epr2-cout"
+      ],
+      "access": "Source consultée",
+      "lastChecked": "2026-12-18",
+      "status": "integre",
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
+    },
+    {
+      "personId": "jean-luc-melenchon",
+      "url": "https://melenchon.fr/2026/11/11/les-ennuis-volent-en-escadrille/",
+      "sourceType": "signed_text",
+      "firstSeen": "2026-12-18",
+      "publicationDate": "2026-11-11",
+      "declarationDate": null,
+      "claimIds": [
+        "jlm-20261111-decouverts",
+        "jlm-20261111-solvabilite",
+        "jlm-20261111-date-credit",
+        "jlm-20261111-pauvrete-ue",
+        "jlm-20261111-petition",
+        "jlm-20261111-arrets",
+        "jlm-20261111-temps",
+        "jlm-20261111-cour"
+      ],
+      "access": "Source consultée",
+      "lastChecked": "2026-12-18",
+      "status": "integre",
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
+    },
+    {
+      "personId": "jean-luc-melenchon",
+      "url": "https://melenchon.fr/2026/11/09/dans-la-legende-de-la-gauche/",
+      "sourceType": "signed_text",
+      "firstSeen": "2026-12-18",
+      "publicationDate": "2026-11-09",
+      "declarationDate": null,
+      "claimIds": [
+        "jlm-20261109-saint-denis",
+        "jlm-20261109-bourget",
+        "jlm-20261109-organisation",
+        "jlm-20261109-presse"
+      ],
+      "access": "Source consultée",
+      "lastChecked": "2026-12-18",
+      "status": "integre",
+      "reason": "Fiches liées au document. Extraction non exhaustive, voir chaque fiche pour son statut."
     }
   ],
   "updatedAt": "2026-12-18"
