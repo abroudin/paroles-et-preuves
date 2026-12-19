@@ -1,6 +1,6 @@
 {
   "project": "Paroles & preuves",
-  "snapshotDate": "2026-12-18",
+  "snapshotDate": "2026-12-19",
   "status": "Analyses documentaires préliminaires, non validées par un comité de rédaction",
   "version": 4,
   "claims": [
@@ -2833,17 +2833,24 @@
       "rawQuote": "",
       "context": "Question au gouvernement du 6 octobre sur la mobilisation lycéenne, publiée le 7 octobre 2026. Compte rendu officiel de l’Assemblée nationale, sans contrôle de l’enregistrement audiovisuel.",
       "source": "https://questions.assemblee-nationale.fr/q17/17-1803QG.htm",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "confirme",
+      "explanation": "Le ministère de la Justice indique, dans son bilan du 5 octobre 2026, que 5 060 personnes avaient été placées en garde à vue depuis le début du mouvement lycéen, dont 4 406 mineurs. Le chiffre d’environ 4 400 mineurs correspond donc au bilan officiel disponible au moment de la question du 6 octobre 2026.",
+      "evidence": "https://www.justice.gouv.fr/sites/default/files/2026-11/etude_mouvement_lyceen_2026.pdf#page=3",
+      "evidenceLinks": [
+        "https://www.justice.gouv.fr/sites/default/files/2026-11/etude_mouvement_lyceen_2026.pdf#page=3",
+        "https://www.justice.gouv.fr/actualites/espace-presse/bilan-judiciaire-violences-urbaines-marge-du-mouvement-lyceen"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-19",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-19",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
         }
       ],
       "sourceAudit": {
@@ -2857,8 +2864,8 @@
         "sourceExcerpt": "4 400 enfants ont été placés en garde à vue",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture de la question 1803 et recoupement de la date dans le compte rendu de la séance du 6 octobre 2026. La réponse ministérielle est exclue.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture de la question 1803 et recoupement de la date dans le compte rendu de la séance du 6 octobre 2026. La réponse ministérielle est exclue. Lecture directe du bilan et de l’étude du ministère de la Justice, avec contrôle de la date d’arrêté, du nombre total de gardes à vue, de l’âge et du périmètre du mouvement lycéen.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
@@ -3347,17 +3354,24 @@
       "rawQuote": "",
       "context": "La brève distingue cette catégorie du total des inscriptions. Date de publication du texte.",
       "source": "https://www.npa-revolutionnaires.org/articles/pres-de-six-millions-de-personnes-au-chomage-au-troisieme-trimestre-2026",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "confirme",
+      "explanation": "La Dares et France Travail comptent 3 353 400 personnes sans emploi tenues de rechercher un emploi en catégorie A au troisième trimestre 2026, en France hors Mayotte. Arrondi au centième de million, ce résultat donne 3,35 millions. Le chiffre publié par NPA-Révolutionnaires est donc confirmé pour cette catégorie précise.",
+      "evidence": "https://dares.travail-emploi.gouv.fr/publication/les-inscrits-france-travail-au-3e-trimestre-2026",
+      "evidenceLinks": [
+        "https://dares.travail-emploi.gouv.fr/publication/les-inscrits-france-travail-au-3e-trimestre-2026",
+        "https://statistiques.francetravail.org/stmt/trsl?lb=0"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-19",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-19",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
         }
       ],
       "sourceAudit": {
@@ -3370,8 +3384,8 @@
         "sourceExcerpt": "catégorie A (sans aucune activité) sont au nombre de 3,35 millions",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture de la publication datée sur le site de la formation. Attribution à NPA-Révolutionnaires selon le texte et sa présentation. Formulation résumée, fond à vérifier.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture de la publication datée sur le site de la formation. Attribution à NPA-Révolutionnaires selon le texte et sa présentation. Formulation résumée, fond à vérifier. Lecture des résultats trimestriels publiés par la Dares et du tableau de France Travail, avec contrôle de la catégorie A, du trimestre, du champ géographique, de l’unité et de l’arrondi.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
@@ -3502,5 +3516,5 @@
       }
     }
   ],
-  "lastUpdateDescription": "Mise à jour des fiches et de leur historique le 2026-12-18."
+  "lastUpdateDescription": "Mise à jour des fiches et de leur historique le 2026-12-19."
 }
