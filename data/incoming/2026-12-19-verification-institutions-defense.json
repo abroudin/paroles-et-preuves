@@ -1,0 +1,32 @@
+{
+  "reviews": [
+    {
+      "id": "dec26-macron-budget",
+      "claim": "Emmanuel Macron affirme que le budget des armées françaises a doublé en dix ans.",
+      "source": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
+      "status": "confirme",
+      "explanation": "Le rapport de la commission de la Défense de l’Assemblée nationale sur l’actualisation de la programmation militaire, déposé en 2026, fixe les crédits de la mission Défense hors pensions à 63,3 milliards d’euros en 2027 et indique que leur doublement par rapport à 2017 sera alors atteint. Le ministère des Armées rappelait le 14 juillet 2025 un niveau de 32,2 milliards en 2017 et une cible de 64 milliards en 2027. Le doublement est donc confirmé en euros courants, pour la mission Défense hors pensions, avec un arrondi et non en valeur corrigée de l’inflation.",
+      "evidenceLinks": [
+        "https://questions.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B2695.html",
+        "https://www.defense.gouv.fr/actualites/64-milliards-deuros-defense-2027-effort-historique-france"
+      ],
+      "checkedAt": "2026-12-19",
+      "method": "Lecture croisée du rapport parlementaire de 2026 et de la série budgétaire publiée par le ministère des Armées, avec contrôle du périmètre, des années, des montants, de l’arrondi et de l’absence de correction de l’inflation.",
+      "independentEvidenceVerified": true
+    },
+    {
+      "id": "dec26-macron-lpm",
+      "claim": "Emmanuel Macron chiffre à 413 milliards d’euros les besoins couverts par la programmation militaire initiale de 2024 à 2030.",
+      "source": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
+      "status": "confirme",
+      "explanation": "L’article 4 de la loi de programmation militaire, dans sa rédaction en vigueur, indique que les besoins physico-financiers programmés pour 2024-2030 avaient été fixés en 2023 à 413,3 milliards d’euros. Le rapport de la commission de la Défense de l’Assemblée nationale de 2026 distingue ce chiffrage des besoins de la trajectoire initiale de 400 milliards de crédits budgétaires. Le chiffre de 413 milliards est donc confirmé comme arrondi du montant initial des besoins, et non comme montant des seuls crédits budgétaires.",
+      "evidenceLinks": [
+        "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054701202",
+        "https://questions.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B2695.html"
+      ],
+      "checkedAt": "2026-12-19",
+      "method": "Lecture de l’article 4 consolidé de la loi de programmation militaire et du rapport parlementaire de 2026, avec distinction entre besoins physico-financiers, crédits budgétaires, ressources extrabudgétaires et arrondi du montant.",
+      "independentEvidenceVerified": true
+    }
+  ]
+}
