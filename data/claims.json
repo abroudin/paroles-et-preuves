@@ -1645,17 +1645,25 @@
       "rawQuote": "",
       "context": "Question écrite n° 19968. Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
       "source": "https://questions.assemblee-nationale.fr/q17/17-19968QE.htm",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "confirme",
+      "explanation": "Le ministère de l’Agriculture indique le 31 décembre 2025 que la deuxième édition du fonds a pris la forme d’appels à projets ouverts par les services de l’État au niveau régional. En Nouvelle-Aquitaine, la DRAAF a ouvert l’appel 2025 du 25 août au 30 septembre 2025 puis l’appel 2026 du 22 mai au 20 juillet 2026. L’existence d’appels régionaux pour les deux années est confirmée.",
+      "evidence": "https://agriculture.gouv.fr/fonds-hydraulique-agricole-2025-97-projets-pour-une-agriculture-plus-resiliente-face-au-changement",
+      "evidenceLinks": [
+        "https://agriculture.gouv.fr/fonds-hydraulique-agricole-2025-97-projets-pour-une-agriculture-plus-resiliente-face-au-changement",
+        "https://draaf.nouvelle-aquitaine.agriculture.gouv.fr/appel-a-projets-regional-fonds-hydraulique-agricole-2025-nouvelle-aquitaine-a3813.html",
+        "https://draaf.nouvelle-aquitaine.agriculture.gouv.fr/appel-a-projets-fonds-hydraulique-agricole-2026-volet-investissement-materiel-a4278.html"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-20",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-20",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
         }
       ],
       "sourceAudit": {
@@ -1669,8 +1677,8 @@
         "attributionDisclosure": "Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus. Lecture des pages du ministère et de la DRAAF Nouvelle-Aquitaine, avec contrôle de l’échelon administratif, de l’objet du fonds, des dates d’ouverture et de clôture des appels 2025 et 2026.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
