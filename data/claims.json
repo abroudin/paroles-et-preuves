@@ -1905,17 +1905,24 @@
       "rawQuote": "",
       "context": "Déplacement en Martinique, réponse sur le chlordécone. Attribution documentaire d’après la transcription officielle de l’Élysée. L’enregistrement n’a pas été contrôlé.",
       "source": "https://www.elysee.fr/emmanuel-macron/2026/12/11/deplacement-en-martinique",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "confirme",
+      "explanation": "Le bilan à mi-parcours de la stratégie chlordécone publié par les ministères en juillet 2024 indiquait que 84 indemnisations avaient déjà été versées par le Fonds d’indemnisation des victimes de pesticides. Un rapport du Sénat d’avril 2025 recensait ensuite 178 décisions favorables parmi 248 demandes liées au chlordécone. L’indemnisation avait donc bien commencé, mais elle concernait principalement les expositions professionnelles et non l’ensemble des personnes exposées par l’alimentation ou l’environnement.",
+      "evidence": "https://35h.travail.gouv.fr/IMG/pdf/bilan_mi-parcours_vf_juillet24.pdf#page=9",
+      "evidenceLinks": [
+        "https://35h.travail.gouv.fr/IMG/pdf/bilan_mi-parcours_vf_juillet24.pdf#page=9",
+        "https://www.senat.fr/rap/l24-506/l24-5061.pdf#page=18"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-20",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-20",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
         }
       ],
       "sourceAudit": {
@@ -1929,8 +1936,8 @@
         "attributionDisclosure": "Attribution documentaire d’après la transcription officielle de l’Élysée. L’enregistrement n’a pas été contrôlé.",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture du discours daté et attribué par l’Élysée. Paraphrase du passage, sans revendication de contrôle audiovisuel.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture du discours daté et attribué par l’Élysée. Paraphrase du passage, sans revendication de contrôle audiovisuel. Lecture croisée du bilan interministériel de juillet 2024 et du rapport sénatorial d’avril 2025, avec contrôle du nombre de versements, des décisions favorables et du périmètre professionnel du fonds.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
