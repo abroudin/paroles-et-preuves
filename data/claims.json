@@ -1437,17 +1437,24 @@
       "rawQuote": "",
       "context": "Question écrite n° 20022. Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
       "source": "https://questions.assemblee-nationale.fr/q17/17-20022QE.htm",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "nuance",
+      "explanation": "Les comptes publiés pour la société française COTY, SIREN 394 710 552, affichent des résultats nets de 45 millions d’euros en 2022, 56,2 millions en 2023, 62 millions en 2024 et 38,5 millions en 2025, soit 201,7 millions au total. Cependant, l’entité juridique distincte COTY FRANCE, SIREN 552 019 291, cumule environ moins 10 millions sur la même période. Le montant avancé est donc cohérent pour COTY, mais l’appellation « Coty France » ne permet pas de distinguer clairement les deux sociétés françaises.",
+      "evidence": "https://www.pappers.fr/entreprise/coty-394710552",
+      "evidenceLinks": [
+        "https://www.pappers.fr/entreprise/coty-394710552",
+        "https://www.pappers.fr/entreprise/coty-france-552019291"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-20",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-20",
+          "action": "Vérification du fond documentée. Statut retenu : nuance."
         }
       ],
       "sourceAudit": {
@@ -1461,8 +1468,8 @@
         "attributionDisclosure": "Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus. Comparaison des comptes déposés de deux entités juridiques françaises distinctes du groupe Coty, avec contrôle des SIREN, des exercices 2022 à 2025, du résultat net annuel et du cumul arithmétique.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
@@ -3133,17 +3140,24 @@
       "rawQuote": "",
       "context": "Communiqué signé par Jean-Paul Garraud au nom de la délégation française du groupe Patriotes pour l’Europe.",
       "source": "https://rassemblementnational.fr/communiques/conseil-de-leurope-lideologie-au-detriment-de-la-securite",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "confirme",
+      "explanation": "La page budgétaire officielle du Conseil de l’Europe indique que son budget pour l’année 2026 s’élève à 737,5 millions d’euros. Le montant, l’organisme et l’exercice correspondent exactement à l’affirmation signée par Jean-Paul Garraud.",
+      "evidence": "https://www.coe.int/fr/web/about-us/budget",
+      "evidenceLinks": [
+        "https://www.coe.int/fr/web/about-us/budget",
+        "https://www.coe.int/fr/web/portal/france"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-20",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-20",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
         }
       ],
       "sourceAudit": {
@@ -3156,8 +3170,8 @@
         "sourceExcerpt": "737,5 millions d’euros",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur. Lecture directe des pages officielles du Conseil de l’Europe consacrées au budget 2026 et à la France, avec contrôle de l’exercice, du montant total et de l’unité monétaire.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
@@ -3171,17 +3185,24 @@
       "rawQuote": "",
       "context": "Communiqué signé par Jean-Paul Garraud au nom de la délégation française du groupe Patriotes pour l’Europe.",
       "source": "https://rassemblementnational.fr/communiques/conseil-de-leurope-lideologie-au-detriment-de-la-securite",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "confirme",
+      "explanation": "La fiche officielle du Conseil de l’Europe consacrée à la France fixe sa contribution pour 2026 à 54 854 154 euros. Le projet annuel de performances budgétaire français prévoyait également environ 55 millions d’euros à la charge du ministère de l’Europe et des affaires étrangères. L’arrondi à près de 55 millions est confirmé.",
+      "evidence": "https://www.coe.int/fr/web/portal/france",
+      "evidenceLinks": [
+        "https://www.coe.int/fr/web/portal/france",
+        "https://www.budget.gouv.fr/documentation/file-download/31432#page=38"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-20",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-20",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
         }
       ],
       "sourceAudit": {
@@ -3194,8 +3215,8 @@
         "sourceExcerpt": "55 millions d’euros",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur. Lecture de la fiche pays du Conseil de l’Europe et du projet annuel de performances français pour 2026, avec contrôle de la contribution, de l’exercice, du payeur et de l’arrondi.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
