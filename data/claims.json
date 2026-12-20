@@ -1,6 +1,6 @@
 {
   "project": "Paroles & preuves",
-  "snapshotDate": "2026-12-19",
+  "snapshotDate": "2026-12-20",
   "status": "Analyses documentaires préliminaires, non validées par un comité de rédaction",
   "version": 4,
   "claims": [
@@ -1593,17 +1593,23 @@
       "rawQuote": "",
       "context": "Question écrite n° 19968. Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
       "source": "https://questions.assemblee-nationale.fr/q17/17-19968QE.htm",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "confirme",
+      "explanation": "Le dossier de presse du plan Eau publié par le Gouvernement le 30 mars 2023 prévoit, dans sa mesure 21, qu’un fonds d’investissement hydraulique agricole soit abondé à hauteur de 30 millions d’euros par an à partir de 2024. Le montant, la périodicité et l’objet correspondent à l’affirmation de Delphine Batho.",
+      "evidence": "https://www.gouvernement.fr/upload/media/content/0001/05/b2ba3f82352f4c32614f2c1adfe9ee44435ab7e1.pdf#page=9",
+      "evidenceLinks": [
+        "https://www.gouvernement.fr/upload/media/content/0001/05/b2ba3f82352f4c32614f2c1adfe9ee44435ab7e1.pdf#page=9"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-20",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-20",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
         }
       ],
       "sourceAudit": {
@@ -1617,8 +1623,8 @@
         "attributionDisclosure": "Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus. Lecture directe du dossier de presse gouvernemental du 30 mars 2023, avec contrôle du numéro de mesure, du montant annuel, de la date de démarrage et du périmètre du fonds.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
@@ -3248,17 +3254,24 @@
       "rawQuote": "",
       "context": "Communiqué régional des Écologistes Rhône-Alpes Pays de Savoie sur le vote national.",
       "source": "https://rapds.lesecologistes.fr/posts/71baRiI5r4QqrcABGGwf4e/presidentielle-2027-les-adherent-es-des-ecologistes-approuvent-largement-l-accord-de-coalition-avec-la-france-insoumise",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "confirme",
+      "explanation": "LCP rapporte le 13 décembre 2026 que 75 % des adhérents des Écologistes ont participé à la consultation sur l’accord de coalition avec La France insoumise. Le Monde décrit le même scrutin national organisé pendant trois jours et en publie le résultat en voix. Ces comptes rendus indépendants confirment le taux de participation annoncé par la fédération régionale.",
+      "evidence": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france",
+      "evidenceLinks": [
+        "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france",
+        "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-20",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-20",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
         }
       ],
       "sourceAudit": {
@@ -3271,8 +3284,8 @@
         "sourceExcerpt": "taux de participation de 75 %",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur. Lecture croisée de deux comptes rendus datés du 13 décembre 2026, avec contrôle de l’auteur collectif, de l’objet du vote, du taux de participation, de la durée du scrutin et du résultat en voix.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
@@ -3537,5 +3550,5 @@
       }
     }
   ],
-  "lastUpdateDescription": "Mise à jour des fiches et de leur historique le 2026-12-19."
+  "lastUpdateDescription": "Mise à jour des fiches et de leur historique le 2026-12-20."
 }
