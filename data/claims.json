@@ -1,6 +1,6 @@
 {
   "project": "Paroles & preuves",
-  "snapshotDate": "2026-12-20",
+  "snapshotDate": "2026-12-21",
   "status": "Analyses documentaires préliminaires, non validées par un comité de rédaction",
   "version": 4,
   "claims": [
@@ -2533,17 +2533,24 @@
       "rawQuote": "",
       "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 11 novembre 2026. Il compare plusieurs dispositifs nationaux. Cette fiche porte sur le Royaume-Uni.",
       "source": "https://melenchon.fr/2026/11/11/les-ennuis-volent-en-escadrille/",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "confirme",
+      "explanation": "La guidance officielle GOV.UK du Department for Work and Pensions, consultée le 21 décembre 2026, indique qu’un salarié absent sept jours calendaires ou moins n’a pas à fournir de certificat médical et peut auto-certifier son absence. La fiche employeur de GOV.UK précise également qu’un employeur ne peut demander une « fit note » qu’au-delà de sept jours consécutifs. L’affirmation est donc confirmée pour une courte absence, dans la limite de sept jours calendaires.",
+      "evidence": "https://www.gov.uk/taking-sick-leave",
+      "evidenceLinks": [
+        "https://www.gov.uk/taking-sick-leave",
+        "https://www.gov.uk/employers-sick-pay/notice-and-fit-notes"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-21",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-21",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
         }
       ],
       "sourceAudit": {
@@ -2556,8 +2563,8 @@
         "wordingDisputed": false,
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés. Lecture directe de deux guides officiels GOV.UK, avec contrôle de la durée, du caractère calendaire des sept jours, de l’absence de certificat médical et de la procédure d’auto-certification.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
@@ -3586,5 +3593,5 @@
       }
     }
   ],
-  "lastUpdateDescription": "Mise à jour des fiches et de leur historique le 2026-12-20."
+  "lastUpdateDescription": "Mise à jour des fiches et de leur historique le 2026-12-21."
 }
