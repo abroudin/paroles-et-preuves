@@ -1483,17 +1483,24 @@
       "rawQuote": "",
       "context": "Question écrite n° 20022. Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
       "source": "https://questions.assemblee-nationale.fr/q17/17-20022QE.htm",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "nuance",
+      "explanation": "Les comptes sociaux déposés pour l’exercice clos le 30 juin 2025 montrent un résultat net de 38 524 348 euros pour la société COTY, SIREN 394 710 552. En revanche, les comptes de COTY FRANCE SAS, SIREN 552 019 291, pour le même exercice font apparaître une perte de 28 592 120 euros. Le montant de 38,5 millions est donc exact pour l’entité juridique COTY, mais pas pour l’entité distincte COTY FRANCE nommée dans la question. La formulation doit conserver cette distinction.",
+      "evidence": "https://www.pappers.fr/entreprise/coty-394710552",
+      "evidenceLinks": [
+        "https://www.pappers.fr/entreprise/coty-394710552",
+        "https://www.pappers.fr/entreprise/coty-france-552019291/comptes/COTY%20FRANCE%20-%20Comptes%20sociaux%202025%2022-01-2026.pdf#page=32"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-21",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-21",
+          "action": "Vérification du fond documentée. Statut retenu : nuance."
         }
       ],
       "sourceAudit": {
@@ -1507,8 +1514,8 @@
         "attributionDisclosure": "Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus. Lecture croisée des comptes sociaux 2025 de deux sociétés juridiquement distinctes, avec contrôle des SIREN, de la date de clôture, du résultat net et de la dénomination exacte.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
