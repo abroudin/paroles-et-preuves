@@ -3166,17 +3166,24 @@
       "rawQuote": "",
       "context": "Communiqué signé par André Rougé sur le site du Rassemblement national.",
       "source": "https://rassemblementnational.fr/communiques/octroi-de-mer-quand-lr-le-ps-les-macronistes-et-lfi-choisissent-lopacite-et-la-vie-chere",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "confirme",
+      "explanation": "Le Parlement européen a publié le 16 novembre 2026 la liste PE797.731 des amendements au dossier 2026/0260(CNS). L’amendement 44 est attribué à André Rougé. Il impose que les recettes d’octroi de mer perçues sur les importations soient ventilées entre les produits pour lesquels une production locale existe et ceux pour lesquels elle n’existe pas, afin de mesurer la part de la taxe ne protégeant aucune production locale. Il s’agit bien d’un amendement portant sur la transparence des recettes, dans le périmètre précis du rapport de synthèse transmis par les autorités françaises.",
+      "evidence": "https://www.europarl.europa.eu/doceo/document/REGI-AM-797731_FR.pdf",
+      "evidenceLinks": [
+        "https://www.europarl.europa.eu/doceo/document/REGI-AM-797731_FR.pdf",
+        "https://oeil.europarl.europa.eu/oeil/fr/procedure-file?reference=2026%2F0260%28CNS%29"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-22",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-22",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
         }
       ],
       "sourceAudit": {
@@ -3189,8 +3196,8 @@
         "sourceExcerpt": "un amendement pour la transparence",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur. Lecture directe du document officiel PE797.731, contrôle du signataire, du numéro d’amendement, du texte ajouté et de sa justification.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
