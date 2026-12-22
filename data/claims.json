@@ -1529,17 +1529,24 @@
       "rawQuote": "",
       "context": "Question écrite n° 20121. Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
       "source": "https://questions.assemblee-nationale.fr/q17/17-20121QE.htm",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "confirme",
+      "explanation": "La DREES a publié le 22 juillet 2026 les valeurs communales 2024 de l’accessibilité potentielle localisée aux kinésithérapeutes. En appliquant la méthode indiquée dans le fichier, soit une moyenne des APL communales pondérée par la population standardisée, aux communes du département 79, le résultat est 55,67 équivalents temps plein pour 100 000 habitants standardisés, arrondi à 55,7. Le champ couvre les kinésithérapeutes libéraux de 65 ans ou moins et les salariés en centre de santé, en France hors Mayotte.",
+      "evidence": "https://data.drees.solidarites-sante.gouv.fr/api/explore/v2.1/catalog/datasets/530_l-accessibilite-potentielle-localisee-apl/attachments/indicateur_d_apl_aux_kinesitherapeutes_xlsx",
+      "evidenceLinks": [
+        "https://data.drees.solidarites-sante.gouv.fr/api/explore/v2.1/catalog/datasets/530_l-accessibilite-potentielle-localisee-apl/attachments/indicateur_d_apl_aux_kinesitherapeutes_xlsx",
+        "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/260722-accessibilite-aux-soins-de-premier-recours-en-2024"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-22",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-22",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
         }
       ],
       "sourceAudit": {
@@ -1553,8 +1560,8 @@
         "attributionDisclosure": "Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus. Téléchargement direct du fichier DREES 2024, contrôle du champ et recalcul départemental pondéré par la population standardisée de chaque commune.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
@@ -1568,17 +1575,24 @@
       "rawQuote": "",
       "context": "Question écrite n° 20121. Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
       "source": "https://questions.assemblee-nationale.fr/q17/17-20121QE.htm",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "confirme",
+      "explanation": "Le fichier publié par la DREES le 22 juillet 2026 fournit les APL communales 2024 et les populations standardisées nécessaires à leur agrégation. Le recalcul séparé des douze départements de Nouvelle-Aquitaine place les Deux-Sèvres à 55,67, devant lesquels viennent notamment la Charente à 68,51 et la Creuse à 68,54. Les Deux-Sèvres ont donc bien la valeur départementale la plus faible de la région dans ce jeu de données. Le périmètre est celui des kinésithérapeutes libéraux de 65 ans ou moins et des salariés en centre de santé.",
+      "evidence": "https://data.drees.solidarites-sante.gouv.fr/api/explore/v2.1/catalog/datasets/530_l-accessibilite-potentielle-localisee-apl/attachments/indicateur_d_apl_aux_kinesitherapeutes_xlsx",
+      "evidenceLinks": [
+        "https://data.drees.solidarites-sante.gouv.fr/api/explore/v2.1/catalog/datasets/530_l-accessibilite-potentielle-localisee-apl/attachments/indicateur_d_apl_aux_kinesitherapeutes_xlsx",
+        "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/260722-accessibilite-aux-soins-de-premier-recours-en-2024"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-22",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-22",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
         }
       ],
       "sourceAudit": {
@@ -1592,8 +1606,8 @@
         "attributionDisclosure": "Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus. Téléchargement du fichier DREES et comparaison des moyennes départementales pondérées pour les douze départements de Nouvelle-Aquitaine.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
@@ -3024,17 +3038,25 @@
       "rawQuote": "",
       "context": "Communiqué du groupe parlementaire LFI sur le projet autoroutier A154-A120 en Eure-et-Loir.",
       "source": "https://lafranceinsoumise.fr/2026/12/09/apres-le-fiasco-a69-le-gouvernement-persiste-et-signe-le-contrat-pour-la154-a120/",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "confirme",
+      "explanation": "La convention de concession publiée avec le décret n° 2026-1136 du 8 décembre 2026 indique qu’elle a été signée à Paris le 4 décembre 2026 par Philippe Tabarot, ministre des transports, pour l’État, et Marc Bouron, président d’AREL, pour le concessionnaire. AREL est la société constituée par le groupement mené par VINCI Concessions. Le contrat porte sur la conception, la construction, le financement, l’exploitation et la maintenance de la liaison A154-A120. La formulation « avec Vinci » est donc matériellement fondée, même si le cocontractant juridique est AREL.",
+      "evidence": "https://www.legifrance.gouv.fr/loda/id/LEGISCTA000055217816",
+      "evidenceLinks": [
+        "https://www.legifrance.gouv.fr/loda/id/LEGISCTA000055217816",
+        "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055208062",
+        "https://www.vinci.com/sites/default/files/medias/communiques/file/2026-12/vinci-and-the-french-state-sign-the-concession-contract-for-the-future-a154-a120-motorway-link.pdf"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-22",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-22",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
         }
       ],
       "sourceAudit": {
@@ -3047,8 +3069,8 @@
         "sourceExcerpt": "le contrat avec Vinci",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur. Lecture de la convention publiée au Journal officiel, contrôle des signataires, de la date, de la société concessionnaire et de son rattachement au groupement VINCI.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
