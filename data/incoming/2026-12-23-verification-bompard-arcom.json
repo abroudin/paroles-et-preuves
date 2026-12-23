@@ -1,0 +1,17 @@
+{
+  "reviews": [
+    {
+      "id": "2026-manuel-bompard-arcom",
+      "claim": "Manuel Bompard indique que l’Arcom a relevé le 4 février 2026 une erreur de BFMTV sur le motif d’une condamnation de LFI dans l’affaire Hanouna.",
+      "source": "https://melenchon.fr/2026/12/11/la-guerre-de-bfm-contre-lfi/",
+      "status": "nuance",
+      "explanation": "L’Arcom a bien constaté que, dans l’émission 20h BFM du 23 mars 2025, une intervenante avait présenté à tort la condamnation de La France insoumise comme une condamnation pour antisémitisme. Selon l’Arcom, le tribunal judiciaire de Nanterre avait condamné le mouvement le 21 mars 2025 pour atteinte au droit à l’image de Cyril Hanouna. L’Arcom a publié son intervention le 4 février 2026, après l’avoir examinée en assemblée plénière le 17 décembre 2025. Le 4 février est donc la date de publication du constat.",
+      "evidenceLinks": [
+        "https://www.arcom.fr/se-documenter/espace-juridique/decisions/emission-20h-bfm-diffusee-le-23-mars-2025-intervention-aupres-de-bfm-tv"
+      ],
+      "checkedAt": "2026-12-23",
+      "method": "Lecture de la lettre signée par Manuel Bompard et comparaison avec le texte publié par l’Arcom, en distinguant la date de diffusion, celle de la séance et celle de publication.",
+      "independentEvidenceVerified": true
+    }
+  ]
+}
