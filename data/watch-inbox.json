@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T11:31:28+00:00",
+  "checkedAt": "2026-12-23T21:22:15+00:00",
   "links": {
     "https://debout.fr/notre-mouvement/": {
       "firstSeen": "2026-12-18T03:07:11+00:00",
@@ -11628,519 +11628,623 @@
     "https://www2.assemblee-nationale.fr/instances/resume/OMC_PO59046/2026-12-23/legislature/17/ajax/0": {
       "firstSeen": "2026-12-23T11:31:28+00:00",
       "source": "https://www2.assemblee-nationale.fr/instances/fiche/OMC_PO845407"
+    },
+    "https://parti-socialiste.fr/communiques-de-presse/communique-de-presse-deces-de-clint-eastwood-le-parti-socialiste-salue-loeuvre-monumentale-dun-realisateur-de-genie/": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://parti-socialiste.fr/"
+    },
+    "https://parti-socialiste.fr/actualites/communique-de-presse-deces-de-clint-eastwood-le-parti-socialiste-salue-loeuvre-monumentale-dun-realisateur-de-genie/": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://parti-socialiste.fr/vie-parlementaire/les-depute-es-socialistes-et-apparentes-deposent-une-loi-dabrogation-de-la-presomption-de-legitime-defense-des-forces-de-lordre/"
+    },
+    "https://parti-socialiste.fr/category/actualites/": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://parti-socialiste.fr/vie-parlementaire/les-depute-es-socialistes-et-apparentes-deposent-une-loi-dabrogation-de-la-presomption-de-legitime-defense-des-forces-de-lordre/"
+    },
+    "https://ruches.org/agenda/reunion-ouverture-alveole-canton-de-fayence-202612-1798060562643": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://ruches.org/"
+    },
+    "https://ruches.org/agenda/projection-de-fenwick-le-film-enpresence-de-la-realisatrice-202701-1798050171703": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://ruches.org/"
+    },
+    "https://t.me/JLMelenchon/4675": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://t.me/s/JLMelenchon"
+    },
+    "https://upr.fr/actualites/le-mythe-du-couple-franco-allemand-demasque": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://upr.fr/"
+    },
+    "https://www.dupontaignan.fr/actualite/sondages-budget-ue-ukraine-%c2%b7-lci-22-12-2026/": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://www.dupontaignan.fr/"
+    },
+    "https://www.dupontaignan.fr/actualite/merci-charbel-lakisse-de-retablir-la-verite/": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://www.dupontaignan.fr/"
+    },
+    "https://www.dupontaignan.fr/actualite/jetais-linvite-politique-de-nathanael-de-rincquesen-sur-rcf-notre-dame/": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://www.dupontaignan.fr/"
+    },
+    "https://www.elysee.fr/emmanuel-macron/2026/12/23/disparition-de-clint-eastwood": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://www.elysee.fr/emmanuel-macron"
+    },
+    "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://www.elysee.fr/emmanuel-macron"
+    },
+    "https://www.revolutionpermanente.fr/Mouvement-lyceen-presidentielle-guerres-RP-t-aide-a-preparer-les-debats-des-fetes": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://www.revolutionpermanente.fr/"
+    },
+    "https://www.revolutionpermanente.fr/Repression-lyceenne-la-rectrice-de-Normandie-impose-l-exclusion-definitive-d-Abel-solidarite": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://www.revolutionpermanente.fr/"
+    },
+    "https://www.revolutionpermanente.fr/CUBA-dans-les-GRIFFES-de-l-imperialisme-INTERREGNE-42515": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://www.revolutionpermanente.fr/"
+    },
+    "https://www.revolutionpermanente.fr/Selection-frais-d-inscription-interets-prives-la-Cour-des-comptes-prepare-l-offensive-contre-l": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://www.revolutionpermanente.fr/"
+    },
+    "https://www.revolutionpermanente.fr/Angouleme-jusqu-a-8-mois-de-prison-ferme-requis-contre-un-manifestant-passe-a-tabac-par-la-police": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://www.revolutionpermanente.fr/"
+    },
+    "https://www.revolutionpermanente.fr/Attaque-d-extreme-droite-a-Lisieux-trois-enfants-vises-le-RN-et-l-Etat-sont-responsables": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://www.revolutionpermanente.fr/"
+    },
+    "https://www.revolutionpermanente.fr/Islamophobie-des-tags-racistes-et-pro-Le-Pen-retrouves-sur-une-mosquee-de-Nanterre": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://www.revolutionpermanente.fr/"
+    },
+    "https://www.revolutionpermanente.fr/Thomas-Posado": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://www.revolutionpermanente.fr/"
+    },
+    "https://www.youtube.com/watch?v=ZpapTI5HHXI": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg"
+    },
+    "https://www.youtube.com/watch?v=nzTene8hXIk": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg"
+    },
+    "https://www.youtube.com/watch?v=6KbyQJDsaTs": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZsh-MrJftAOP_-ZgRgLScw"
+    },
+    "https://www.youtube.com/watch?v=lfldSaNrGso": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeWMp4Frgyv275gSnWNYoZQ"
+    },
+    "https://www.youtube.com/watch?v=258UT-bfLH8": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfA5DnCDX3Ixy5QOAMGtBlA"
+    },
+    "https://www.youtube.com/watch?v=qQgxzc6Tp2c": {
+      "firstSeen": "2026-12-23T21:22:15+00:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk-_PEY3iC6DIGJKuoEe9bw"
     }
   },
   "sources": {
     "https://debout.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 8,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://horizonsleparti.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 29,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://lafranceinsoumise.fr/actualites/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 36,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://les-patriotes.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 21,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://lesecologistes.fr/posts": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 20,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://lesecologistes.fr/trombinoscope/RqKQhLKtZmERCT0kmqPoF/marine-tondelier": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 66,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://melenchon.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": "HTTPError403",
       "count": 0,
       "lastSuccess": "2026-12-18T20:33:45+00:00"
     },
     "https://melenchon2027.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
-      "count": 22,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "count": 20,
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://parti-animaliste.fr/mira-markovic-2027": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 13,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://parti-equinoxe.fr/actualites/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 51,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://parti-renaissance.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 7,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://place-publique.eu/posts": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 25,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://rassemblementnational.fr/discours": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": "HTTPError307",
       "count": 0
     },
     "https://rassemblementnational.fr/membre/jordan-bardella": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": "HTTPError307",
       "count": 0
     },
     "https://rassemblementnational.fr/membre/marine-le-pen": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": "HTTPError307",
       "count": 0
     },
     "https://republicains.fr/actualites/m/bruno-retailleau/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 26,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://resistons-france.fr/actualites/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 3,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://upr.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 25,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://upr.fr/upr-tv": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 21,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://villepin.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": "no_links",
       "count": 0
     },
     "https://www.debout-la-france.fr/actualite/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 694,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.delphinebatho.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 21,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.dupontaignan.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 21,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.elysee.fr/emmanuel-macron": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 33,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.ericzemmour.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 8,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.fabienroussel2027.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 27,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.generationecologie.fr/sinformer/nos-positions/nos-actualites/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 41,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.info.gouv.fr/personnalite/sebastien-lecornu": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": "HTTPError403",
       "count": 0
     },
     "https://www.interieur.gouv.fr/ministres/laurent-nunez": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": "HTTPError403",
       "count": 0
     },
     "https://www.lutte-ouvriere.org/portail/rubrique/presidentielle-2027-la-campagne-de-nathalie-arthaud.html": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 81,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.parti-reconquete.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 6,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.pcf.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 42,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.unenouvelleenergie.fr/actualites/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 101,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XZY-bjIEmyLZ9MPJQytZg": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 15,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UC7OMeUFuZMacpPk2fc9UlOA": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 15,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCIQGSp79vVch0vO3Efqif_w": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 15,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCOcDPuYTuxoRBtfmTBXtqBA": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 15,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCPaeEhnVIdn4T01gUphIltw": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 15,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCRkuLQabW1hsihpZuHJSbEA": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 15,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCZsh-MrJftAOP_-ZgRgLScw": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 15,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCeWMp4Frgyv275gSnWNYoZQ": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 15,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCfA5DnCDX3Ixy5QOAMGtBlA": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 15,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCixe3VYdKvKavOyopBxsKCw": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 15,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCjTbZBXEw-gplUAnMXLYHpg": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 15,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCjb9thdXXl4wmeb8ArPna9g": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 15,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCk-_PEY3iC6DIGJKuoEe9bw": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 15,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCtcYJQAVosqW1EvVa2g0o2g": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 15,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCxzNOk-4u6HyqDLHhwAaELQ": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 15,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://lafranceinsoumise.fr/2026/12/09/apres-le-fiasco-a69-le-gouvernement-persiste-et-signe-le-contrat-pour-la154-a120/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 28,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://lafranceinsoumise.fr/2026/12/13/la-france-insoumise-salue-le-choix-historique-des-ecologistes-pour-2027/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 26,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://melenchon.fr/2026/12/11/la-guerre-de-bfm-contre-lfi/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": "HTTPError403",
       "count": 0,
       "lastSuccess": "2026-12-18T20:33:45+00:00"
     },
     "https://melenchon.fr/category/zone-daffichage/mes-notes/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": "HTTPError403",
       "count": 0,
       "lastSuccess": "2026-12-18T20:33:45+00:00"
     },
     "https://questions.assemblee-nationale.fr/q17/17-1803QG.htm": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 10,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://rapds.lesecologistes.fr/posts/71baRiI5r4QqrcABGGwf4e/presidentielle-2027-les-adherent-es-des-ecologistes-approuvent-largement-l-accord-de-coalition-avec-la-france-insoumise": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 5,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://rassemblementnational.fr/communiques": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": "HTTPError307",
       "count": 0
     },
     "https://rassemblementnational.fr/communiques/conseil-de-leurope-lideologie-au-detriment-de-la-securite": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": "HTTPError307",
       "count": 0
     },
     "https://rassemblementnational.fr/communiques/octroi-de-mer-quand-lr-le-ps-les-macronistes-et-lfi-choisissent-lopacite-et-la-vie-chere": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": "HTTPError307",
       "count": 0
     },
     "https://t.me/s/JLMelenchon": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 21,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://fede27.parti-reconquete.fr/dl/rsa-dans-l-eure-91-millions-d-euros-par-an-et-aucun-chiffre-sur-la-part-versee-aux-etrangers.pdf#page=1": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": "no_links",
       "count": 0
     },
     "https://france-libre.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 18,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://lafranceinsoumise.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 33,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://les-ecologistes-mei.org/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 26,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://lesecologistes.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 14,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://parti-animaliste.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 76,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://parti-animaliste.fr/news/communique-de-presse/ferme-usine-pure-salmon-le-prefet-doit-dire-non": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 14,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://parti-equinoxe.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 19,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://parti-socialiste.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 33,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://parti-socialiste.fr/vie-parlementaire/les-depute-es-socialistes-et-apparentes-deposent-une-loi-dabrogation-de-la-presomption-de-legitime-defense-des-forces-de-lordre/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
-      "count": 32,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "count": 33,
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://place-publique.eu/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 37,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://rassemblementnational.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": "HTTPError307",
       "count": 0
     },
     "https://republicains.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 52,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://resistons-france.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 6,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://ruches.org/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 170,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://solutiondemocratique.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 14,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 11,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://trajectoire2027.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 4,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.anousmaintenant.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 4,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.debout-la-france.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 25,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.generationecologie.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 36,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.la-convention.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": "HTTPError403",
       "count": 0,
       "lastSuccess": "2026-12-21T11:53:21+00:00"
     },
     "https://www.lafranceadulte.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 6,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.lutte-ouvriere.org/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 129,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.npa-revolutionnaires.org/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 66,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.npa-revolutionnaires.org/articles/pres-de-six-millions-de-personnes-au-chomage-au-troisieme-trimestre-2026": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 23,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.revolutionpermanente.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
-      "count": 76,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "count": 77,
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www.unenouvelleenergie.fr/": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 41,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     },
     "https://www2.assemblee-nationale.fr/instances/fiche/OMC_PO845407": {
-      "attempt": "2026-12-23T11:31:28+00:00",
+      "attempt": "2026-12-23T21:22:15+00:00",
       "error": null,
       "count": 121,
-      "lastSuccess": "2026-12-23T11:31:28+00:00"
+      "lastSuccess": "2026-12-23T21:22:15+00:00"
     }
   },
   "successful": 72,
