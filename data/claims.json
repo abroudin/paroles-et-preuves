@@ -1,6 +1,6 @@
 {
   "project": "Paroles & preuves",
-  "snapshotDate": "2026-12-22",
+  "snapshotDate": "2026-12-23",
   "status": "Analyses documentaires préliminaires, non validées par un comité de rédaction",
   "version": 4,
   "claims": [
@@ -2840,17 +2840,23 @@
       "rawQuote": "",
       "context": "Lettre signée par Manuel Bompard et publiée sur le blog de Jean-Luc Mélenchon. La date est celle de la publication.",
       "source": "https://melenchon.fr/2026/12/11/la-guerre-de-bfm-contre-lfi/",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "nuance",
+      "explanation": "L’Arcom a bien constaté que, dans l’émission 20h BFM du 23 mars 2025, une intervenante avait présenté à tort la condamnation de La France insoumise comme une condamnation pour antisémitisme. Selon l’Arcom, le tribunal judiciaire de Nanterre avait condamné le mouvement le 21 mars 2025 pour atteinte au droit à l’image de Cyril Hanouna. L’Arcom a publié son intervention le 4 février 2026, après l’avoir examinée en assemblée plénière le 17 décembre 2025. Le 4 février est donc la date de publication du constat.",
+      "evidence": "https://www.arcom.fr/se-documenter/espace-juridique/decisions/emission-20h-bfm-diffusee-le-23-mars-2025-intervention-aupres-de-bfm-tv",
+      "evidenceLinks": [
+        "https://www.arcom.fr/se-documenter/espace-juridique/decisions/emission-20h-bfm-diffusee-le-23-mars-2025-intervention-aupres-de-bfm-tv"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-23",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-23",
+          "action": "Vérification du fond documentée. Statut retenu : nuance."
         }
       ],
       "sourceAudit": {
@@ -2863,8 +2869,8 @@
         "sourceExcerpt": "décision du 4 février 2026",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur. Lecture de la lettre signée par Manuel Bompard et comparaison avec le texte publié par l’Arcom, en distinguant la date de diffusion, celle de la séance et celle de publication.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
@@ -3642,5 +3648,5 @@
       }
     }
   ],
-  "lastUpdateDescription": "Mise à jour des fiches et de leur historique le 2026-12-22."
+  "lastUpdateDescription": "Mise à jour des fiches et de leur historique le 2026-12-23."
 }
