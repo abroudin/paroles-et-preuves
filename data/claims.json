@@ -3611,17 +3611,24 @@
       "rawQuote": "",
       "context": "Le communiqué départemental distingue les dépenses totales des allocations versées. Date de publication du texte.",
       "source": "https://fede27.parti-reconquete.fr/dl/rsa-dans-l-eure-91-millions-d-euros-par-an-et-aucun-chiffre-sur-la-part-versee-aux-etrangers.pdf#page=1",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "confirme",
+      "explanation": "Dans son document d’information financière de décembre 2025, le Département de l’Eure reproduit les dépenses réalisées du compte financier unique 2024. Le chapitre budgétaire 017 consacré au RSA totalise 91,01 millions d’euros, soit 91,0 millions au dixième près. Le même document distingue les seules allocations, à 85,72 millions d’euros, et précise que le chapitre comprend aussi les dépenses de personnel liées à la gestion du RSA. Le chiffre de la fiche porte sur le total du chapitre pour l’exercice 2024.",
+      "evidence": "https://eureennormandie.fr/wp-content/uploads/2025/12/EUO2-2006398070-v1-Eure-2025.pdf#page=111",
+      "evidenceLinks": [
+        "https://eureennormandie.fr/wp-content/uploads/2025/12/EUO2-2006398070-v1-Eure-2025.pdf#page=111",
+        "https://eureennormandie.fr/wp-content/uploads/2025/12/EUO2-2006398070-v1-Eure-2025.pdf#page=112"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-23",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-23",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
         }
       ],
       "sourceAudit": {
@@ -3634,8 +3641,8 @@
         "sourceExcerpt": "91,0 M€ en 2024, dont 85,7 M€ d'allocations versées.",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture de la publication datée sur le site de la formation. Attribution à Didier Daric selon le texte et sa présentation. Formulation résumée, fond à vérifier.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture de la publication datée sur le site de la formation. Attribution à Didier Daric selon le texte et sa présentation. Formulation résumée, fond à vérifier. Lecture du communiqué signé et contrôle du tableau des dépenses exécutées par chapitre, de l’arrondi et de la distinction entre allocations et frais de personnel.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
