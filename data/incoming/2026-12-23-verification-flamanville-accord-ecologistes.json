@@ -1,0 +1,32 @@
+{
+  "reviews": [
+    {
+      "id": "jlm-20261209-flamanville-delai",
+      "source": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+      "claim": "Jean-Luc Mélenchon évalue à douze ans le retard du chantier de l’EPR de Flamanville.",
+      "status": "confirme",
+      "explanation": "La Cour des comptes, dans son rapport de janvier 2025, situe le premier raccordement prévu à la mi-2012 et chiffre le retard au démarrage à douze ans. EDF a annoncé le premier raccordement effectif le 21 décembre 2024, soit environ douze ans et demi après la cible initiale. Le chiffre de douze ans correspond à l’ordre de grandeur du retard au démarrage et au premier raccordement. Les essais de mise en service se sont poursuivis après ce raccordement.",
+      "evidenceLinks": [
+        "https://www.ccomptes.fr/sites/default/files/2025-01/20250114-La-filiere-EPR%20-une-dynamique-nouvelle-des-risques-persistants.pdf#page=26",
+        "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/point-d-actualite-sur-l-epr-de-flamanville-le-reacteur-produit-ses-premiers-electrons-sur-le-reseau-electrique-national"
+      ],
+      "method": "Comparaison du calendrier initial retracé par la Cour des comptes avec le premier raccordement communiqué par EDF et distinction des jalons de démarrage.",
+      "checkedAt": "2026-12-23",
+      "independentEvidenceVerified": true
+    },
+    {
+      "id": "2026-collectif-lfi-accord",
+      "source": "https://lafranceinsoumise.fr/2026/12/13/la-france-insoumise-salue-le-choix-historique-des-ecologistes-pour-2027/",
+      "claim": "La France insoumise annonce que les adhérents des Écologistes ont approuvé un accord commun pour les élections présidentielle et législatives.",
+      "status": "confirme",
+      "explanation": "Les Écologistes ont publié le 13 décembre 2026 le résultat de leur consultation interne : 67 % des suffrages exprimés en faveur de l’accord, avec une participation de 75 %. Le texte de l’accord prévoit le soutien commun à Jean-Luc Mélenchon à la présidentielle de 2027 et des candidatures communes aux législatives. La fiche porte sur l’approbation de cet accord par le vote interne.",
+      "evidenceLinks": [
+        "https://www.lesecologistes.fr/posts/548xK1CZVif6lgjPDXeTBP/les-ecologistes-approuvent-l-accord-de-coalition-avec-la-france-insoumise",
+        "https://lesecologistes.fr/document/5aaH2VyUySaU3GsMOg2Yvl/accord-coalition-v2.pdf#page=2"
+      ],
+      "method": "Lecture du communiqué national de LFI, contrôle du résultat publié par le parti organisateur du scrutin et lecture du protocole pour les deux élections.",
+      "checkedAt": "2026-12-23",
+      "independentEvidenceVerified": true
+    }
+  ]
+}
