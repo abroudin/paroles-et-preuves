@@ -2157,17 +2157,24 @@
       "rawQuote": "",
       "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 décembre 2026. Il s’agit du surcoût annoncé. Le périmètre des dépenses et la valeur monétaire de référence restent à préciser.",
       "source": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "nuance",
+      "explanation": "Dans son rapport de janvier 2025, la Cour des comptes retrace le devis de construction initial de mai 2006, soit 3,2 à 3,3 milliards en euros de 2015, et l’estimation de construction d’EDF de 13,2 milliards en euros de 2015. À périmètre et valeur monétaire comparables, l’écart est donc de 9,9 à 10 milliards. Le rapport chiffre par ailleurs le coût total à 23,7 milliards en euros de 2023, financement et autres coûts compris. Ce total ne peut pas être directement soustrait au devis initial de construction pour calculer un dépassement comparable.",
+      "evidence": "https://www.ccomptes.fr/sites/default/files/2025-01/20250114-La-filiere-EPR%20-une-dynamique-nouvelle-des-risques-persistants.pdf#page=26",
+      "evidenceLinks": [
+        "https://www.ccomptes.fr/sites/default/files/2025-01/20250114-La-filiere-EPR%20-une-dynamique-nouvelle-des-risques-persistants.pdf#page=26",
+        "https://www.ccomptes.fr/sites/default/files/2025-01/20250114-La-filiere-EPR%20-une-dynamique-nouvelle-des-risques-persistants.pdf#page=27"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-23",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-23",
+          "action": "Vérification du fond documentée. Statut retenu : nuance."
         }
       ],
       "sourceAudit": {
@@ -2180,8 +2187,8 @@
         "wordingDisputed": false,
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés. Lecture du devis initial, comparaison à prix constants avec l’estimation de construction d’EDF et contrôle des périmètres du coût total et du coût de construction.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
@@ -2195,17 +2202,23 @@
       "rawQuote": "",
       "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 décembre 2026. Le contrôle doit distinguer inventaire total, entreposage et stockage définitif.",
       "source": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "nuance",
+      "explanation": "L’Inventaire national de l’Andra, édition 2026, recense fin 2024 environ 1,89 million de mètres cubes en équivalent conditionné dans le périmètre des déchets déjà stockés ou destinés à être pris en charge par l’Agence. Ce total comprend environ 1,40 million de mètres cubes stockés dans ses centres et 490 000 mètres cubes présents chez les producteurs ou détenteurs. Le chiffre de 1,8 million est proche de l’inventaire de ce périmètre, mais celui-ci inclut des volumes qui restent entreposés ou en attente de prise en charge.",
+      "evidence": "https://inventaire.andra.fr/sites/default/files/pdf/andra_inventaire_national_essentiel_2026_web.pdf#page=11",
+      "evidenceLinks": [
+        "https://inventaire.andra.fr/sites/default/files/pdf/andra_inventaire_national_essentiel_2026_web.pdf#page=11"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-23",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-23",
+          "action": "Vérification du fond documentée. Statut retenu : nuance."
         }
       ],
       "sourceAudit": {
@@ -2218,8 +2231,8 @@
         "wordingDisputed": false,
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés. Lecture des tableaux de l’Andra et comparaison du volume recensé, de son unité et de la part effectivement stockée dans les centres.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
@@ -2271,17 +2284,26 @@
       "rawQuote": "",
       "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 décembre 2026.",
       "source": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "nuance",
+      "explanation": "La Cour des comptes indique en janvier 2025 un retard de treize ans pour l’EPR finlandais Olkiluoto 3. L’exploitant TVO rappelle dans son rapport de juillet 2010 que la production commerciale était initialement prévue fin avril 2009. Le premier raccordement a eu lieu le 12 mars 2022, soit près de treize ans après cette échéance. La production régulière a commencé le 16 avril 2023 et l’exploitation commerciale le 1er mai 2023, soit environ quatorze ans de décalage entre les deux jalons commerciaux.",
+      "evidence": "https://www.ccomptes.fr/sites/default/files/2025-01/20250114-La-filiere-EPR%20-une-dynamique-nouvelle-des-risques-persistants.pdf#page=33",
+      "evidenceLinks": [
+        "https://www.ccomptes.fr/sites/default/files/2025-01/20250114-La-filiere-EPR%20-une-dynamique-nouvelle-des-risques-persistants.pdf#page=33",
+        "https://www.tvo.fi/en/index/news/pressreleasesstockexchangereleases/2010/huSHRDVAS.html",
+        "https://www.tvo.fi/en/index/news/pressreleasesstockexchangereleases/2022/theolkiluoto3eprplantunit8217selectricityproductionhasstarted.html",
+        "https://www.tvo.fi/en/index/news/pressreleasesstockexchangereleases/2023/tvoconfirmsacceptanceofolkiluoto3eprandstartofwarrantyperiod.html"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-23",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-23",
+          "action": "Vérification du fond documentée. Statut retenu : nuance."
         }
       ],
       "sourceAudit": {
@@ -2294,8 +2316,8 @@
         "wordingDisputed": false,
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés. Comparaison du rapport de la Cour avec le calendrier initial et les dates de raccordement, de production régulière et d’exploitation commerciale publiés par TVO.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
