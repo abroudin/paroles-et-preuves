@@ -1,0 +1,18 @@
+{
+  "reviews": [
+    {
+      "id": "jlm-20261209-epr2-cout",
+      "claim": "Jean-Luc Mélenchon avance un coût prévisionnel de 150 milliards d’euros pour les six premiers EPR2 français.",
+      "source": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+      "status": "nuance",
+      "explanation": "Dans son rapport sur le projet de loi de finances pour 2027, publié en novembre 2026, la commission des finances du Sénat chiffre les six EPR2 à environ 153,6 milliards d’euros en additionnant 100 milliards de construction en euros courants et 53,6 milliards d’intérêts dans le scénario central. Ce scénario suppose un taux du livret A de 2 % à long terme et le respect du calendrier. Le rapport examine aussi des scénarios où les seuls intérêts s’établiraient entre 44,2 et 89 milliards. EDF a annoncé le 10 décembre 2026 un devis de construction de 72,8 milliards en euros constants de 2020 pour les six réacteurs. Les 150 milliards sont donc un ordre de grandeur documenté avec financement, sous hypothèses.",
+      "evidenceLinks": [
+        "https://www.senat.fr/rap/l26-156-21/l26-156-215.html",
+        "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs"
+      ],
+      "checkedAt": "2026-12-24",
+      "method": "Comparaison du texte signé, des scénarios de la commission des finances du Sénat et du devis annoncé par EDF, avec contrôle du périmètre et des unités monétaires.",
+      "independentEvidenceVerified": true
+    }
+  ]
+}
