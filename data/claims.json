@@ -1,6 +1,6 @@
 {
   "project": "Paroles & preuves",
-  "snapshotDate": "2026-12-23",
+  "snapshotDate": "2026-12-24",
   "status": "Analyses documentaires préliminaires, non validées par un comité de rédaction",
   "version": 4,
   "claims": [
@@ -2331,17 +2331,24 @@
       "rawQuote": "",
       "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 décembre 2026. Il s’agit d’une estimation du programme. La prise en compte des intérêts de financement reste à contrôler.",
       "source": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "nuance",
+      "explanation": "Dans son rapport sur le projet de loi de finances pour 2027, publié en novembre 2026, la commission des finances du Sénat chiffre les six EPR2 à environ 153,6 milliards d’euros en additionnant 100 milliards de construction en euros courants et 53,6 milliards d’intérêts dans le scénario central. Ce scénario suppose un taux du livret A de 2 % à long terme et le respect du calendrier. Le rapport examine aussi des scénarios où les seuls intérêts s’établiraient entre 44,2 et 89 milliards. EDF a annoncé le 10 décembre 2026 un devis de construction de 72,8 milliards en euros constants de 2020 pour les six réacteurs. Les 150 milliards sont donc un ordre de grandeur documenté avec financement, sous hypothèses.",
+      "evidence": "https://www.senat.fr/rap/l26-156-21/l26-156-215.html",
+      "evidenceLinks": [
+        "https://www.senat.fr/rap/l26-156-21/l26-156-215.html",
+        "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-24",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-24",
+          "action": "Vérification du fond documentée. Statut retenu : nuance."
         }
       ],
       "sourceAudit": {
@@ -2354,8 +2361,8 @@
         "wordingDisputed": false,
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés. Comparaison du texte signé, des scénarios de la commission des finances du Sénat et du devis annoncé par EDF, avec contrôle du périmètre et des unités monétaires.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
@@ -3691,5 +3698,5 @@
       }
     }
   ],
-  "lastUpdateDescription": "Mise à jour des fiches et de leur historique le 2026-12-23."
+  "lastUpdateDescription": "Mise à jour des fiches et de leur historique le 2026-12-24."
 }
