@@ -3049,17 +3049,26 @@
       "rawQuote": "",
       "context": "Communiqué national de La France insoumise sur la coalition pour 2027.",
       "source": "https://lafranceinsoumise.fr/2026/12/13/la-france-insoumise-salue-le-choix-historique-des-ecologistes-pour-2027/",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "confirme",
+      "explanation": "La France insoumise a été lancée en février 2016, comme le retrace l’Université de Montpellier en 2022. Pour la présidentielle de 2017, la chronologie publiée par Les Écologistes rappelle qu’EELV a choisi de soutenir Benoît Hamon après le retrait de Yannick Jadot, et la liste publiée par le ministère de l’Intérieur le 23 mars 2017 présente Hamon et Jean-Luc Mélenchon comme deux candidats distincts. Au premier tour du 10 avril 2022, les résultats officiels recensent aussi deux candidatures distinctes, celles de Yannick Jadot et de Jean-Luc Mélenchon. Ce sont les deux présidentielles qui ont eu lieu depuis la création de LFI et avant l’accord de décembre 2026.",
+      "evidence": "https://www.umontpellier.fr/articles/la-france-insoumise-pourra-t-elle-sinscrire-dans-la-duree",
+      "evidenceLinks": [
+        "https://www.umontpellier.fr/articles/la-france-insoumise-pourra-t-elle-sinscrire-dans-la-duree",
+        "https://lesecologistes.fr/document/2dKrRR73Ij5B6OKh6D8tCd/ecologistes-livret-accueil-v4.pdf#page=37",
+        "https://www.interieur.gouv.fr/archive/election-presidentielle-2017-liste-des-candidats",
+        "https://www.archives-resultats-elections.interieur.gouv.fr/resultats/presidentielle-2022/FE.php"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-24",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-24",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
         }
       ],
       "sourceAudit": {
@@ -3072,8 +3081,8 @@
         "sourceExcerpt": "une candidature commune",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur. Lecture du communiqué national et comparaison des choix des formations et des candidatures officielles à chaque présidentielle depuis la création de LFI.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
@@ -3133,17 +3142,25 @@
       "rawQuote": "",
       "context": "Communiqué du groupe parlementaire LFI sur le projet autoroutier A154-A120 en Eure-et-Loir.",
       "source": "https://lafranceinsoumise.fr/2026/12/09/apres-le-fiasco-a69-le-gouvernement-persiste-et-signe-le-contrat-pour-la154-a120/",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "nuance",
+      "explanation": "L’avis de l’Autorité environnementale du 21 septembre 2016 indique une emprise agricole supplémentaire directe de 462 hectares, hors bassins de rétention, ainsi que 576 hectares de sols naturels et agricoles touchés au total dans l’étude de l’époque, dont environ 460 hectares cultivés. Le cahier des charges approuvé par le décret du 8 décembre 2026 prévoit un mécanisme de compensation collective au-delà de 600 hectares agricoles consommés. Ce seuil ne mesure pas l’emprise réelle du tracé. Le ministère des Transports a annoncé le 1er décembre 2026 une étude d’impact actualisée dans le cadre de l’autorisation environnementale. L’impact agricole est établi, mais le dépassement de 600 hectares reste à démontrer sur le tracé actualisé.",
+      "evidence": "https://www.centre-val-de-loire.developpement-durable.gouv.fr/IMG/pdf/autorite_gouvernementale.pdf#page=20",
+      "evidenceLinks": [
+        "https://www.centre-val-de-loire.developpement-durable.gouv.fr/IMG/pdf/autorite_gouvernementale.pdf#page=20",
+        "https://politique.pappers.fr/document/decret-n-2026-1136-8-decembre-2026-approuvant-convention-concession-passee-entre-letat-societe-arel-liaison-autoroutiere-a154-a120-ainsi-cahier-charges-annexe-convention-JORFTEXT000055208062",
+        "https://questions.assemblee-nationale.fr/q17/17-18626QE.htm"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-24",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-24",
+          "action": "Vérification du fond documentée. Statut retenu : nuance."
         }
       ],
       "sourceAudit": {
@@ -3156,8 +3173,8 @@
         "sourceExcerpt": "600 ha de terres agricoles",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur. Comparaison de l’avis environnemental de 2016, du seuil de compensation prévu par le cahier des charges de 2026 et du calendrier de révision de l’étude.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
