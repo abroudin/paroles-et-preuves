@@ -2936,17 +2936,24 @@
       "rawQuote": "",
       "context": "Lettre signée par Manuel Bompard et publiée sur le blog de Jean-Luc Mélenchon. La date est celle de la publication.",
       "source": "https://melenchon.fr/2026/12/11/la-guerre-de-bfm-contre-lfi/",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "confirme",
+      "explanation": "Manuel Bompard, coordinateur de LFI, affirme dans sa lettre publiée le 11 décembre 2026 que BFMTV a interrompu la retransmission du discours de Jean-Luc Mélenchon au Havre le 5 décembre. La direction de BFMTV a elle-même indiqué avoir interrompu la diffusion dans un communiqué du 5 décembre 2026 cité le même jour par Ouest-France et le 6 décembre 2026 par Libération. Le constat porte sur l’interruption de la retransmission, que les deux parties reconnaissent. La qualification de la décision et ses motifs font l’objet de versions différentes et ne relèvent pas de cette fiche.",
+      "evidence": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/bfmtv-interrompt-le-discours-de-jean-luc-melenchon-apres-ses-attaques-contre-la-chaine-a8afe5c0-f0ef-11f1-bc2f-c3f38f7e51a5",
+      "evidenceLinks": [
+        "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/bfmtv-interrompt-le-discours-de-jean-luc-melenchon-apres-ses-attaques-contre-la-chaine-a8afe5c0-f0ef-11f1-bc2f-c3f38f7e51a5",
+        "https://www.staging.libe.io/politique/elections/tous-ces-gens-la-vont-nous-rendre-des-comptes-bfm-tv-interrompt-le-discours-de-melenchon-apres-des-critiques-envers-la-chaine-20261206_H7KYKJDWA5F35OKC5CDWLIFC7Q/"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-25",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-25",
+          "action": "Vérification du fond documentée. Statut retenu : confirme."
         }
       ],
       "sourceAudit": {
@@ -2959,8 +2966,8 @@
         "sourceExcerpt": "en coupant brutalement sa retransmission",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture du texte publié, de la date et de la signature individuelle ou collective. La fiche reprend uniquement une proposition factuelle de cet auteur. Contrôle de la lettre écrite et de la signature de Manuel Bompard. Comparaison avec la confirmation attribuée à la direction de BFMTV dans deux articles. Les articles renvoient au même communiqué de BFMTV, qui est distinct de la lettre. Aucun verbatim oral ni aucune version des motifs n’est validé par cette revue.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
