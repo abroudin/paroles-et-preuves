@@ -1,6 +1,6 @@
 {
   "project": "Paroles & preuves",
-  "snapshotDate": "2026-12-24",
+  "snapshotDate": "2026-12-25",
   "status": "Analyses documentaires préliminaires, non validées par un comité de rédaction",
   "version": 4,
   "claims": [
@@ -1398,17 +1398,25 @@
       "rawQuote": "",
       "context": "Question écrite n° 20022. Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
       "source": "https://questions.assemblee-nationale.fr/q17/17-20022QE.htm",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "indetermine",
+      "explanation": "Dans sa question publiée au Journal officiel du 1er décembre 2026, François Ruffin situe l’annonce au 3 novembre. Le 6 novembre 2026, un porte-parole de Coty confirme à l’AFP un projet de restructuration de l’activité beauté en France. La CGT signale à l’AFP la disparition prévue de près d’une centaine de postes affectés aux ventes en grandes surfaces. Le communiqué de la FNIC-CGT et de la CGT Coty du 10 novembre 2026 confirme la présentation d’un projet de réorganisation, sans préciser si toute l’activité en grande distribution devait cesser. Les documents consultés établissent une restructuration touchant ce canal, mais ne permettent pas de déterminer si Coty en a annoncé le retrait intégral.",
+      "evidence": "https://www.boursorama.com/bourse/actualites/le-groupe-de-cosmetiques-coty-prevoit-155-suppressions-de-postes-sur-200-en-france-sources-syndicales-20870318f750def623139306442c0ec4",
+      "evidenceLinks": [
+        "https://www.boursorama.com/bourse/actualites/le-groupe-de-cosmetiques-coty-prevoit-155-suppressions-de-postes-sur-200-en-france-sources-syndicales-20870318f750def623139306442c0ec4",
+        "https://fnic-cgt.com/wp-content/uploads/2026/11/Communique-PSE-COTY.pdf",
+        "https://cosmeticsbusiness.com/coty-restructure-france-operations-amid-turnaround-cotycurated"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-25",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-25",
+          "action": "Vérification du fond documentée. Statut retenu : indetermine."
         }
       ],
       "sourceAudit": {
@@ -1422,8 +1430,8 @@
         "attributionDisclosure": "Question écrite publiée par l’Assemblée nationale. La date indiquée est celle de sa publication au Journal officiel.",
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture du texte de la question et contrôle du nom de son auteur dans la notice officielle. Les propos de tiers et la réponse ministérielle sont exclus. Lecture de la question écrite originale puis confrontation des déclarations du porte-parole de Coty à l’AFP et à Cosmetics Business avec le communiqué syndical. Distinction entre suppressions de postes en grandes surfaces, restructuration et annonce d’un retrait complet. Le document présenté aux salariés le 3 novembre n’a pas été consulté.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
@@ -3715,5 +3723,5 @@
       }
     }
   ],
-  "lastUpdateDescription": "Mise à jour des fiches et de leur historique le 2026-12-24."
+  "lastUpdateDescription": "Mise à jour des fiches et de leur historique le 2026-12-25."
 }
