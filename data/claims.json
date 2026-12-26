@@ -2830,17 +2830,23 @@
       "rawQuote": "",
       "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 novembre 2026.",
       "source": "https://melenchon.fr/2026/11/09/dans-la-legende-de-la-gauche/",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "indetermine",
+      "explanation": "Dans son billet du 9 novembre 2026, Jean-Luc Mélenchon inclut les permanents, les bénévoles et le service d’ordre dans son estimation d’environ mille personnes. Le reportage de Public Sénat du 7 novembre 2026 décrit le dispositif du meeting et évoque pour sa part plus de mille bénévoles, sans préciser la provenance du chiffre ni si le service d’ordre est inclus. Les deux chiffres portent sur des périmètres différents. Les documents consultés ne donnent pas de décompte par fonction qui permette d’établir l’effectif total de l’organisation.",
+      "evidence": "https://www.publicsenat.fr/actualites/politique/il-est-lheure-de-tout-changer-au-bourget-lfi-met-en-scene-sa-nouvelle-france",
+      "evidenceLinks": [
+        "https://www.publicsenat.fr/actualites/politique/il-est-lheure-de-tout-changer-au-bourget-lfi-met-en-scene-sa-nouvelle-france"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-26",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-26",
+          "action": "Vérification du fond documentée. Statut retenu : indetermine."
         }
       ],
       "sourceAudit": {
@@ -2853,8 +2859,8 @@
         "wordingDisputed": false,
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés. Lecture du billet signé et du reportage de terrain de Public Sénat. Comparaison des catégories de personnes couvertes par les deux formulations. L’origine du nombre de bénévoles publié dans le reportage n’est pas précisée.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
@@ -2868,17 +2874,24 @@
       "rawQuote": "",
       "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 novembre 2026.",
       "source": "https://melenchon.fr/2026/11/09/dans-la-legende-de-la-gauche/",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "indetermine",
+      "explanation": "Le 9 novembre 2026, Jean-Luc Mélenchon évoque la présence de plus de 300 journalistes au meeting du Bourget du 7 novembre. Dans son direct du 7 novembre 2026, Le Parisien rapporte 370 journalistes accrédités par LFI. Une accréditation donne accès à l’événement mais ne constitue pas un relevé de présence. Le reportage confirme la présence de médias sur place. Les documents consultés ne fournissent pas de décompte des journalistes effectivement présents permettant de vérifier le seuil de 300.",
+      "evidence": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-suivez-le-meeting-du-candidat-lfi-jean-luc-melenchon-au-bourget-07-11-2026-UEOHVMZIWVCCZJ5STOIGD7L3QA.php",
+      "evidenceLinks": [
+        "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-suivez-le-meeting-du-candidat-lfi-jean-luc-melenchon-au-bourget-07-11-2026-UEOHVMZIWVCCZJ5STOIGD7L3QA.php",
+        "https://www.leparisien.fr/elections/presidentielle/ici-est-la-force-depuis-le-bourget-jean-luc-melenchon-pret-a-decoller-pour-le-second-tour-de-la-presidentielle-07-11-2026-5AP5ZDQ7V5CATKZPLLC7VKHT6I.php"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-26",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-26",
+          "action": "Vérification du fond documentée. Statut retenu : indetermine."
         }
       ],
       "sourceAudit": {
@@ -2891,8 +2904,8 @@
         "wordingDisputed": false,
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés. Lecture du billet signé, du direct et du reportage de terrain du Parisien. Distinction entre accréditations délivrées par LFI et présences effectivement observées. Les deux articles du Parisien ne constituent pas deux comptages indépendants.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
