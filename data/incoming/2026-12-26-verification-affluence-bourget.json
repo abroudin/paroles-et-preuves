@@ -1,0 +1,18 @@
+{
+  "reviews": [
+    {
+      "id": "jlm-20261109-bourget",
+      "claim": "Jean-Luc Mélenchon fait état de 20 000 participants à son meeting du 7 novembre 2026 au Bourget.",
+      "source": "https://melenchon.fr/2026/11/09/dans-la-legende-de-la-gauche/",
+      "status": "indetermine",
+      "checkedAt": "2026-12-26",
+      "explanation": "Dans son billet du 9 novembre 2026, Jean-Luc Mélenchon reprend un chiffre de plus de 20 000 donné par l’AFP d’après les organisateurs du meeting du 7 novembre. Le reportage de LCP du 7 novembre décrit un parc des expositions très rempli et attribue aussi le chiffre à LFI. Le Parisien, le même jour, écrit 20 000 dans le texte de son reportage et 200 000 dans sa légende, sans donner de méthode de comptage. Les observations de terrain documentent une forte affluence. Les sources consultées ne donnent ni total des entrées ni décompte indépendant permettant d’établir le nombre de participants.",
+      "evidenceLinks": [
+        "https://lcp.fr/actualites/je-vais-l-offrir-a-mes-grands-parents-au-meeting-de-melenchon-les-militants-repartent",
+        "https://www.leparisien.fr/elections/presidentielle/ici-est-la-force-depuis-le-bourget-jean-luc-melenchon-pret-a-decoller-pour-le-second-tour-de-la-presidentielle-07-11-2026-5AP5ZDQ7V5CATKZPLLC7VKHT6I.php"
+      ],
+      "method": "Lecture du passage écrit dans la republication du billet et confrontation des reportages de terrain. Distinction entre estimation des organisateurs, observation de la foule et décompte indépendant. La divergence entre le texte et la légende du Parisien concerne l’estimation de l’affluence, tandis que le chiffre relayé par le signataire est lisible dans son billet.",
+      "independentEvidenceVerified": true
+    }
+  ]
+}
