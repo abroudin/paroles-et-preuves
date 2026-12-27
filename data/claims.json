@@ -1,6 +1,6 @@
 {
   "project": "Paroles & preuves",
-  "snapshotDate": "2026-12-26",
+  "snapshotDate": "2026-12-27",
   "status": "Analyses documentaires préliminaires, non validées par un comité de rédaction",
   "version": 4,
   "claims": [
@@ -2254,17 +2254,24 @@
       "rawQuote": "",
       "context": "Note de Jean-Luc Mélenchon publiée sur son blog le 9 décembre 2026.",
       "source": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
-      "status": "attente",
-      "explanation": "Attribution documentée. La vérification indépendante du fond reste à faire.",
-      "evidence": "",
-      "evidenceLinks": [],
+      "status": "indetermine",
+      "explanation": "Le billet du 9 décembre 2026 évoque trois sites Seveso à moins de cinq kilomètres, sans préciser le seuil. Le rapport public de sûreté ICEDA d’EDF, daté de 2023 et dont l’exemplaire est daté du 8 février 2024, indique trois établissements à seuil haut à environ quatre kilomètres et un autre à cinq kilomètres, sur la base de distances arrondies. Il recense également quatre établissements à seuil bas à environ trois ou quatre kilomètres. Le compte rendu de la CNDP de juillet 2025 relève la présence d’établissements Seveso dans l’environnement industriel, sans fournir de décompte actualisé dans le rayon demandé. Le chiffre de trois peut correspondre à un sous-ensemble de l’inventaire ancien. Le total, tous seuils confondus au 9 décembre 2026, reste indéterminé.",
+      "evidence": "https://reglementation-controle.asnr.fr/content/download/197906/file/Rapport%20de%20s%C3%BBret%C3%A9.pdf#page=50",
+      "evidenceLinks": [
+        "https://reglementation-controle.asnr.fr/content/download/197906/file/Rapport%20de%20s%C3%BBret%C3%A9.pdf#page=50",
+        "https://www.debatpublic.fr/sites/default/files/2025-07/CNDP-Bugey_CR_BD_Hyp.pdf#page=15"
+      ],
       "reviewer": "Analyse documentaire préliminaire",
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-27",
       "createdAt": "2026-12-18",
       "history": [
         {
           "at": "2026-12-18",
           "action": "Attribution documentée. En attente de vérification."
+        },
+        {
+          "at": "2026-12-27",
+          "action": "Vérification du fond documentée. Statut retenu : indetermine."
         }
       ],
       "sourceAudit": {
@@ -2277,8 +2284,8 @@
         "wordingDisputed": false,
         "checkedAt": "2026-12-18",
         "conflictingSources": [],
-        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés.",
-        "independentEvidenceVerified": false,
+        "verificationMethod": "Lecture de la note personnelle datée sur le blog de Jean-Luc Mélenchon. Paraphrase de son texte en distinguant estimations, opinions et propos rapportés. Contrôle du billet signé, de l’inventaire public d’EDF et du compte rendu de la CNDP. Distinction entre seuil haut et seuil bas, entre distance arrondie et limite stricte, et entre relevé historique et état des classements en décembre 2026.",
+        "independentEvidenceVerified": true,
         "editorialStatus": "preliminary"
       }
     },
@@ -3765,5 +3772,5 @@
       }
     }
   ],
-  "lastUpdateDescription": "Mise à jour des fiches et de leur historique le 2026-12-26."
+  "lastUpdateDescription": "Mise à jour des fiches et de leur historique le 2026-12-27."
 }
