@@ -1,0 +1,19 @@
+{
+  "reviews": [
+    {
+      "id": "dec26-macron-actualisation",
+      "claim": "Selon Emmanuel Macron, l’actualisation de la programmation militaire promulguée en août 2026 ajoute 36 milliards d’euros au montant initial.",
+      "source": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
+      "status": "nuance",
+      "explanation": "La loi n° 2026-791 du 16 août 2026, publiée sur Légifrance, indique 36 milliards d’euros de ressources nouvelles pour 2026-2030, hors pensions et à périmètre constant. Le rapport du Sénat du 25 novembre 2026 précise que les crédits budgétaires passent de 400 à 435,7 milliards d’euros, soit 35,7 milliards au montant exact, tandis que les tableaux arrondissent le surplus à 36 milliards. La formulation est donc correcte comme arrondi de la trajectoire de ressources, mais elle omet ce périmètre et présente 36 milliards comme un ajout exact au montant initial.",
+      "evidenceLinks": [
+        "https://www.legifrance.gouv.fr/eli/loi/2026/8/16/2026-791/jo/article_57",
+        "https://www.senat.fr/rap/a25-654/a25-6540.html",
+        "https://www.senat.fr/rap/l26-156-39/l26-156-39_mono.html"
+      ],
+      "checkedAt": "2026-12-28",
+      "method": "Lecture directe de la loi promulguée et des rapports parlementaires indépendants, comparaison des montants exacts, des arrondis et du périmètre hors pensions à périmètre constant.",
+      "independentEvidenceVerified": true
+    }
+  ]
+}
